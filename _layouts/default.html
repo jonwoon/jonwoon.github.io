@@ -19,44 +19,42 @@
   </script>
 
   <!-- Body -->
-  <body class="{% if site.navbar_fixed %}fixed-top-nav{% endif %} {% unless site.footer_fixed %}sticky-bottom-footer{% endunless %}">
-
-    <!-- Header -->
-    {%- include header.html %}
-
-    <!-- Content -->
-    <div class="container mt-5">
-      {% if page.toc and page.toc.sidebar %}
-        {% if page.toc.sidebar == "right" %}
-        <div class="row">
-          <!-- main content area -->
-          <div class="col-sm-9">
-            {{ content }}
+  <body class="shell{% if page.home %} shell-home{% endif %}{% if page.research %} shell-research{% endif %}">
+    <a class="skip" href="#content">Skip to content</a>
+    <div class="shell-frame">
+      {%- include rail.html %}
+      <main id="content" class="shell-main"{% if page.home %} data-door="research"{% endif %}>
+        {% if page.home or page.research %}
+          {{ content }}
+        {% elsif page.toc and page.toc.sidebar %}
+          <div class="shell-legacy">
+            {% if page.toc.sidebar == "right" %}
+            <div class="row">
+              <div class="col-sm-9">
+                {{ content }}
+              </div>
+              <div class="col-sm-3">
+                <nav id="toc-sidebar" class="sticky-top"></nav>
+              </div>
+            </div>
+            {% else %}
+            <div class="row">
+              <div class="col-sm-3">
+                <nav id="toc-sidebar" class="sticky-top"></nav>
+              </div>
+              <div class="col-sm-9">
+                {{ content }}
+              </div>
+            </div>
+            {% endif %}
           </div>
-          <!-- sidebar, which will move to the top on a small screen -->
-          <div class="col-sm-3">
-            <nav id="toc-sidebar" class="sticky-top"></nav>
-          </div>
-        </div>
         {% else %}
-        <div class="row">
-          <!-- sidebar, which will move to the top on a small screen -->
-          <div class="col-sm-3">
-            <nav id="toc-sidebar" class="sticky-top"></nav>
-          </div>
-          <!-- main content area -->
-          <div class="col-sm-9">
+          <div class="shell-legacy">
             {{ content }}
           </div>
-        </div>
         {% endif %}
-      {% else %}
-        {{ content }}
-      {% endif %}
+      </main>
     </div>
-
-    <!-- Footer -->
-    {%- include footer.html %}
 
     <!-- JavaScripts -->
     {% include scripts/jquery.html %}
@@ -66,7 +64,13 @@
     {% include scripts/badges.html %}
     {% include scripts/mathjax.html %}
     {% include scripts/analytics.html %}
-    {% include scripts/progressBar.html %}
     {% include scripts/wechatModal.html %}
+    <script src="{{ '/assets/js/rail.js' | relative_url }}"></script>
+    {% if page.home %}
+    <script src="{{ '/assets/js/doors.js' | relative_url }}"></script>
+    {% endif %}
+    {% if page.research %}
+    <script src="{{ '/assets/js/research.js' | relative_url }}"></script>
+    {% endif %}
   </body>
 </html>

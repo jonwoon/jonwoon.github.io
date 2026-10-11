@@ -1,0 +1,35 @@
+---
+layout: default
+---
+<div class="home-body">
+  <div class="home-lead">
+    <h1 class="home-title">{{ site.data.home.headline }}</h1>
+    <p class="home-lede">{{ site.data.home.lede }}</p>
+  </div>
+  <div class="home-grid">
+    <div class="door-list">
+      {% for door in site.data.home.doors %}
+      <a class="door{% if forloop.first %} is-active{% endif %}" data-door-key="{{ door.key }}" href="{{ door.url | relative_url }}">
+        <span class="door-dot" aria-hidden="true"></span>
+        <span class="door-copy">
+          <span class="door-title">{{ door.title }}</span>
+          <span class="door-line">{{ door.line }}</span>
+        </span>
+      </a>
+      {% endfor %}
+    </div>
+    <div class="previews">
+      {% for door in site.data.home.doors %}
+      <a class="preview" data-preview="{{ door.key }}" href="{{ door.url | relative_url }}">
+        {% if door.image %}
+        <img class="preview-img" src="{{ door.image | relative_url }}" alt="{{ door.image_alt }}">
+        {% else %}
+        <span class="preview-ph">{{ door.placeholder }}</span>
+        {% endif %}
+        <span class="preview-text">{{ door.preview }}</span>
+        <span class="preview-dest">{{ door.dest }}</span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</div>

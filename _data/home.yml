@@ -1,0 +1,33 @@
+headline: "People disagree. I study what politics does with that."
+lede: "Laboratory experiments, behavioral models, surveys, and observational evidence, in two lines of work."
+doors:
+  - key: research
+    title: What I study
+    line: Two questions about how people decide together and make sense of politics.
+    dest: "research →"
+    url: /research/
+    image: /assets/img/redesign/fig-decisions-w1050.png
+    image_alt: "Abstract figure for Making Decisions Together"
+    preview: "Some of my work asks how institutions, parties, and elections organize collective choice. The rest asks how information, identity, and moral reasoning shape what people believe and what they count as fair."
+  - key: now
+    title: What I'm working on
+    line: Papers underway, and the ones just out.
+    dest: "work in progress →"
+    url: /research/current/
+    placeholder: Figure from Voting as Fighting
+    preview: "What if voting is less like choosing and more like fighting? Two working papers and a new article on how groups find the truth."
+  - key: explore
+    title: Things to try
+    line: Demos of the experiments behind the research.
+    dest: "explore →"
+    url: /explore/
+    placeholder: Demo screenshot
+    preview: "Playable versions of the experiments the research is built on. This part of the site is still in preparation."
+  - key: writing
+    title: Writing for everyone
+    line: Essays for anyone, on ideas, universities, and leadership.
+    dest: "writing →"
+    url: /writing/
+    image: /assets/img/redesign/wren-wrote.png
+    image_alt: "Illustration for Who Wrote This?"
+    preview: "The Reflective Wren, where most of it lives; Automation Comes to the Industrial University; and Leadership, Bird by Bird, an illustrated flipbook."

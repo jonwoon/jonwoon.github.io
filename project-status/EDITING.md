@@ -36,6 +36,30 @@ A project that is not in the bibliography yet stays in `_data/research.yml` with
 
 When it is published, add the entry to `papers.bib` with `title`, `shorttitle`, `abbr`, year, and `html`. Then replace the YAML item with the new key and remove `wip`.
 
+## Current projects
+
+The page is `/research/current/`. Its wording and the project list are in `_data/current.yml`.
+
+The landing has two feature stories. Each feature has a title, a guiding question, three movements, a pull quote, and the project ids that belong to it. The citation numbers in a movement are the order of those ids. If you add, remove, or reorder projects in a feature, the numbers follow the list.
+
+Each project in the `projects` list has an id, a program, a title, and a question. A summary is optional. Leave it out until there is one. A project that belongs to a feature story sets `feature` to that feature’s id. The others appear only under “Also in progress” and in the full list.
+
+Programs in the `programs` list supply the name and colour for the boxes, the filters, and the full list. A program with no projects outside the feature stories does not get an “Also in progress” box.
+
+Key figures are still empty slots. The label comes from the feature’s `figure` field.
+
 ## Publications
 
-`/publications/` is generated from `papers.bib`. Changing a `title` there changes the publications page. Changing `shorttitle` does not.
+`/publications/` lists every published article in `_bibliography/papers.bib`. The page uses `title`, the author list, the journal, the volume and issue, the year, the abstract, and the `html` link. It does not use `shorttitle`. A PDF icon appears only when the entry has a `pdf` field.
+
+The program and the topic and method tags for each article are in `_data/publications.yml`, matched by the bibliography key. Change a program or a tag there. A program with `inferred: true` is marked with ° on the page because that assignment still needs confirmation. Remove `inferred` once it is confirmed.
+
+Adding a published article means adding it to `papers.bib`, then adding the same key under `papers` in `_data/publications.yml` with a program and tags. Work in progress does not belong on this page.
+
+## Writing
+
+The page is `/writing/`. Its wording and the essay list are in `_data/writing.yml`.
+
+The header, the subscribe link, and the “all essays” link come from that file. Each essay has a title, a subtitle, a date, a Substack URL, and an illustration. The page shows the essays in the order they are listed. Keep the four latest at the top. The feed is https://reflectivewren.substack.com/feed.
+
+The flipbook band uses the title, the one-line description, and the link in `flipbook`. The spread is still an empty slot. Leave the description as the single sentence until there is a real second line. Do not add a placeholder note.

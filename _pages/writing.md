@@ -1,9 +1,8 @@
 ---
-layout: page
+layout: writing
 permalink: /writing/
 title: writing
 description: The Reflective Wren
 nav: false
+writing: true
 ---
-
-Essays for a wider audience, and the illustrated flipbook Leadership, Bird by Bird. The essay list is next.

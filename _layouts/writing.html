@@ -1,0 +1,50 @@
+---
+layout: default
+---
+{% assign writing = site.data.writing %}
+<div class="wren" data-writing>
+  <header class="wren-head">
+    <img class="wren-mark" src="{{ writing.mark | relative_url }}" alt="">
+    <div class="wren-intro">
+      <h1 class="wren-title">{{ writing.title }}</h1>
+      <p class="wren-tag">{{ writing.tagline }}</p>
+    </div>
+    <a class="wren-subscribe" href="{{ writing.subscribe }}" target="_blank" rel="noopener">Subscribe ↗</a>
+  </header>
+
+  <div class="wren-stage">
+    <div class="wren-list">
+      {% for essay in writing.essays %}
+      <a class="wren-item{% if forloop.first %} is-on{% endif %}" data-essay="{{ forloop.index }}" href="{{ essay.url }}" target="_blank" rel="noopener">
+        <span class="wren-dot" aria-hidden="true"></span>
+        <span class="wren-copy">
+          <span class="wren-name">{{ essay.title }}</span>
+          <span class="wren-sub">{{ essay.sub }}</span>
+          <span class="wren-date">{{ essay.date }}</span>
+        </span>
+      </a>
+      {% endfor %}
+      <a class="wren-all" href="{{ writing.archive }}" target="_blank" rel="noopener">all essays on Substack ↗</a>
+    </div>
+
+    <div class="wren-previews">
+      {% for essay in writing.essays %}
+      <a class="wren-preview{% if forloop.first %} is-on{% endif %}" data-panel="{{ forloop.index }}" href="{{ essay.url }}" target="_blank" rel="noopener">
+        <img src="{{ essay.image | relative_url }}" alt="{{ essay.title }}">
+        <span class="wren-preview-sub">{{ essay.sub }}</span>
+        <span class="wren-read">Read on Substack ↗</span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+
+  <section class="wren-book">
+    <div class="wren-book-copy">
+      <span class="wren-kicker">{{ writing.flipbook.kicker }}</span>
+      <h2 class="wren-book-title">{{ writing.flipbook.title }}</h2>
+      <p class="wren-book-line">{{ writing.flipbook.line }}</p>
+      <a class="wren-open" href="{{ writing.flipbook.url | relative_url }}">{{ writing.flipbook.open }}</a>
+    </div>
+    <div class="wren-spread">{{ writing.flipbook.spread }}</div>
+  </section>
+</div>

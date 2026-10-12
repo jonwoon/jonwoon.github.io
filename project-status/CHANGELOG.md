@@ -47,3 +47,29 @@
 - Material changes:
   - Published papers in the research overview use shorttitle from papers.bib. Publications and the CV keep using title.
   - Added project-status/EDITING.md with the steps for changing overview prose, paper lists, short titles, and work in progress.
+
+## 2026-10-11T15:24:54-04:00 — Current projects page built to the locked design.
+
+- Previous version: [2026-10-11T152454-0400-status.md](history/2026-10-11T152454-0400-status.md)
+- Previous SHA-256: `2f3326f0c38756986ba7732d2db5d953dfeae224d656fbf0cae2f76d0b81ab9a`
+- Current SHA-256: `863100ee17b1e4b4f63c51bea303b292ab0681046f8e46cb90d3dfeab2db5bfd`
+- Material changes:
+  - Current projects is a local page driven by _data/current.yml, with two feature stories and the full in-progress list.
+  - Voting as Fighting and Path-Independent Justice remain private in the atlas, and two projects still have no summary. Those block publishing.
+  - Next designed pages, when asked, are publications and writing.
+
+## 2026-10-11T16:27:57-04:00 — Publications page built to the locked design.
+
+- Previous version: [2026-10-11T162757-0400-status.md](history/2026-10-11T162757-0400-status.md)
+- Previous SHA-256: `863100ee17b1e4b4f63c51bea303b292ab0681046f8e46cb90d3dfeab2db5bfd`
+- Current SHA-256: `caaaad5a2fa1fe8eb48f5007f100da1842c262bff00c60d477abcb08a57167cf`
+- Material changes:
+  - Publications lists every published article from the bibliography, organized by date, program, topic, or method. Current projects and publications remain uncommitted.
+
+## 2026-10-11T16:38:49-04:00 — Writing page built to the locked design.
+
+- Previous version: [2026-10-11T163849-0400-status.md](history/2026-10-11T163849-0400-status.md)
+- Previous SHA-256: `caaaad5a2fa1fe8eb48f5007f100da1842c262bff00c60d477abcb08a57167cf`
+- Current SHA-256: `2b0e40e4357808382487cd5e603f0cd367213fc41f7c7910d4de9a8314242921`
+- Material changes:
+  - Writing is The Reflective Wren: four latest essays from the Substack feed, and the Leadership, Bird by Bird flipbook. Current projects, publications, and writing remain uncommitted.

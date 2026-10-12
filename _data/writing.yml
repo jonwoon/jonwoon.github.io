@@ -1,0 +1,37 @@
+# Writing. Edit this file to change /writing/.
+# How to edit it: project-status/EDITING.md
+# The essay list is the four latest posts. Leave the flipbook line as it is until there is a real second sentence.
+---
+title: The Reflective Wren
+tagline: Exploring ideas, experiences, and questions that invite a closer look.
+mark: /assets/img/redesign/wren-mark.png
+subscribe: https://reflectivewren.substack.com/subscribe
+archive: https://reflectivewren.substack.com
+flipbook:
+  kicker: Flipbook
+  title: Leadership, Bird by Bird
+  line: An illustrated flipbook.
+  url: /wren-and-reflection/
+  open: open it →
+  spread: Flipbook spread
+essays:
+  - title: Who Sees the Ground?
+    sub: On mission command and the university
+    date: Sep 29
+    url: https://reflectivewren.substack.com/p/who-sees-the-ground
+    image: /assets/img/redesign/wren-ground.png
+  - title: What We Inherit
+    sub: On family, history, and belonging
+    date: Sep 14
+    url: https://reflectivewren.substack.com/p/what-we-inherit
+    image: /assets/img/redesign/wren-inherit.png
+  - title: I Shall Not Want
+    sub: When comfort becomes prayer
+    date: Sep 1
+    url: https://reflectivewren.substack.com/p/i-shall-not-want
+    image: /assets/img/redesign/wren-want.png
+  - title: Who Wrote This?
+    sub: On authorship, judgment, and writing with AI
+    date: Aug 20
+    url: https://reflectivewren.substack.com/p/who-wrote-this
+    image: /assets/img/redesign/wren-wrote.png

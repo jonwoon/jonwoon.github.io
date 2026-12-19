@@ -1,18 +1,17 @@
 ---
 layout: page
-title: Awareness and Fairness
-subtitle: The Epistemology of Justice, History, and Institutional Choice
-description: How knowing the past changes what people see as just and fair.
+title: "Awareness and Fairness"
+subtitle: "Structural Knowledge and Justice Judgments"
+full_title: "Awareness and Fairness: Structural Knowledge and Justice Judgments"
+short_title: "Awareness and Fairness"
+description: "Does recognizing the link between historical extraction and present opportunity change which allocation rules people consider fair?"
+authors:
+  - "Jonathan Woon"
+manuscript_date: "2026-08-31"
 category: Race and History
 importance: 3
 status: in progress
-# pdf: assets/papers/awareness-fairness.pdf  # optional
-# img: assets/img/wip/awareness-fairness.jpg  # optional
-abstract: "This project examines how people reason about justice when inequality has a history. Standard fairness experiments treat inequality as the product of effort or luck, assuming a level playing field. But real societies are shaped by inherited advantage. I develop an experimental framework that models historical expropriation and its persistence over time, then vary what participants know about those origins. In the study, participants complete linked production tasks in which early decisions create unearned privilege. Before choosing between a merit-based contest and an egalitarian rule for allocating future rewards, they receive different forms of historical and privilege awareness.
-
-Pilot results show that awareness does not simply shift choices—it reshapes moral reasoning: participants move from merit-based justifications toward arguments about opportunity, fairness, and repairing inherited disadvantage. The broader contribution is an epistemic approach to justice: institutional preferences depend not only on incentives or outcomes, but on what people can see about the causal history behind inequality."
-# draft: |
-#   ## Current Status
-#   Work in progress...
+pdf_public: true
+pdf: "/assets/pdf/working-papers/Woon_AwarenessFairness_APSA2026.pdf"
+abstract: "Economic inequality is persistent and often rooted in historical extraction, yet fairness judgments are frequently studied under conditions that abstract from its origins. This paper asks whether institutional preferences depend on how individuals understand the historical sources of advantage. I develop an incentivized experiment in which inequality arises from a prior extraction decision that shapes subsequent opportunity. Participants choose between a Proportional Contest rule that rewards performance but preserves inherited advantage and a Random Selection rule that removes that advantage by assigning the high wage through equal-probability chance. The key manipulation varies whether the link between past extraction and future opportunity is made explicit. In Study 1, providing a mechanical description of this linkage does not affect rule choice. Study 2 introduces a targeted Structural Bridge treatment that highlights the dependence between origin and opportunity, increasing support for Random Selection by approximately twenty percentage points. The results demonstrate that justice judgments depend not only on outcomes and incentives, but on whether individuals recognize the structural connection between past advantage and present opportunity."
 ---
-

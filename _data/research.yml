@@ -6,8 +6,8 @@
 ---
 headline: What I study
 lede: Political institutions don’t produce outcomes on their own. Their effects depend
-  on how people understand the situations they create — and the beliefs, norms, identities,
-  and judgments they bring to them.
+  on how people respond to the rules, incentives, and information they encounter — and
+  on the beliefs, identities, and judgments they bring to political life.
 umbrellas:
 - id: together
   title: Making Decisions Together
@@ -20,106 +20,111 @@ umbrellas:
   programs:
   - id: rules
     title: Democracy's Rules
-    question: How do political rules shape cooperation, representation, and what groups
-      can decide together?
-    take: What rules accomplish depends on the understandings people bring to them,
-      not on their design alone.
+    question: How do political rules shape collective decisions?
+    take: What political rules accomplish depends on how authority is distributed
+      and how people use it.
     tier: upper
     paragraphs:
-    - - text: Institutions determine who can propose alternatives, who has authority,
-          and how individual choices become collective outcomes — but their effects
-          depend on how people respond to the opportunities and incentives those rules
-          create.
+    - - text: 'Political rules distribute authority: who can propose a policy, block
+          an agreement, or make decisions on others’ behalf. I study how those
+          arrangements shape behavior and collective outcomes.'
         cites: ''
-    - - text: 'In legislatures, agenda power matters before votes are cast: legislators
-          with more agenda power propose compromises, while those with less tend to
-          grandstand.'
-        cites: '1,2'
-      - text: " Related work shows that outcomes depend on who holds bargaining power"
-        cites: 3–5
-      - text: " and develops methods to distinguish among competing theories that
-          make similar predictions."
+    - - text: In legislatures, institutional influence matters before a vote is cast.
+        cites: ''
+      - text: " Greater influence over the agenda encourages legislators to propose
+          more moderate policies."
+        cites: '1'
+      - text: " Bargaining arrangements also shape when agreements are reached and
+          whose preferences prevail."
+        cites: '2'
+    - - text: My experiments examine what happens when groups delegate decisions
+          to elected leaders.
+        cites: ''
+      - text: " Elections can help groups overcome free riding by selecting cooperative
+          leaders and replacing those who fail to cooperate."
+        cites: '4'
+      - text: " But accountability also depends on how voters evaluate leaders,"
+        cites: '5'
+      - text: " and people may prefer to retain electoral control even when an
+          alternative institution offers higher expected payoffs."
         cites: '6'
-    - - text: 'Experiments reveal another side of institutional design: elections
-          let groups install cooperative leaders and remove exploitative ones,'
-        cites: '7'
-      - text: " and when voters can’t judge character, looking back works better than
-          looking ahead."
-        cites: '8'
-      - text: " But elections can also expose the minority to exploitation,"
-        cites: '9'
-      - text: " and beneficial institutions may fail to emerge when people can’t coordinate
-          their adoption."
-        cites: '10,11'
     papers:
     - "n": '1'
       key: Woon:2008
     - "n": '2'
-      key: Woon:2009LSQ
-    - "n": '3'
       key: WoonAnderson:2012
-    - "n": '4'
-      key: AndersonWoon:2014
-    - "n": '5'
-      key: CookWoon:2020
-    - "n": '6'
+    - "n": '3'
       key: WoonCook:2015
-    - "n": '7'
+    - "n": '4'
       key: HWW:2011
-    - "n": '8'
+    - "n": '5'
       key: Woon:2012
-    - "n": '9'
-      key: ProninWoon:2023
-    - "n": '10'
+    - "n": '6'
       key: Woon:2014
-    - "n": '11'
-      key: Woon:2007
   - id: power
     title: Power, Contested
-    question: How does competition shape who gains power, how they behave, and whom
-      they represent?
-    take: Competition shapes not just who wins, but who enters, what voters infer,
-      and how political actors understand the choices before them.
+    question: How do parties, candidates, and voters shape the competition for power?
+    take: Competition for power depends on who enters, what parties stand for,
+      and how voters judge their choices.
     tier: lower
     paragraphs:
-    - - text: 'The choices voters face aren’t fixed: they’re produced by contests
-          over who runs and what parties come to stand for, and voters judge the result
-          under uncertainty.'
+    - - text: Electoral competition begins before votes are cast. Who chooses to run,
+          what parties come to stand for, and how voters judge candidates all shape
+          the choices an election offers.
         cites: ''
-    - - text: 'Party reputations are grounded in governing rather than spin: congressional
-          voting builds ideological brands,'
+    - - text: My research examines how party reputations connect governing to elections.
+        cites: ''
+      - text: " Congressional voting records help shape the ideological brands under
+          which candidates compete, especially challengers."
         cites: '1'
-      - text: " executive performance builds reputations for competence,"
+      - text: " But reputations for handling policy problems follow a different pattern:
+          they are closely tied to public approval of the president, with a less
+          consistent connection to evaluations of Congress."
         cites: '2'
-      - text: " and voters rely on both when a candidate has no record of their own."
-        cites: '1,2'
-      - text: " Competition also shapes who runs: in experiments, women opt out of
-          candidacy at much higher rates than men once selection requires campaigning,
-          even with qualifications held constant — a response to self-promotion itself,
-          not to ability or confidence."
+    - - text: Competition also shapes who becomes a candidate.
+        cites: ''
+      - text: " In laboratory experiments, women and men are equally likely to volunteer
+          when a representative is selected randomly, but women are less likely to
+          enter when selection requires an election. The difference depends on the
+          conditions of campaigning, rather than differences in ability."
         cites: '3'
-    - - text: 'Work on primary elections complicates the idea that primaries simply
-          push candidates toward ideological extremes: their effects depend partly
-          on how candidates read the strategic situation, and experience can change
-          those responses.'
-        cites: '4,5'
-      - text: " Primaries seem to matter as much for sorting candidates into more
-          homogeneous parties as for increasing polarization."
+      - text: " Other experiments show how competition shapes what candidates say:
+          expectations that opponents will exaggerate their qualifications can induce
+          dishonesty even when candidates’ and voters’ incentives are aligned."
+        cites: '4'
+    - - text: My work on primaries asks whether nomination contests push candidates
+          toward ideological extremes.
+        cites: ''
+      - text: " Behavioral theory shows that primaries can encourage either moderation
+          or extremism, depending on candidates’ and voters’ beliefs about their
+          opponents. In laboratory experiments, primaries produce more ideologically
+          homogeneous parties without increasing the divergence of candidate positions."
+        cites: '5'
+    - - text: Related studies examine voters’ choices in presidential primaries.
+        cites: ''
+      - text: " Research on the 2016 Republican contest challenges the claim that Trump
+          won because his opponents failed to coordinate: his support was broader
+          than that account assumes."
         cites: '6'
+      - text: " A survey experiment during the 2020 Democratic primary shows that
+          making electability salient can lead voters to base their choices solely
+          on perceived chances of winning."
+        cites: '7'
     papers:
     - "n": '1'
       key: WoonPope:2008
     - "n": '2'
-      key: PopeWoon:2009
+      key: Dancey_etal:2019
     - "n": '3'
       key: KW:2014
     - "n": '4'
-      key: Woon_etal:2020
+      key: WoonKanthak:2019
     - "n": '5'
-      key: MinozziWoon:2023
+      key: Woon:2018
     - "n": '6'
-      title: Party Norms Prevail
-      wip: true
+      key: Woon_etal:2020
+    - "n": '7'
+      key: MinozziWoon:2023
 - id: sense
   title: Making Sense of Politics
   question: How do people decide what is true, important, and fair?
@@ -131,80 +136,88 @@ umbrellas:
   programs:
   - id: truth
     title: Truth, Mediated
-    question: What happens when people encounter information through parties, messengers,
-      and one another?
-    take: Belief is therefore not simply a response to evidence. It is also a judgment
-      about other people, their incentives, and the context in which information appears.
+    question: How do people learn from others when information comes through interested sources?
+    take: What people learn from others depends on how information is communicated,
+      interpreted, and discussed.
     tier: upper
     paragraphs:
-    - - text: Information does not arrive neutrally — claims reach people secondhand,
-          from sources with something at stake.
+    - - text: Much of what people know about politics comes from others. I study how
+          people communicate and interpret information when their interests differ,
+          and how discussion shapes what groups come to believe.
         cites: ''
-    - - text: 'Effective communication depends on limited strategic sophistication:
-          people respond readily to their own incentives but form only rough expectations
-          about how others will respond.'
+    - - text: In strategic communication experiments, people often reveal more
+          information than standard theory predicts.
         cites: '1,2'
-      - text: " That helps explain why messages remain credible even when senders
-          exaggerate,"
-        cites: '3,4'
-      - text: " and why adding sources often introduces distortion rather than clarity."
-        cites: '5,6'
-      - text: " Judgment works the same way: people still distinguish true claims
-          from false ones, though partisan cues shift those judgments."
-        cites: '7'
-      - text: " Even our instruments interfere — procedures designed to reward accuracy
-          can be demanding enough to undermine it."
-        cites: '8,9'
+      - text: " Senders exaggerate, but receivers can recognize that tendency and
+          still extract useful information. Competition between sources does not
+          necessarily improve decisions: a second opinion can add little value,"
+        cites: '2'
+      - text: " and in some settings communication deteriorates as exaggeration grows."
+        cites: '1'
+    - - text: Related work examines how the form of communication and the procedures
+          used in experiments shape behavior.
+        cites: ''
+      - text: " Exaggeration persists when people communicate in ordinary language
+          rather than numeric messages, although text messages can improve efficiency."
+        cites: '3'
+      - text: " Changing how participants make decisions can also change the strategies
+          they use."
+        cites: '6'
+      - text: " Work on belief measurement similarly examines how the demands of
+          elicitation procedures affect the beliefs people report."
+        cites: '5'
+    - - text: Communication matters for collective judgment as well.
+        cites: ''
+      - text: " In experiments where groups evaluate politically relevant claims,
+          discussion improves accuracy when individuals tend to be wrong, but reduces
+          it when individuals tend to be right. Deliberation can help people reason
+          together, but it can also build agreement around mistaken beliefs."
+        cites: '4'
     papers:
     - "n": '1'
-      key: MinozziWoon:2020
-    - "n": '2'
-      title: Partisan Bias in Second Order Beliefs
-      wip: true
-    - "n": '3'
-      key: MinozziWoon:2013
-    - "n": '4'
-      key: MinozziWoon:2025
-    - "n": '5'
       key: MinozziWoon:2016
-    - "n": '6'
+    - "n": '2'
+      key: MinozziWoon:2019
+    - "n": '3'
+      key: MinozziWoon:2025
+    - "n": '4'
       key: BurdeaWoon:2025
-    - "n": '7'
-      title: Veracity Judgments and the Limits of Partisan Bias
-      wip: true
-    - "n": '8'
+    - "n": '5'
       key: BurdeaWoon:2022
-    - "n": '9'
-      title: Comparing Belief Elicitation Methods with Online Participants
-      wip: true
+    - "n": '6'
+      key: MinozziWoon:2020
   - id: justice
     title: The Scope of Justice
     question: What shapes who and what people include in their sense of justice?
-    take: Justice depends partly on how people construct the moral domain itself —
-      what history matters, which causes count, and whose interests deserve equal
-      concern.
+    take: The scope of justice depends on whose interests count and which inequalities
+      call for repair.
     tier: lower
     paragraphs:
-    - - text: Experiments on collective choice, communication, and fairness show that
-          political procedures can encourage cooperation and egalitarian outcomes,
-          but they can also enable majorities to exploit minorities.
+    - - text: Whose interests count, and what does fair treatment require? My research
+          examines these questions through collective decisions, historical inequality,
+          and political communication.
+        cites: ''
+      - text: " Published experiments show that discussion before a vote can encourage
+          equal treatment, but can also help majorities coordinate at minorities’ expense."
         cites: '1,2'
-      - text: " Interaction can change not only what people choose but also which
-          considerations enter their judgments."
-        cites: '1'
-    - - text: 'Newer projects push that question back a step: what people think fairness
-          requires depends on how they believe today’s distribution came about. In
-          experiments that vary only what participants know about how inequality arose,
-          learning that advantages were extracted rather than earned shifts whether
-          people reason in terms of merit, opportunity, or repair.'
+    - - text: Current work asks how the origins of inequality matter for justice.
+        cites: ''
+      - text: " Does recognizing the link between historical extraction and present
+          opportunity change which institutions people consider fair?"
         cites: '3'
-      - text: " Related projects ask who sees racism as structural,"
+      - text: " How can institutions repair injustice by weakening its continuing effects?"
         cites: '4'
-      - text: " whether linking past injustice to present health gaps changes perceived
-          causes,"
+      - text: " Related studies examine how historical knowledge and racial identity
+          shape recognition of racism,"
         cites: '5'
-      - text: " and whether official government messaging marks who belongs."
+      - text: " and whether connecting past injustice to present health disparities
+          changes explanations of inequality."
         cites: '6'
+    - - text: Another project asks how people judge government communication that
+          ridicules those subject to state power. Does exclusion from political
+          membership diminish the respect someone deserves—and does official authorship
+          make ridicule more objectionable or more acceptable?
+        cites: '7'
     papers:
     - "n": '1'
       key: Woon_etal:2024
@@ -214,12 +227,15 @@ umbrellas:
       title: Awareness and Fairness
       wip: true
     - "n": '4'
-      title: The Social Production of Ignorance
+      title: Path-Independent Justice
       wip: true
     - "n": '5'
+      title: Who Sees Racism?
+      wip: true
+    - "n": '6'
       title: Does Linking Past to Present Change Beliefs about Health Disparities
         and Structural Racism?
       wip: true
-    - "n": '6'
-      title: Memes Matter
+    - "n": '7'
+      title: Just a Meme?
       wip: true

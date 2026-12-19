@@ -1,15 +1,15 @@
 ---
 layout: page
-title: Veracity Judgments and the Limits of Partisan Bias
-description: How partisanship shapes our ability to spot political truth—and political lies
-short_title: lie detection
+title: "Veracity Judgments and the Limits of Partisan Bias"
+full_title: "Veracity Judgments and the Limits of Partisan Bias"
+short_title: "Veracity Judgments"
+description: "How partisan source cues shape confidence in political claims and the ability to distinguish truth from falsehood."
+authors:
+  - "Jonathan Woon"
+manuscript_date: "2026-10-11"
 category: Partisanship, Beliefs, and Voting
 importance: 7
-# pdf: assets/papers/political-lie-detection.pdf  # optional
-# img: assets/img/wip/lie-detection.jpg  # optional
-abstract: "Can citizens detect political deception? In a survey experiment, I elicit truth judgments from U.S. respondents about real political statements drawn from a professional fact-checking organization. Participants assess the veracity of each statement under randomized attribution conditions—some with partisan source cues, others without. I find that aggregate perceptions reliably track the truth: more accurate statements are rated as more truthful, even in the presence of partisan bias. While attribution increases polarization, it does not eliminate responsiveness to factual content. These findings suggest that political lie detection is possible through the aggregation of individual judgments, and that truth continues to matter even in a polarized political environment."
-# draft: |
-#   ## Current Status
-#   Analysis in progress...
+pdf_public: true
+pdf: "/assets/pdf/working-papers/Veracity_Judgments___PRQ.pdf"
+abstract: "Political elites routinely make factual claims, and citizens must decide whether to believe them. Yet partisan identity may color these judgments, especially when the speaker is aligned with or opposed to one’s own political party. While prior work documents partisan bias in factual belief formation, the degree to which such bias distorts individuals’ ability to distinguish truth from falsehood remains unclear. This paper examines the influence of partisan source cues on veracity judgments using real-world political statements rated by independent fact checkers. I distinguish between two components of belief formation: individuals’ ability to discern truth from falsehood, and their general tendency toward credulousness. Across survey experiments, I find that partisan cues reduce confidence in claims from opposing-party elites. Although discernment is diminished, it is not eliminated, and the reduction does not systematically vary with partisan alignment. By varying the truthfulness of claims as well as their partisan attribution, the design reveals a distinction that conventional party-cue experiments cannot identify. These findings suggest that, even in a polarized environment, partisanship may shape belief calibration more than belief accuracy—revealing important limits to partisan motivated reasoning."
 ---
-

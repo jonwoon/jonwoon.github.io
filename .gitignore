@@ -9,3 +9,5 @@ _site
 Gemfile.lock
 vendor
 
+# Manuscripts supplied for private reference only
+/project-status/working-papers/private/

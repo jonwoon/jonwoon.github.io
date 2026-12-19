@@ -1,19 +1,16 @@
 ---
 layout: page
-title: The Social Production of Ignorance
-short_title: Ignorance of History
-subtitle: Historical Knowledge, Identity, and Perceptions of Racism in U.S. National Survey Samples
-description: How identity and historical awareness shape what people see as racism
+title: "Who Sees Racism?"
+subtitle: "Identity, History, and the Politics of Ignorance"
+full_title: "Who Sees Racism? Identity, History, and the Politics of Ignorance"
+short_title: "Who Sees Racism?"
+description: "How historical knowledge and racial identity shape recognition of interpersonal and systemic racism."
+authors:
+  - "Jonathan Woon"
 category: Race and History
 importance: 1
 status: under review
-# pdf: assets/papers/social-production-ignorance.pdf  # optional
-# img: assets/img/wip/social-ignorance.jpg  # optional - add image path if you have one
-abstract: "Public understanding of racism in the United States remains deeply divided, epecially over the role of systemic forces in shaping racial inequality. This study tests two complementary psychological mechanisms that may contribute to these divisions. Drawing on the epistemology of ignorance framework, I examine the Marley Hypothesis—which links awareness of racial history to recognition of racism—and the Identity Relevance Hypothesis, which posits that racial identity shapes how race-related information is processed. 
-
-Across two preregistered studies with sizeable nationally diverse adult samples (Study 1: N = 981, Lucid; Study 2: N = 749, Prolific), I find consistent evidence that racial identity strength moderates perceptions of racism among both Black and white Americans. Support for the Marley Hypothesis is mixed, although historical knowledge is independently associated with increased recognition of racism across both studies. These findings underscore the dual role of information and identity in shaping racial attitudes."
-# draft: |
-#   ## Current Status
-#   Analysis in progress...
+pdf_public: true
+pdf: "/assets/pdf/working-papers/Woon.WhoSeesRacism.pdf"
+abstract: "Public understanding of racism in the United States remains deeply divided, especially over the role of systemic forces in shaping racial inequality. This paper investigates two proposed psychological mechanisms behind these divisions: the Marley Hypothesis, which links historical knowledge to recognition of racism, and the Identity Relevance Hypothesis, which emphasizes how group identity shapes interpretation of race-related information. Across two preregistered studies with large, nationally diverse adult samples (Study 1: N = 981, Lucid; Study 2: N = 749, Prolific), I assess whether historical knowledge and racial identity predict perceptions of racism in systemic and interpersonal forms. I find consistent support for the identity-based interpretation model: stronger racial identification is associated with greater perceived racism among Black Americans and lower perceived racism among white Americans. Support for the Marley Hypothesis is mixed; critical historical knowledge is positively associated with racism perceptions, but its role in explaining group differences is conditional on sample and attention quality. These findings reinforce prior research showing that attitudes toward racism reflect not only information deficits but also identity-based divides, underscoring how group identity conditions public understanding of historical injustice and resistance to structural explanations of inequality."
 ---
-

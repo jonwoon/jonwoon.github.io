@@ -1,0 +1,32 @@
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="{{ '/' | relative_url }}">Jonathan Woon</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" data-menu>Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Site">
+      {% assign here = page.url | split: '?' | first %}
+      {% for item in site.data.nav.main %}
+        {% assign current = false %}
+        {% if item.url == '/research/' and here contains '/research/' %}{% assign current = true %}{% endif %}
+        {% if item.url == '/publications/' %}
+          {% if here contains '/publications/' or here contains '/papers/' %}{% assign current = true %}{% endif %}
+        {% endif %}
+        {% if here == item.url %}{% assign current = true %}{% endif %}
+        {% if item.url == '/cv/' %}
+          <a href="{{ site.data.siteinfo.cv | relative_url }}">{{ item.label }}</a>
+        {% else %}
+          <a href="{{ item.url | relative_url }}"{% if current %} aria-current="page"{% endif %}>{{ item.label }}</a>
+        {% endif %}
+      {% endfor %}
+      {% if site.data.nav.more and site.data.nav.more.size > 0 %}
+      <span class="more" data-more>
+        <button class="more-btn" type="button" aria-label="More pages" aria-haspopup="true" aria-expanded="false">···</button>
+        <span class="more-menu" role="menu">
+          {% for item in site.data.nav.more %}
+            <a href="{{ item.url | relative_url }}" role="menuitem">{{ item.label }}</a>
+          {% endfor %}
+        </span>
+      </span>
+      {% endif %}
+    </nav>
+  </div>
+</header>

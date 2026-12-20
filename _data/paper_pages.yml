@@ -1,0 +1,17 @@
+# Plain-language paper pages. Only Awareness and Fairness has this copy so far.
+awareness-and-fairness:
+  epigraph: You do not take a person who, for years, has been hobbled by chains and liberate him, bring him up to the starting line of a race and then say, “You are free to compete with all the others,” and still justly believe that you have been completely fair.
+  epigraph_source: Lyndon B. Johnson, 1965
+  about:
+    - "Inequality usually has a history: earlier advantages shape who gets ahead later. Yet when people judge whether a system is fair, they often look only at who is working hardest now."
+    - "This study asks whether that changes once people see the history. In an online experiment, one player could take half of another player's earnings, and that early taking quietly tilted a later contest. Participants then chose between two rules: a contest that rewards performance but keeps the tilt, or a lottery that removes the tilt but ignores performance."
+  results: "Explaining the rules accurately didn't change what people chose. Spelling out the connection, that the earlier taking helps one player and hurts the other in the contest, raised support for the lottery from about a third to more than half."
+  conducted:
+    - title: Earn, and perhaps take
+      text: Two players solve anagrams for points. Player A may then take half of Player B's points, a choice shown to A only as a gain for themselves.
+    - title: Choose a rule
+      text: "Participants pick the fairer way to assign a high wage: a Proportional Contest, which rewards performance but carries the head start forward, or Random Selection, an equal-chance draw that erases it."
+    - title: Compete under it
+      text: Both players complete new tasks, and wages are paid under the rule that was chosen.
+  conducted_note: "Two preregistered studies on Prolific (N = 463 and N = 400). Participants were paid according to their choices and performance."
+  try_it: "Play the game in either role: earn points, decide whether to take, then choose the rule you think is fairest."

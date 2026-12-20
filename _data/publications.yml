@@ -115,12 +115,14 @@ papers:
   tags: [elections, lab, theory]
 - key: MinozziWoon:2016
   program: rules
+  secondary: truth
   tags: [information, lab, theory]
 - key: WoonCook:2015
   program: rules
   tags: [congress, observational, theory, measurement]
 - key: Woon:2014
   program: power
+  secondary: rules
   tags: [elections, institutions, lab]
 - key: AndersonWoon:2014
   program: rules
@@ -136,9 +138,11 @@ papers:
   tags: [congress, bargaining, observational]
 - key: Woon:2012
   program: power
+  secondary: rules
   tags: [elections, lab]
 - key: HWW:2011
   program: power
+  secondary: rules
   tags: [elections, collective, institutions, lab]
 - key: PopeWoon:2009
   program: power

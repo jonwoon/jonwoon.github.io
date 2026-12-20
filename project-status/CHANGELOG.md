@@ -73,3 +73,13 @@
 - Current SHA-256: `2b0e40e4357808382487cd5e603f0cd367213fc41f7c7910d4de9a8314242921`
 - Material changes:
   - Writing is The Reflective Wren: four latest essays from the Substack feed, and the Leadership, Bird by Bird flipbook. Current projects, publications, and writing remain uncommitted.
+
+## 2026-12-20T08:31:24-05:00 — Replace the October redesign briefing with the December local preview.
+
+- Previous version: [2026-12-20T083124-0500-status.md](history/2026-12-20T083124-0500-status.md)
+- Previous SHA-256: `2b0e40e4357808382487cd5e603f0cd367213fc41f7c7910d4de9a8314242921`
+- Current SHA-256: `008c81eb6cc251879d86eb1c7e4cc53c5bf3fc9aaa33c6e42cbdf764bb13f03b`
+- Material changes:
+  - December design is now the local site on branch december; October records remain the content source.
+  - Home, bio, research, publications, work in progress, writing, program, and paper pages are in the local preview.
+  - Remaining owner work includes fitted door images, portrait choice, copy edits, and placeholder teaching and leadership pages.

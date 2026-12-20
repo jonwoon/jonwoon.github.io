@@ -4,10 +4,8 @@
 # Published papers are bibliography keys. The sidebar uses shorttitle from
 # _bibliography/papers.bib. The cites in the prose match each paper's n.
 ---
-headline: What I study
-lede: Political institutions don’t produce outcomes on their own. Their effects depend
-  on how people respond to the rules, incentives, and information they encounter — and
-  on the beliefs, identities, and judgments they bring to political life.
+headline: Research
+lede: "My work is organized around two broad areas of emphasis: how rules shape outcomes and behavior, and how people navigate informational and fairness demands."
 umbrellas:
 - id: together
   title: Making Decisions Together

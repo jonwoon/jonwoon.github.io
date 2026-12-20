@@ -1,9 +1,8 @@
 ---
 layout: page
-permalink: /explore/
 title: explore
-description: Interactive demos, still in preparation
-nav: false
+heading: Explore
+permalink: /explore/
+lede: Playable versions of the experiments will live here.
 ---
-
-Playable versions of the experiments will live here. Nothing is ready to try yet.
+<p class="placeholder-note">Nothing is ready to try yet.</p>

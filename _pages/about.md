@@ -1,7 +1,6 @@
 ---
 layout: home
-title: about
+title: home
 permalink: /
-home: true
 description: People disagree. I study what politics does with that.
 ---

@@ -165,10 +165,10 @@ collections:
   news:
     defaults:
       layout: post
-    output: true
+    output: false
     permalink: /news/:path/
   projects:
-    output: true
+    output: false
     permalink: /projects/:path/
   wip:
     output: false
@@ -208,6 +208,13 @@ exclude:
   - Gemfile.lock
   - vendor
   - project-status
+  - README.md
+  - CONTRIBUTING.md
+  - news.html
+  - blog
+  - _archive
+  - _news
+  - _projects
 keep_files:
   - CNAME
   - .nojekyll
@@ -294,6 +301,7 @@ scholar:
   details_dir: bibliography
   details_layout: bibtex.html
   details_link: Details
+  bibtex_skip: true
 
   query: "@*"
   group_by: year

@@ -1,85 +1,20 @@
-<!DOCTYPE html>
-<html lang="{{ site.lang }}">
-
-  <!-- Head -->
-  <head>
-  {%- if page.redirect -%}
-    <meta http-equiv="refresh" content="3; url={{ site.baseurl }}/" />
-  {%- endif -%}
-  {% include head.html %}
-  </head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-4VSWFSSTB4"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-
-    gtag('config', 'G-4VSWFSSTB4');
-  </script>
-
-  <!-- Body -->
-  <body class="shell{% if page.home %} shell-home{% endif %}{% if page.research %} shell-research{% endif %}{% if page.current %} shell-current{% endif %}{% if page.publications %} shell-publications{% endif %}{% if page.writing %} shell-writing{% endif %}">
-    <a class="skip" href="#content">Skip to content</a>
-    <div class="shell-frame">
-      {%- include rail.html %}
-      <main id="content" class="shell-main"{% if page.home %} data-door="research"{% endif %}>
-        {% if page.home or page.research or page.current or page.publications or page.writing %}
-          {{ content }}
-        {% elsif page.toc and page.toc.sidebar %}
-          <div class="shell-legacy">
-            {% if page.toc.sidebar == "right" %}
-            <div class="row">
-              <div class="col-sm-9">
-                {{ content }}
-              </div>
-              <div class="col-sm-3">
-                <nav id="toc-sidebar" class="sticky-top"></nav>
-              </div>
-            </div>
-            {% else %}
-            <div class="row">
-              <div class="col-sm-3">
-                <nav id="toc-sidebar" class="sticky-top"></nav>
-              </div>
-              <div class="col-sm-9">
-                {{ content }}
-              </div>
-            </div>
-            {% endif %}
-          </div>
-        {% else %}
-          <div class="shell-legacy">
-            {{ content }}
-          </div>
-        {% endif %}
-      </main>
+<!doctype html>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title and page.title != 'home' %}{{ page.title | capitalize }} · {% endif %}Jonathan Woon</title>
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <div class="site">
+    {% include site-header.html %}
+    <div id="content">
+      {{ content }}
     </div>
-
-    <!-- JavaScripts -->
-    {% include scripts/jquery.html %}
-    {% include scripts/bootstrap.html %}
-    {% include scripts/masonry.html %}
-    {% include scripts/misc.html %}
-    {% include scripts/badges.html %}
-    {% include scripts/mathjax.html %}
-    {% include scripts/analytics.html %}
-    {% include scripts/wechatModal.html %}
-    <script src="{{ '/assets/js/rail.js' | relative_url }}"></script>
-    {% if page.home %}
-    <script src="{{ '/assets/js/doors.js' | relative_url }}"></script>
-    {% endif %}
-    {% if page.research %}
-    <script src="{{ '/assets/js/research.js' | relative_url }}"></script>
-    {% endif %}
-    {% if page.current %}
-    <script src="{{ '/assets/js/current.js' | relative_url }}"></script>
-    {% endif %}
-    {% if page.publications %}
-    <script src="{{ '/assets/js/publications.js' | relative_url }}"></script>
-    {% endif %}
-    {% if page.writing %}
-    <script src="{{ '/assets/js/writing.js' | relative_url }}"></script>
-    {% endif %}
-  </body>
+    {% include site-footer.html %}
+  </div>
+  <script src="{{ '/assets/js/site.js' | relative_url }}"></script>
+</body>
 </html>

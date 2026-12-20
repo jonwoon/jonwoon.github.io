@@ -1,0 +1,109 @@
+---
+layout: default
+---
+{% assign paper = page.record %}
+{% assign plain = paper.plain %}
+<div class="band">
+  <div class="band-inner paper-band">
+    <a class="program-link" href="{{ paper.program_url | relative_url }}">{{ paper.program_title }}</a>
+    <h1 class="paper-title">{{ paper.title }}</h1>
+    <div class="meta-row">
+      <span>{{ paper.status_line }}</span>
+      {% if paper.pdf != empty and paper.pdf %}<a href="{{ paper.pdf | relative_url }}">Read the draft (PDF) ↓</a>{% endif %}
+      {% if paper.publisher_url != empty and paper.publisher_url %}<a href="{{ paper.publisher_url }}">Publisher ↗</a>{% endif %}
+      {% if paper.authors != empty %}<button class="text-btn" type="button" data-cite="{{ paper.authors }}. {{ paper.title }}. {{ paper.status_line }}.">Cite</button>{% endif %}
+    </div>
+  </div>
+</div>
+<main class="paper-main">
+  {% if plain.epigraph %}
+  <blockquote>
+    <p>{{ plain.epigraph }}</p>
+    <span>{{ plain.epigraph_source }}</span>
+  </blockquote>
+  {% endif %}
+
+  {% if plain %}
+  <details class="qa" open>
+    <summary><h2>What is this study about?</h2><span class="mk" aria-hidden="true">+</span></summary>
+    <div class="qa-body">
+      {% if paper.question != empty %}<p class="question">{{ paper.question }}</p>{% endif %}
+      {% for paragraph in plain.about %}<p class="body">{{ paragraph }}</p>{% endfor %}
+    </div>
+  </details>
+  <details class="qa" open>
+    <summary><h2>What were the results?</h2><span class="mk" aria-hidden="true">+</span></summary>
+    <div class="qa-body">
+      <p class="body">{{ plain.results }}</p>
+      <figure class="chart">
+        <figcaption>
+          <strong>Describing the rules didn't move people. Showing the connection did.</strong>
+          <span style="display:block;font-size:14.5px;color:#5b636c">Share choosing Random Selection (the lottery) over the Proportional Contest. Thin line marks 50%.</span>
+        </figcaption>
+        <div>
+          <div style="display:flex;justify-content:space-between;margin-bottom:14px"><span class="prog-label">Study 1</span><span class="pub-meta">N = 463</span></div>
+          <div class="bar-row"><span>No description</span><span class="bar"><i style="width:39.7%"></i><b></b></span><span>39.7%</span></div>
+          <div class="bar-row"><span>Rules described</span><span class="bar"><i style="width:34.5%"></i><b></b></span><span>34.5%</span></div>
+          <p style="margin:8px 0 0;font-weight:600">No detectable difference</p>
+        </div>
+        <div>
+          <div style="display:flex;justify-content:space-between;margin-bottom:14px"><span class="prog-label">Study 2</span><span class="pub-meta">N = 400</span></div>
+          <div class="bar-row"><span>Rules described</span><span class="bar"><i style="width:34.7%"></i><b></b></span><span>34.7%</span></div>
+          <div class="bar-row"><span>Connection made explicit</span><span class="bar"><i class="hot" style="width:54.9%"></i><b></b></span><span>54.9%</span></div>
+          <p style="margin:8px 0 0;font-weight:600">+20 percentage points (95% CI 9 to 31)</p>
+        </div>
+      </figure>
+    </div>
+  </details>
+  <details class="qa">
+    <summary><h2>How was the study conducted?</h2><span class="mk" aria-hidden="true">+</span></summary>
+    <div class="qa-body">
+      <ol class="steps">
+        {% for step in plain.conducted %}
+        <li><span class="num">{{ forloop.index }}</span><span><strong>{{ step.title }}</strong><br>{{ step.text }}</span></li>
+        {% endfor %}
+      </ol>
+      <p class="pub-meta">{{ plain.conducted_note }}</p>
+    </div>
+  </details>
+  {% if plain.try_it %}
+  <details class="qa">
+    <summary><h2>Try it yourself</h2><span class="mk" aria-hidden="true">+</span></summary>
+    <div class="qa-body">
+      <p class="body">{{ plain.try_it }}</p>
+      <p class="placeholder-note">The playable version is not ready yet.</p>
+    </div>
+  </details>
+  {% endif %}
+  <details class="qa">
+    <summary><h2>Read the abstract</h2><span class="mk" aria-hidden="true">+</span></summary>
+    <div class="qa-body"><p class="body">{{ paper.abstract }}</p></div>
+  </details>
+  {% else %}
+  <details class="qa" open>
+    <summary><h2>Read the abstract</h2><span class="mk" aria-hidden="true">+</span></summary>
+    <div class="qa-body">
+      {% if paper.question != empty %}<p class="question">{{ paper.question }}</p>{% endif %}
+      <p class="body">{{ paper.abstract }}</p>
+    </div>
+  </details>
+  {% endif %}
+
+  <div class="connected">
+    <h2>Connected work</h2>
+    {% assign shown = 0 %}
+    {% for other in site.data.published %}
+      {% if other.program == paper.program and other.slug != paper.slug and shown < 3 %}
+        <a href="{{ other.url | relative_url }}">{{ other.short_title }} <span class="who">· {{ other.year }}</span></a>
+        {% assign shown = shown | plus: 1 %}
+      {% endif %}
+    {% endfor %}
+    {% for other in site.data.wip_records %}
+      {% if other.program == paper.program and other.slug != paper.slug and shown < 5 %}
+        <a href="{{ other.url | relative_url }}">{{ other.question }} <span class="who">· {{ other.short_title }}</span></a>
+        {% assign shown = shown | plus: 1 %}
+      {% endif %}
+    {% endfor %}
+    <a class="mono-link" href="{{ paper.program_url | relative_url }}">More from {{ paper.program_title }} →</a>
+  </div>
+</main>

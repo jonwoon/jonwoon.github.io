@@ -1,0 +1,122 @@
+# Work-in-progress roster. Titles follow the October 2026 CV, plus two extras.
+# Captions and questions come from current.yml or the matching _wip file.
+# Asymmetric Partisan Perceptions is assigned to Power, Contested for now.
+headline: Work in progress
+lede: >-
+  My current projects carry forward the idea that runs through all of my research:
+  institutions and evidence matter through how people understand them.
+why:
+  - "Most arguments about fairness are arguments about the present: who has what, and whether they earned it. But real inequalities are inherited. If people’s sense of justice depends on which of those stories they can see, then disagreement about fairness is partly disagreement about history."
+  - "Standard models treat voters as calculating actors in equilibrium. They struggle with familiar facts about elections: people turn out when their vote is almost never pivotal, momentum matters, and strategic voting fails where theory says it should succeed."
+going:
+  - From several directions at once. A theory paper asks whether justice should be judged by the path an outcome took or only by the outcome itself. Experiments build that history into the lab, and survey experiments carry the question to real inequalities.
+  - With Jonathan Bendor, I develop an account in which people represent elections as ordinary contests. A companion project sets equilibrium aside, modeling political behavior as something that adapts and evolves rather than something that is solved.
+papers:
+  - slug: awareness-and-fairness
+    file: awareness-fairness.md
+    title: "Awareness and Fairness: Structural Knowledge and Justice Judgments"
+    short_title: Awareness and Fairness
+    program: justice
+    question: Does knowing how inequality arose change what people think is fair?
+    summary: Experiments that vary only what participants know about the origins of unearned advantage; pilot results show a shift from merit toward opportunity and repair.
+    status: in progress
+  - slug: who-sees-racism
+    file: social-production-ignorance.md
+    title: "Who Sees Racism? Identity, History, and the Politics of Ignorance"
+    short_title: Who Sees Racism?
+    program: justice
+    question: Who recognizes racism as structural, and why?
+    summary: Two preregistered studies find racial identity strength moderates perceptions of racism; historical knowledge is independently associated with recognizing it.
+    status: revise and resubmit
+  - slug: linking-past-to-present
+    file: linking-past-present.md
+    title: Does Linking Past to Present Change Beliefs about Health Disparities and Structural Racism?
+    short_title: Linking Past to Present
+    program: justice
+    question: Does connecting past injustice to present health gaps change how people explain them?
+    summary: A preregistered experiment testing whether a narrative link between past and present raises awareness of disparities and structural attributions.
+    with: Yul Min Park
+    status: under review
+  - slug: path-independent-justice
+    file: path-independent-justice.md
+    title: "Path-Independent Justice: A Structural Criterion for Historical Repair"
+    short_title: Path-Independent Justice
+    program: justice
+    question: Should justice be judged by the path an outcome took, or only the outcome?
+    summary: A theory paper proposing a structural criterion for historical repair.
+    status: working paper
+  - slug: just-a-meme
+    file: memes-matter.md
+    title: "Just a Meme? When Official Communication Disrespects"
+    short_title: Just a Meme?
+    program: justice
+    question: Does official authorship make ridicule of people subject to state power more objectionable or more acceptable?
+    summary: A proposed survey experiment on immigration-enforcement memes posted by the U.S. Department of Homeland Security.
+    with: Yul Min Park
+    status: in progress
+  - slug: religious-compassion
+    file: religious-compassion.md
+    title: Religious Compassion and Political Attitudes
+    short_title: Religious Compassion
+    program: justice
+    question: Can reflecting on compassion soften support for exclusionary policies?
+    summary: A preregistered experiment tests whether reflecting on teachings of mercy, rather than secular civic values, reduces support for hardline immigration and humanitarian policies.
+    status: in progress
+  - slug: belief-elicitation
+    file: belief-elicitation-methods.md
+    title: Comparing Belief Elicitation Methods with Online Participants
+    short_title: Belief Elicitation
+    program: truth
+    question: Which belief-elicitation methods work best with online participants?
+    summary: A comparison of three widely used methods, incentivized and unincentivized, that makes their cognitive costs and accuracy directly observable.
+    with: Daniel Banko and Valeria Burdea
+    status: revise and resubmit
+  - slug: veracity-judgments
+    file: political-lie-detection.md
+    title: Veracity Judgments and the Limits of Partisan Bias
+    short_title: Veracity Judgments
+    program: truth
+    question: Can citizens tell political truth from political lies?
+    summary: "Respondents judge real fact-checked statements under randomized source cues. Aggregate judgments track the truth; partisan attribution increases polarization but does not eliminate responsiveness to the facts."
+    status: revise and resubmit
+  - slug: partisan-bias-second-order
+    file: partisan-bias-second-order.md
+    title: Partisan Bias in Second Order Beliefs
+    short_title: Second Order Beliefs
+    program: truth
+    question: How do partisans judge what others know?
+    summary: In-group partisans are seen as more knowledgeable than out-group partisans, a gap driven mainly by feelings toward each party rather than by party-specific knowledge.
+    with: Valeria Burdea and William Minozzi
+    status: in progress
+  - slug: party-norms-prevail
+    file: party-norms-prevail.md
+    title: Party Norms Prevail
+    short_title: Party Norms Prevail
+    program: power
+    question: Why do so few partisans cross over to vote in the other party’s primary?
+    summary: Two preregistered studies find that instrumental logic explains much of crossover voting, but internalized norms that crossing party lines is inappropriate suppress it.
+    with: Yul Min Park
+    status: under review
+  - slug: voting-as-fighting
+    title: "Voting as Fighting: Problem Representations and Political Behavior"
+    short_title: Voting as Fighting
+    program: power
+    question: What if voting is less like choosing and more like fighting?
+    summary: An account in which people represent elections as ordinary contests, tying effort, visible participation, momentum, and strategic-voting failures to institutions and representation.
+    with: Jonathan Bendor
+    status: in progress
+  - slug: beyond-equilibrium
+    title: "Beyond Equilibrium: Computational Theory and the Characterization of Political Systems"
+    short_title: Beyond Equilibrium
+    program: power
+    question: What do we learn by modeling political behavior as adaptation rather than equilibrium?
+    status: in progress
+  - slug: asymmetric-partisan-perceptions
+    file: asymmetric-partisan-perceptions.md
+    title: "Asymmetric Partisan Perceptions: Information, Affect, and the Influence of Partisanship on Perceptions of Parties"
+    short_title: Asymmetric Perceptions
+    program: power
+    question: How do partisans see the same political world through very different lenses?
+    summary: ANES analysis of how information and partisan affect shape perceptions of the two parties’ positions.
+    with: Matthew Tarpey
+    status: in progress

@@ -1,10 +1,10 @@
 # Jonathan Woon site redesign
 
-Last updated: 2026-12-20. Evidence cutoff: local branch `december` in `/Users/WOON/Projects/jonwoon.github.io`, uncommitted working tree on top of `3719190`. Preview is at http://127.0.0.1:4000. Nothing from `redesign` or `december` has been pushed. The live site is unchanged.
+Last updated: 2026-12-20. Evidence cutoff: local branch `december` in `/Users/WOON/Projects/jonwoon.github.io`, commit `63a7a24` plus uncommitted type-size changes. Preview is at http://127.0.0.1:4000. Nothing from `redesign` or `december` has been pushed. The live site is unchanged.
 
 ## Summary
 
-The December 2026 design is now the local site. October records remain the content source: bibliography, program assignments, research essays, working-paper notes, and writing. Pages are generated from those records. The live GitHub Pages site still deploys from `master` only.
+The December 2026 design is now the local site. October records remain the content source: bibliography, program assignments, research essays, working-paper notes, and writing. Pages are generated from those records. Jonathan accepted the larger type scale. Next work is page-by-page layout adjustments and a local editor for site text and paper inventory. The live GitHub Pages site still deploys from `master` only.
 
 ## Objective
 
@@ -12,24 +12,25 @@ Rebuild the public site in the December design, fill it with the settled October
 
 ## Current phase
 
-A local December preview is in place on `december`. Home, bio, research, program, publications, work in progress, paper, writing, CV, teaching, and leadership pages render. Teaching and leadership are placeholders. The work is not committed.
+A local December preview is in place on `december`. Home, bio, research, program, publications, work in progress, paper, writing, CV, teaching, and leadership pages render. Teaching and leadership are placeholders. The December rebuild is committed as `63a7a24`. The accepted type scale is in the local preview and is not committed. Layout adjustments and a content editor have not started.
 
 ## Confirmed
 
 Repository:
 
 - `redesign` is frozen at `3719190`.
-- `december` is the working branch, created from that commit.
+- `december` is the working branch. The December rebuild is commit `63a7a24`.
 - Do not push, merge, or edit the live site until Jonathan asks.
 - October data stays canonical. December pages are generated from it. There is no separate `_papers` collection.
 
 Design:
 
-- Sticky navy top bar. Nav: bio, research, publications, writing, ···, cv.
+- Sticky navy top bar. Nav: bio, research, publications, writing, cv, ···.
 - The ··· menu holds teaching and leadership placeholders.
 - CV opens the October 2026 PDF.
 - Source Serif 4 and IBM Plex Mono are self-hosted.
 - Phone layout is one column, captioned door photos, and a single menu button.
+- Jonathan accepted the larger type scale on 2026-12-20. Nav 16.5px, name 24px, home headline 44px, page titles 42px, body and ledes 20.5px, card titles 22px, card text 17px, footer and mono labels 15px. Layout width stays 1120px.
 
 Content:
 
@@ -44,6 +45,8 @@ Content:
 
 ## Provisional
 
+- Layout adjustments will be made page by page after Jonathan provides the list.
+- A local dashboard editor is wanted for site text, paper inventory, and status tracking. It should write the existing source files. It is not started.
 - Asymmetric Partisan Perceptions is assigned to Power, Contested until Jonathan confirms.
 - Program breadcrumbs name the area, which has no page of its own.
 - Door pictures are temporary handoff images, not fitted to the door proportions.
@@ -51,23 +54,26 @@ Content:
 
 ## Remaining owner work
 
-1. Make door images fitted to the door proportions.
-2. Choose illustration or photo for the portrait.
-3. Edit the October program essays, bio, and the work-in-progress closing copy.
-4. Write plain-language sections for the other papers.
-5. Replace the two templated 2025 abstracts: BurdeaWoon:2025 and MinozziWoon:2025.
-6. Write teaching and leadership pages.
-7. Confirm which working-paper PDFs may be public before any release.
-8. Confirm the program for Asymmetric Partisan Perceptions.
-9. Add abstracts for Voting as Fighting and Beyond Equilibrium.
-10. Decide whether program breadcrumbs should keep the area name or drop to Research.
-11. Design the phone layout more fully if the current one-column treatment is not enough.
+1. Provide the page and template layout adjustments.
+2. Make door images fitted to the door proportions.
+3. Choose illustration or photo for the portrait.
+4. Edit the October program essays, bio, and the work-in-progress closing copy.
+5. Write plain-language sections for the other papers.
+6. Replace the two templated 2025 abstracts: BurdeaWoon:2025 and MinozziWoon:2025.
+7. Write teaching and leadership pages.
+8. Confirm which working-paper PDFs may be public before any release.
+9. Confirm the program for Asymmetric Partisan Perceptions.
+10. Add abstracts for Voting as Fighting and Beyond Equilibrium.
+11. Decide whether program breadcrumbs should keep the area name or drop to Research.
+12. Design the phone layout more fully if the current one-column treatment is not enough.
 
 ## Leave behind
 
 - The October left-rail shell.
 - Publishing from `redesign` or `december`.
 - Replacing `papers.bib` with a new `_papers` collection.
+- Treating the Claude Design artboard as the size of the live browser page.
+- Editing site copy by hand in YAML as the long-term workflow.
 
 ## Sources
 

@@ -48,7 +48,7 @@ layout: default
       <ul style="margin:0;padding:12px 0 10px;list-style:none">
         {% for paper in program.listed %}
         <li style="display:flex;flex-direction:column;gap:6px;padding:14px 0;border-top:1px solid #d7dde4">
-          <a href="{{ paper.url | relative_url }}" style="font-size:17.5px;line-height:1.4;color:#14181d">{{ paper.title }}</a>
+          <a href="{{ paper.url | relative_url }}" style="font-size:19.5px;line-height:1.4;color:#14181d">{{ paper.title }}</a>
           <span class="v{% if paper.kind == 'working' %} work{% endif %}">{{ paper.status_line }}{% if paper.secondary == program.id %} · also {{ paper.program_title }}{% endif %}</span>
         </li>
         {% endfor %}

@@ -83,3 +83,22 @@
   - December design is now the local site on branch december; October records remain the content source.
   - Home, bio, research, publications, work in progress, writing, program, and paper pages are in the local preview.
   - Remaining owner work includes fitted door images, portrait choice, copy edits, and placeholder teaching and leadership pages.
+
+## 2026-12-20T08:55:29-05:00 — Record the committed December rebuild and the larger type trial.
+
+- Previous version: [2026-12-20T085529-0500-status.md](history/2026-12-20T085529-0500-status.md)
+- Previous SHA-256: `008c81eb6cc251879d86eb1c7e4cc53c5bf3fc9aaa33c6e42cbdf764bb13f03b`
+- Current SHA-256: `1a2e9e0bd18ebca23133c6797ce92ce13d6d7935d53cf59aff37d2c205c22a9a`
+- Material changes:
+  - December rebuild is committed on december as 63a7a24; type-size changes are still uncommitted.
+  - Type sizes are larger than the December spec, including the nav, after Jonathan found the local type too small.
+  - Layout width stays 1120px; the Claude artboard is no longer treated as the browser size.
+
+## 2026-12-20T09:41:18-05:00 — Record that the larger type scale is accepted and name the next work.
+
+- Previous version: [2026-12-20T094118-0500-status.md](history/2026-12-20T094118-0500-status.md)
+- Previous SHA-256: `1a2e9e0bd18ebca23133c6797ce92ce13d6d7935d53cf59aff37d2c205c22a9a`
+- Current SHA-256: `99dc94fccc5c53d94ef39edd4788deb1ab0db1c0ccb14e9ab83b92f9d2ed24d4`
+- Material changes:
+  - Jonathan accepted the larger type scale.
+  - Next work is page-by-page layout adjustments and a local editor for text and paper inventory.

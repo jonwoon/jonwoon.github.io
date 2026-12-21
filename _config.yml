@@ -215,6 +215,7 @@ exclude:
   - _archive
   - _news
   - _projects
+  - tools
 keep_files:
   - CNAME
   - .nojekyll

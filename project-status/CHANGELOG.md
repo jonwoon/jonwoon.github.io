@@ -149,3 +149,13 @@
 - Material changes:
   - Short pages now split leftover vertical space 1 part above the content and 2 parts below; long pages keep the usual top padding.
   - The CV nav link opens the October 2026 PDF in a new tab.
+
+## 2026-12-21T14:10:36-05:00 — Replace the program paragraph editor with one essay box and a cited-paper picker.
+
+- Previous version: [2026-12-21T141036-0500-status.md](history/2026-12-21T141036-0500-status.md)
+- Previous SHA-256: `00d4e6d43a990d4188e69f96c4d206e2a9bbe4e21a3f8bd7787d6a6483aa3263`
+- Current SHA-256: `9fc542ec27dfd6344768f96aa62965f20cac1e507fdd2e704a47fb4019e0edaa`
+- Material changes:
+  - Program essays in the local editor are now one text box with blank-line paragraphs and {text}[3] citation markup, followed by a picker for the matching papers.
+  - Page tweaks for publications spacing, nav order, 1:2 short-page alignment, and new-tab CV are committed as 82ca431.
+  - The local editor remains uncommitted.

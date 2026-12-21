@@ -5,17 +5,15 @@
     <nav class="nav" id="site-nav" aria-label="Site">
       {% assign here = page.url | split: '?' | first %}
       {% for item in site.data.nav.main %}
+        {% unless item.url == '/cv/' %}
         {% assign current = false %}
         {% if item.url == '/research/' and here contains '/research/' %}{% assign current = true %}{% endif %}
         {% if item.url == '/publications/' %}
           {% if here contains '/publications/' or here contains '/papers/' %}{% assign current = true %}{% endif %}
         {% endif %}
         {% if here == item.url %}{% assign current = true %}{% endif %}
-        {% if item.url == '/cv/' %}
-          <a href="{{ site.data.siteinfo.cv | relative_url }}">{{ item.label }}</a>
-        {% else %}
-          <a href="{{ item.url | relative_url }}"{% if current %} aria-current="page"{% endif %}>{{ item.label }}</a>
-        {% endif %}
+        <a href="{{ item.url | relative_url }}"{% if current %} aria-current="page"{% endif %}>{{ item.label }}</a>
+        {% endunless %}
       {% endfor %}
       {% if site.data.nav.more and site.data.nav.more.size > 0 %}
       <span class="more" data-more>
@@ -27,6 +25,11 @@
         </span>
       </span>
       {% endif %}
+      {% for item in site.data.nav.main %}
+        {% if item.url == '/cv/' %}
+          <a href="{{ site.data.siteinfo.cv | relative_url }}" target="_blank" rel="noopener noreferrer">{{ item.label }}</a>
+        {% endif %}
+      {% endfor %}
     </nav>
   </div>
 </header>

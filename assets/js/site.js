@@ -60,6 +60,8 @@
       groups.forEach(function (group) { group.remove(); });
 
       if (!grouped) {
+        list.classList.add("cards");
+        list.classList.remove("pub-groups");
         items.forEach(function (card) {
           card.hidden = false;
           list.appendChild(card);
@@ -68,6 +70,9 @@
         return;
       }
 
+      list.classList.remove("cards");
+      list.classList.add("pub-groups");
+      items.forEach(function (card) { card.hidden = true; });
       if (filters) filters.hidden = false;
       var programs = ["rules", "power", "truth", "justice"];
       var labels = {
@@ -87,7 +92,10 @@
         grid.className = "cards";
         items.forEach(function (card) {
           var match = card.dataset.program === id || card.dataset.secondary === id;
-          if (match) grid.appendChild(card);
+          if (match) {
+            card.hidden = false;
+            grid.appendChild(card);
+          }
         });
         if (grid.children.length) {
           block.appendChild(heading);

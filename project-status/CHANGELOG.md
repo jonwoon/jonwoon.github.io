@@ -102,3 +102,50 @@
 - Material changes:
   - Jonathan accepted the larger type scale.
   - Next work is page-by-page layout adjustments and a local editor for text and paper inventory.
+
+## 2026-12-20T09:45:37-05:00 — Commit the accepted type scale and add a local editor for site text and paper inventory.
+
+- Previous version: [2026-12-20T094537-0500-status.md](history/2026-12-20T094537-0500-status.md)
+- Previous SHA-256: `99dc94fccc5c53d94ef39edd4788deb1ab0db1c0ccb14e9ab83b92f9d2ed24d4`
+- Current SHA-256: `70fc6773bd204be3beebbc5441a9901b1182bbd388b12e6eec6453863c0005b0`
+- Material changes:
+  - Committed the accepted larger type scale as 4a55181.
+  - Built a local-only editor at http://127.0.0.1:4001 that inventories papers and writes existing source files.
+  - Left the editor uncommitted. Layout adjustments still wait for Jonathan's page list.
+
+## 2026-12-20T13:29:55-05:00 — Keep editor saves from rewriting whole YAML files, and record each save with a changelog and diff.
+
+- Previous version: [2026-12-20T132955-0500-status.md](history/2026-12-20T132955-0500-status.md)
+- Previous SHA-256: `70fc6773bd204be3beebbc5441a9901b1182bbd388b12e6eec6453863c0005b0`
+- Current SHA-256: `45ce969ddc9651b254612ccf9f3e9bcf4649dfc50a99ff164ea6092936679f59`
+- Material changes:
+  - Editor saves now change the edited fields and leave the rest of each source file as it is.
+  - Each save is recorded in the History tab with field changes and a file diff, and Undo last save restores the previous files.
+
+## 2026-12-20T16:20:58-05:00 — Add Markdown export and import so all site copy can be edited in one file.
+
+- Previous version: [2026-12-20T162058-0500-status.md](history/2026-12-20T162058-0500-status.md)
+- Previous SHA-256: `45ce969ddc9651b254612ccf9f3e9bcf4649dfc50a99ff164ea6092936679f59`
+- Current SHA-256: `34c3482e067c504b0a9c02ec1081f96fae77e82dfc08bede5ce7e20748a930c8`
+- Material changes:
+  - The editor can export all page, program, and paper copy to woon-site-copy.md and import that file back.
+  - Inventory now collapses the paper list when a paper is open, and program essays can add or remove paragraphs.
+
+## 2026-12-20T16:42:10-05:00 — Apply the first page tweaks and leave vertical alignment and CV opening as open decisions.
+
+- Previous version: [2026-12-20T164210-0500-status.md](history/2026-12-20T164210-0500-status.md)
+- Previous SHA-256: `34c3482e067c504b0a9c02ec1081f96fae77e82dfc08bede5ce7e20748a930c8`
+- Current SHA-256: `893428d86734cf6cdb2b0cbfb7c52a8017e8760fe0efd487a625f968044a0747`
+- Material changes:
+  - Nav order is now bio, research, publications, writing, ellipsis, cv, and an empty ellipsis menu is omitted.
+  - Publications controls have more space, and group-by-program keeps two cards per row on desktop, including a filtered program view.
+  - Short-page vertical alignment and CV frame versus new tab remain open.
+
+## 2026-12-20T21:39:56-05:00 — Apply 1:2 short-page alignment and open the CV in a new tab.
+
+- Previous version: [2026-12-20T213956-0500-status.md](history/2026-12-20T213956-0500-status.md)
+- Previous SHA-256: `893428d86734cf6cdb2b0cbfb7c52a8017e8760fe0efd487a625f968044a0747`
+- Current SHA-256: `00d4e6d43a990d4188e69f96c4d206e2a9bbe4e21a3f8bd7787d6a6483aa3263`
+- Material changes:
+  - Short pages now split leftover vertical space 1 part above the content and 2 parts below; long pages keep the usual top padding.
+  - The CV nav link opens the October 2026 PDF in a new tab.

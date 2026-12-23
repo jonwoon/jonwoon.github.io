@@ -9,13 +9,16 @@ layout: default
     <h1 class="paper-title">{{ paper.title }}</h1>
     <div class="meta-row">
       <span>{{ paper.status_line }}</span>
-      {% if paper.pdf != empty and paper.pdf %}<a href="{{ paper.pdf | relative_url }}">Read the draft (PDF) ↓</a>{% endif %}
+      {% if paper.pdf != empty and paper.pdf %}<a href="{{ paper.pdf | relative_url }}">{% if paper.kind == "working" %}Read the draft (PDF) ↓{% else %}PDF ↓{% endif %}</a>{% endif %}
       {% if paper.publisher_url != empty and paper.publisher_url %}<a href="{{ paper.publisher_url }}">Publisher ↗</a>{% endif %}
       {% if paper.authors != empty %}<button class="text-btn" type="button" data-cite="{{ paper.authors }}. {{ paper.title }}. {{ paper.status_line }}.">Cite</button>{% endif %}
     </div>
   </div>
 </div>
 <main class="paper-main">
+  {% if paper.kind == "working" and paper.question != empty %}
+  <p class="question">{{ paper.question }}</p>
+  {% endif %}
   {% if plain.epigraph %}
   <blockquote>
     <p>{{ plain.epigraph }}</p>
@@ -23,11 +26,10 @@ layout: default
   </blockquote>
   {% endif %}
 
-  {% if plain %}
+  {% if paper.slug == "awareness-and-fairness" and plain %}
   <details class="qa" open>
     <summary><h2>What is this study about?</h2><span class="mk" aria-hidden="true">+</span></summary>
     <div class="qa-body">
-      {% if paper.question != empty %}<p class="question">{{ paper.question }}</p>{% endif %}
       {% for paragraph in plain.about %}<p class="body">{{ paragraph }}</p>{% endfor %}
     </div>
   </details>
@@ -37,7 +39,7 @@ layout: default
       <p class="body">{{ plain.results }}</p>
       <figure class="chart">
         <figcaption>
-          <strong>Describing the rules didn't move people. Showing the connection did.</strong>
+          <strong>Describing the rules didn’t move people. Showing the connection did.</strong>
           <span style="display:block;font-size:17px;color:#5b636c">Share choosing Random Selection (the lottery) over the Proportional Contest. Thin line marks 50%.</span>
         </figcaption>
         <div>
@@ -75,15 +77,46 @@ layout: default
     </div>
   </details>
   {% endif %}
+  <details class="qa" data-abstract-heading>
+    <summary><h2>Read the abstract</h2><span class="mk" aria-hidden="true">+</span></summary>
+    <div class="qa-body"><p class="body">{{ paper.abstract }}</p></div>
+  </details>
+  {% elsif plain %}
+  <details class="qa" open>
+    <summary><h2>{{ plain.about_heading | default: "What is this study about?" }}</h2><span class="mk" aria-hidden="true">+</span></summary>
+    <div class="qa-body">
+      {% for paragraph in plain.about %}<p class="body">{{ paragraph }}</p>{% endfor %}
+    </div>
+  </details>
+  <details class="qa" open>
+    <summary><h2>{{ plain.results_heading | default: "What were the results?" }}</h2><span class="mk" aria-hidden="true">+</span></summary>
+    <div class="qa-body">
+      {% if plain.results.first %}
+        {% for paragraph in plain.results %}<p class="body">{{ paragraph }}</p>{% endfor %}
+      {% else %}
+        <p class="body">{{ plain.results }}</p>
+      {% endif %}
+      {% if plain.figure == "agenda" %}{% include figures/agenda.html %}{% endif %}
+      {% if plain.figure == "candidate-entry" %}{% include figures/candidate-entry.html %}{% endif %}
+      {% if plain.figure == "primaries" %}{% include figures/primaries.html %}{% endif %}
+      {% if plain.figure == "veracity" %}{% include figures/veracity.html %}{% endif %}
+      {% if plain.figure == "path-independent" %}{% include figures/path-independent.html %}{% endif %}
+    </div>
+  </details>
   <details class="qa">
+    <summary><h2>{{ plain.conducted_heading | default: "How was the study conducted?" }}</h2><span class="mk" aria-hidden="true">+</span></summary>
+    <div class="qa-body">
+      {% for paragraph in plain.conducted %}<p class="body">{{ paragraph }}</p>{% endfor %}
+    </div>
+  </details>
+  <details class="qa" data-abstract-heading>
     <summary><h2>Read the abstract</h2><span class="mk" aria-hidden="true">+</span></summary>
     <div class="qa-body"><p class="body">{{ paper.abstract }}</p></div>
   </details>
   {% else %}
-  <details class="qa" open>
-    <summary><h2>Read the abstract</h2><span class="mk" aria-hidden="true">+</span></summary>
+  <details class="qa" open data-abstract-heading>
+    <summary><h2>Abstract</h2><span class="mk" aria-hidden="true">+</span></summary>
     <div class="qa-body">
-      {% if paper.question != empty %}<p class="question">{{ paper.question }}</p>{% endif %}
       <p class="body">{{ paper.abstract }}</p>
     </div>
   </details>
@@ -91,19 +124,34 @@ layout: default
 
   <div class="connected">
     <h2>Connected work</h2>
-    {% assign shown = 0 %}
-    {% for other in site.data.published %}
-      {% if other.program == paper.program and other.slug != paper.slug and shown < 3 %}
-        <a href="{{ other.url | relative_url }}">{{ other.short_title }} <span class="who">· {{ other.year }}</span></a>
-        {% assign shown = shown | plus: 1 %}
-      {% endif %}
-    {% endfor %}
-    {% for other in site.data.wip_records %}
-      {% if other.program == paper.program and other.slug != paper.slug and shown < 5 %}
-        <a href="{{ other.url | relative_url }}">{{ other.question }} <span class="who">· {{ other.short_title }}</span></a>
-        {% assign shown = shown | plus: 1 %}
-      {% endif %}
-    {% endfor %}
+    {% if plain.related %}
+      {% for slug in plain.related %}
+        {% for other in site.data.published %}
+          {% if other.slug == slug %}
+            <a href="{{ other.url | relative_url }}">{{ other.short_title }} <span class="who">· {{ other.year }}</span></a>
+          {% endif %}
+        {% endfor %}
+        {% for other in site.data.wip_records %}
+          {% if other.slug == slug %}
+            <a href="{{ other.url | relative_url }}">{{ other.short_title }} <span class="who">· working paper</span></a>
+          {% endif %}
+        {% endfor %}
+      {% endfor %}
+    {% else %}
+      {% assign shown = 0 %}
+      {% for other in site.data.published %}
+        {% if other.program == paper.program and other.slug != paper.slug and shown < 3 %}
+          <a href="{{ other.url | relative_url }}">{{ other.short_title }} <span class="who">· {{ other.year }}</span></a>
+          {% assign shown = shown | plus: 1 %}
+        {% endif %}
+      {% endfor %}
+      {% for other in site.data.wip_records %}
+        {% if other.program == paper.program and other.slug != paper.slug and shown < 5 %}
+          <a href="{{ other.url | relative_url }}">{{ other.short_title }} <span class="who">· working paper</span></a>
+          {% assign shown = shown | plus: 1 %}
+        {% endif %}
+      {% endfor %}
+    {% endif %}
     <a class="mono-link" href="{{ paper.program_url | relative_url }}">More from {{ paper.program_title }} →</a>
   </div>
 </main>

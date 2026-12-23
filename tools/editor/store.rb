@@ -11,7 +11,7 @@ require_relative "essay"
 module EditorStore
   ROOT = File.expand_path("../..", __dir__)
   PROGRAMS = {
-    "rules" => "Democracy's Rules",
+    "rules" => "Democracy’s Rules",
     "power" => "Power, Contested",
     "truth" => "Truth, Mediated",
     "justice" => "The Scope of Justice"

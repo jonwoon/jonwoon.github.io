@@ -3,7 +3,7 @@ layout: page
 title: research
 heading: Research
 permalink: /research/
-lede: "My work is organized around two broad areas of emphasis: how rules shape outcomes and behavior, and how people navigate informational and fairness demands."
+lede: "My research has two broad areas of emphasis: how political rules shape behavior and collective outcomes, and how people navigate questions concerning information and fairness. I’ve organized my work into four overlapping themes that bring out connections across individual studies."
 links:
   - label: See what I’m working on now
     url: /work-in-progress/

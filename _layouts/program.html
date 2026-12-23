@@ -13,14 +13,19 @@ layout: default
   </div>
 </div>
 <main class="program-main">
+  <div class="program-lead">
+    <p class="program-question">{{ program.question }}</p>
+    {% if program.take != empty %}
+    <p class="program-take">{{ program.take }}</p>
+    {% endif %}
+  </div>
   <div class="xgrid">
     <div>
-      <p class="question">{{ program.question }}</p>
       <div class="essay-body">
         {% for paragraph in program.paragraphs %}
         <p>
           {% for segment in paragraph %}
-          <span class="seg"{% if segment.cites.size > 0 %} data-cites="{{ segment.cites | join: ',' }}"{% endif %}>{{ segment.text }}{% if segment.cites.size > 0 %}<sup>{{ segment.cites | join: ', ' }}</sup>{% endif %}</span>
+          <span class="seg"{% if segment.cites.size > 0 %} data-cites="{{ segment.cites | join: ',' }}"{% endif %}>{{ segment.text }}{% if segment.cites.size > 0 %}<sup>{{ segment.cites | join: ',' }}</sup>{% endif %}</span>
           {% endfor %}
         </p>
         {% endfor %}
@@ -49,7 +54,7 @@ layout: default
         {% for paper in program.listed %}
         <li style="display:flex;flex-direction:column;gap:6px;padding:14px 0;border-top:1px solid #d7dde4">
           <a href="{{ paper.url | relative_url }}" style="font-size:19.5px;line-height:1.4;color:#14181d">{{ paper.title }}</a>
-          <span class="v{% if paper.kind == 'working' %} work{% endif %}">{{ paper.status_line }}{% if paper.secondary == program.id %} · also {{ paper.program_title }}{% endif %}</span>
+          <span class="v{% if paper.kind == 'working' %} work{% endif %}">{{ paper.program_line }}{% if paper.secondary == program.id %} · also {{ paper.program_title }}{% endif %}</span>
         </li>
         {% endfor %}
       </ul>

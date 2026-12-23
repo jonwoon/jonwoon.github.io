@@ -8,7 +8,7 @@ module Jekyll
     priority :low
 
     PROGRAMS = {
-      "rules" => { "title" => "Democracy's Rules", "slug" => "democracys-rules", "area" => "Making Decisions Together" },
+      "rules" => { "title" => "Democracy’s Rules", "slug" => "democracys-rules", "area" => "Making Decisions Together" },
       "power" => { "title" => "Power, Contested", "slug" => "power-contested", "area" => "Making Decisions Together" },
       "truth" => { "title" => "Truth, Mediated", "slug" => "truth-mediated", "area" => "Making Sense of Politics" },
       "justice" => { "title" => "The Scope of Justice", "slug" => "scope-of-justice", "area" => "Making Sense of Politics" }
@@ -27,6 +27,7 @@ module Jekyll
         published_record(entry, assignments[entry.key.to_s] || {})
       end
       published.sort_by! { |paper| [-paper["year"].to_i, paper["title"]] }
+      published.each { |paper| paper["plain"] = (site.data["paper_pages"] || {})[paper["slug"]] }
 
       wip = Array(working["papers"]).map { |item| working_record(site, item) }
 
@@ -68,6 +69,7 @@ module Jekyll
         "secondary" => secondary,
         "secondary_title" => PROGRAMS.dig(secondary, "title").to_s,
         "status_line" => [year, journal].reject(&:empty?).join(" · "),
+        "program_line" => [year, journal].reject(&:empty?).join(" · "),
         "question" => first_sentence(plain(entry[:abstract])),
         "plain" => nil
       }
@@ -86,13 +88,13 @@ module Jekyll
         "key" => slug,
         "slug" => slug,
         "url" => "/papers/#{slug}/",
-        "title" => item["title"].to_s,
-        "short_title" => item["short_title"].to_s.empty? ? item["title"].to_s : item["short_title"].to_s,
-        "authors" => authors_from_wip(front, item["with"]),
+        "title" => curly(item["title"].to_s),
+        "short_title" => curly(item["short_title"].to_s.empty? ? item["title"].to_s : item["short_title"].to_s),
+        "authors" => curly(authors_from_wip(front, item["with"])),
         "year" => date[0, 4],
         "journal" => "",
         "cite" => "",
-        "abstract" => front["abstract"].to_s,
+        "abstract" => curly(front["abstract"].to_s),
         "publisher_url" => "",
         "pdf" => pdf,
         "program" => program,
@@ -101,8 +103,10 @@ module Jekyll
         "secondary" => "",
         "secondary_title" => "",
         "status_line" => working_status(status, date),
-        "question" => item["question"].to_s,
-        "summary" => item["summary"].to_s,
+        "program_line" => [date[0, 4], "working paper"].reject(&:empty?).join(" · "),
+        "draft_date" => format_month(date),
+        "question" => curly(item["question"].to_s),
+        "summary" => curly(item["summary"].to_s),
         "with" => item["with"].to_s,
         "plain" => (site.data["paper_pages"] || {})[slug]
       }
@@ -119,9 +123,10 @@ module Jekyll
           programs << {
             "id" => id,
             "slug" => meta["slug"],
-            "title" => program["title"].to_s,
-            "area" => umbrella["title"].to_s,
-            "question" => program["question"].to_s,
+            "title" => curly(program["title"].to_s),
+            "area" => curly(umbrella["title"].to_s),
+            "question" => curly(program["question"].to_s),
+            "take" => curly(program["take"].to_s),
             "paragraphs" => essay_paragraphs(program),
             "cited" => cited,
             "listed" => listed,
@@ -138,12 +143,12 @@ module Jekyll
           match = find_wip(wip, paper["title"].to_s)
           next unless match
 
-          match.merge("n" => paper["n"].to_s, "venue" => match["status_line"])
+          match.merge("n" => paper["n"].to_s, "venue" => match["program_line"])
         else
           match = published.find { |item| item["key"] == paper["key"].to_s }
           next unless match
 
-          match.merge("n" => paper["n"].to_s, "venue" => [match["journal"], match["year"]].reject(&:empty?).join(", "))
+          match.merge("n" => paper["n"].to_s, "venue" => match["program_line"])
         end
       end.compact
     end
@@ -158,7 +163,7 @@ module Jekyll
       Array(program["paragraphs"]).map do |segments|
         Array(segments).map do |segment|
           {
-            "text" => segment["text"].to_s,
+            "text" => curly(segment["text"].to_s),
             "cites" => segment["cites"].to_s.split(",").map(&:strip).reject(&:empty?)
           }
         end
@@ -283,7 +288,20 @@ module Jekyll
     def plain(value)
       return "" if value.nil?
 
-      value.to_s.gsub(/\\&/, "&").gsub(/[{}]/, "").gsub(/\s+/, " ").strip
+      curly(value.to_s.gsub(/\\&/, "&").gsub(/[{}]/, "").gsub(/\s+/, " ").strip)
+    end
+
+    def curly(text)
+      value = text.to_s
+      value = value.gsub(/(?<=\p{L})'(?=\p{L}|\z|[^\p{L}])/, "’")
+      opening = true
+      value.chars.map do |char|
+        next char unless char == '"'
+
+        mark = opening ? "“" : "”"
+        opening = !opening
+        mark
+      end.join
     end
   end
 end

@@ -159,3 +159,129 @@
   - Program essays in the local editor are now one text box with blank-line paragraphs and {text}[3] citation markup, followed by a picker for the matching papers.
   - Page tweaks for publications spacing, nav order, 1:2 short-page alignment, and new-tab CV are committed as 82ca431.
   - The local editor remains uncommitted.
+
+## 2026-12-21T14:32:41-05:00 — Record that the local editor is committed on december.
+
+- Previous version: [2026-12-21T143241-0500-status.md](history/2026-12-21T143241-0500-status.md)
+- Previous SHA-256: `9fc542ec27dfd6344768f96aa62965f20cac1e507fdd2e704a47fb4019e0edaa`
+- Current SHA-256: `c86652ceca2bba8bd803d79f6423176c5d6b6f7d6a35a141332c30a713359441`
+- Material changes:
+  - The local editor, Jekyll tools exclude, and editor history ignore are committed as 8b0c755.
+  - The editor remains local only and is still excluded from the public site.
+
+## 2026-12-21T21:29:22-05:00 — Apply the December 21 copy handoff and native paper figures on the local preview.
+
+- Previous version: [2026-12-21T212922-0500-status.md](history/2026-12-21T212922-0500-status.md)
+- Previous SHA-256: `c86652ceca2bba8bd803d79f6423176c5d6b6f7d6a35a141332c30a713359441`
+- Current SHA-256: `09fcb6a7290ec2117342311ef1afdb13f1f2c31749164346f3ed3d5332052800`
+- Material changes:
+  - Home, bio, research, publications, work in progress, writing, teaching, and the four program pages now use the December 21 handoff copy.
+  - Five exemplar papers now have plain-language sections and native HTML/SVG figures; Awareness and Fairness is unchanged.
+  - The flipbook QR domain https://wrenandreflection.com redirects to the live /wren-and-reflection/ page.
+  - The copy and figure update remains uncommitted on december.
+
+## 2026-12-21T21:56:24-05:00 — Show program takes and confirm three publication program assignments.
+
+- Previous version: [2026-12-21T215624-0500-status.md](history/2026-12-21T215624-0500-status.md)
+- Previous SHA-256: `09fcb6a7290ec2117342311ef1afdb13f1f2c31749164346f3ed3d5332052800`
+- Current SHA-256: `debfd142fe81630eee5d5c2be29ab1a62711ea2765c078761d881907acc90f8f`
+- Material changes:
+  - Woon:2007 is now Democracy's Rules; MinozziWoon:2013 is Truth, Mediated; MinozziWoon:2016 is Truth, Mediated with Democracy's Rules secondary.
+  - Program pages now show the organizing question across the full width, then the take, then a rule, then the essay and papers.
+  - The copy, figure, assignment, and take updates remain uncommitted on december.
+
+## 2026-12-21T22:33:06-05:00 — Record curly punctuation, the abstract-repeat fix, and the 29 published PDFs on the local site.
+
+- Previous version: [2026-12-21T223306-0500-status.md](history/2026-12-21T223306-0500-status.md)
+- Previous SHA-256: `debfd142fe81630eee5d5c2be29ab1a62711ea2765c078761d881907acc90f8f`
+- Current SHA-256: `9122083f3bd4158145a93d218946cd51b3bd20a086d380ebd6030f27a1893f25`
+- Material changes:
+  - User-facing apostrophes and quotation marks are curly. Democracy’s Rules now uses a curly apostrophe.
+  - Published papers without plain language no longer repeat the first sentence of the abstract in italics.
+  - All 29 published papers now have local PDFs copied from the Writing Corpus Papers folder.
+
+## 2026-12-22T08:02:09-05:00 — Record the new homepage door images and the recropped portrait.
+
+- Previous version: [2026-12-22T080209-0500-status.md](history/2026-12-22T080209-0500-status.md)
+- Previous SHA-256: `9122083f3bd4158145a93d218946cd51b3bd20a086d380ebd6030f27a1893f25`
+- Current SHA-256: `a8150e9a18ffd688f335ba8ff3f92a25392e933be2740b20a1e002994755a471`
+- Material changes:
+  - Homepage research and writing doors now use the tall images from website/materials, including the updated wren.
+  - The portrait illustration is recropped for the homepage door and the bio page.
+
+## 2026-12-22T21:55:23-05:00 — Replace the homepage research door with the watercolor mosaic-path image.
+
+- Previous version: [2026-12-22T215523-0500-status.md](history/2026-12-22T215523-0500-status.md)
+- Previous SHA-256: `a8150e9a18ffd688f335ba8ff3f92a25392e933be2740b20a1e002994755a471`
+- Current SHA-256: `7e63aa4ba8988cdd790efc9b1e99068de7a600444724b34052bd004288fdab1a`
+- Material changes:
+  - The homepage research door now uses Mosaic-topped research path in watercolor.png.
+
+## 2026-12-22T22:13:15-05:00 — Replace publications and work-in-progress cards with short list rows.
+
+- Previous version: [2026-12-22T221315-0500-status.md](history/2026-12-22T221315-0500-status.md)
+- Previous SHA-256: `7e63aa4ba8988cdd790efc9b1e99068de7a600444724b34052bd004288fdab1a`
+- Current SHA-256: `3bbf5363e0c2f319ea4c1eae44b2695717312db379406a6ecbef57032f2ca7f1`
+- Material changes:
+  - Publications and work in progress now use list rows with year or status, journal or program, title, and authors or summary.
+  - Abstract, Publisher, PDF, and More sit on the author or summary line so rows stay short. Link placement is still provisional.
+  - The list layout is visible in the local preview and remains uncommitted.
+
+## 2026-12-22T22:25:05-05:00 — Simplify the work-in-progress rows and drop alternating list bands.
+
+- Previous version: [2026-12-22T222505-0500-status.md](history/2026-12-22T222505-0500-status.md)
+- Previous SHA-256: `3bbf5363e0c2f319ea4c1eae44b2695717312db379406a6ecbef57032f2ca7f1`
+- Current SHA-256: `2bfac3ae17b8d99d97f278b2b15b4a28563601b179ccf5e2d916f30c90e400df`
+- Material changes:
+  - Work-in-progress rows now show only the latest draft month and year, with more room for the title and description.
+  - Abstract replaces the work-in-progress description, and More sits to the right of PDF.
+  - Publications and work-in-progress rows use the page background, with rules between rows and a highlight only on hover or focus.
+  - Eight working papers still have no manuscript date, so those list rows leave the date blank.
+
+## 2026-12-22T22:32:33-05:00 — Tighten the work-in-progress list rules, paragraph spacing, and coauthor placement.
+
+- Previous version: [2026-12-22T223233-0500-status.md](history/2026-12-22T223233-0500-status.md)
+- Previous SHA-256: `2bfac3ae17b8d99d97f278b2b15b4a28563601b179ccf5e2d916f30c90e400df`
+- Current SHA-256: `5b7c15cf187a66905a4b5d66a8319e7ed7d3b41fb30867aa912a7509c13c22f1`
+- Material changes:
+  - The work-in-progress list now starts with a rule on the first row, and Why this direction no longer has its own rule above it.
+  - Why this direction and Where it’s going have extra space between paragraphs.
+  - Coauthor names now come first in each work-in-progress description so they stay visible.
+
+## 2026-12-22T22:37:50-05:00 — Show every publication year and keep the journal column to the journal only.
+
+- Previous version: [2026-12-22T223750-0500-status.md](history/2026-12-22T223750-0500-status.md)
+- Previous SHA-256: `5b7c15cf187a66905a4b5d66a8319e7ed7d3b41fb30867aa912a7509c13c22f1`
+- Current SHA-256: `7afc3e5124c93dc6566d89ea93e148d2b360a5962508c92a2dba7255a4c0697d`
+- Material changes:
+  - Every publications row now shows its year, including papers that share a year with the row above.
+  - The publications journal column no longer shows a secondary program.
+
+## 2026-12-22T22:45:28-05:00 — Put program-page venues on their own line, year first, and tighten citation superscripts.
+
+- Previous version: [2026-12-22T224528-0500-status.md](history/2026-12-22T224528-0500-status.md)
+- Previous SHA-256: `7afc3e5124c93dc6566d89ea93e148d2b360a5962508c92a2dba7255a4c0697d`
+- Current SHA-256: `747d88668cf83a6bb0fefb7383c0492ee17057d6af4e01afaec70d9e47491eb2`
+- Material changes:
+  - Program sidebar venues now start on a new line under the title.
+  - Program lists show year first, then journal, and working papers show working paper with the year when known.
+  - Multi-number citation superscripts no longer have extra space between numbers.
+
+## 2026-12-22T22:50:57-05:00 — Move working-paper questions to the top of paper pages, relabel connected work, and switch the abstract heading when open.
+
+- Previous version: [2026-12-22T225057-0500-status.md](history/2026-12-22T225057-0500-status.md)
+- Previous SHA-256: `747d88668cf83a6bb0fefb7383c0492ee17057d6af4e01afaec70d9e47491eb2`
+- Current SHA-256: `e97dd8b11c16cc1ec5ecd505e9da85e8a246700b6a0d241f73b6cd231671a816`
+- Material changes:
+  - Working-paper pages now show the research question at the top of the content, under the title.
+  - Connected work lists working papers by short title and working paper.
+  - The abstract heading reads Abstract while open and Read the abstract while closed.
+
+## 2026-12-22T22:54:43-05:00 — Remove the extra teaching-page rule and tighten the space above the course lists.
+
+- Previous version: [2026-12-22T225443-0500-status.md](history/2026-12-22T225443-0500-status.md)
+- Previous SHA-256: `e97dd8b11c16cc1ec5ecd505e9da85e8a246700b6a0d241f73b6cd231671a816`
+- Current SHA-256: `4517c2af295b239816ba1fbb3a7cf82dfb9da9aaf91223d5f6752e516f23189c`
+- Material changes:
+  - The teaching page now has one rule above the course lists.
+  - The course lists sit closer to that remaining rule.

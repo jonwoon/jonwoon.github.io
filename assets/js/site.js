@@ -33,6 +33,50 @@
     });
   });
 
+  document.querySelectorAll("[data-abstract-toggle]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var row = btn.closest("[data-card]");
+      if (!row) return;
+      var open = !row.classList.contains("is-abstract");
+      setWorkAbstract(row, open);
+      if (open) setWorkMore(row, false);
+    });
+  });
+
+  document.querySelectorAll("[data-more-toggle]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var row = btn.closest("[data-card]");
+      if (!row) return;
+      var open = !row.classList.contains("is-more");
+      setWorkMore(row, open);
+      if (open) setWorkAbstract(row, false);
+    });
+  });
+
+  function setWorkAbstract(row, open) {
+    var btn = row.querySelector("[data-abstract-toggle]");
+    var summary = row.querySelector("[data-summary]");
+    var abstract = row.querySelector("[data-abstract]");
+    row.classList.toggle("is-abstract", open);
+    if (btn) {
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+      btn.textContent = open ? (btn.dataset.closeLabel || "Abstract −") : (btn.dataset.openLabel || "Abstract +");
+    }
+    if (summary) summary.hidden = open;
+    if (abstract) abstract.hidden = !open;
+  }
+
+  function setWorkMore(row, open) {
+    var btn = row.querySelector("[data-more-toggle]");
+    var summary = row.querySelector("[data-summary]");
+    row.classList.toggle("is-more", open);
+    if (btn) {
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+      btn.textContent = open ? (btn.dataset.closeLabel || "More −") : (btn.dataset.openLabel || "More +");
+    }
+    if (summary) summary.classList.toggle(summary.dataset.clamp || "clamp1", !open);
+  }
+
   var pubs = document.querySelector("[data-pubs]");
   if (pubs) {
     var oldest = false;
@@ -60,7 +104,7 @@
       groups.forEach(function (group) { group.remove(); });
 
       if (!grouped) {
-        list.classList.add("cards");
+        list.classList.add("pub-list");
         list.classList.remove("pub-groups");
         items.forEach(function (card) {
           card.hidden = false;
@@ -70,13 +114,13 @@
         return;
       }
 
-      list.classList.remove("cards");
+      list.classList.remove("pub-list");
       list.classList.add("pub-groups");
       items.forEach(function (card) { card.hidden = true; });
       if (filters) filters.hidden = false;
       var programs = ["rules", "power", "truth", "justice"];
       var labels = {
-        rules: "Democracy's Rules",
+        rules: "Democracy’s Rules",
         power: "Power, Contested",
         truth: "Truth, Mediated",
         justice: "The Scope of Justice"
@@ -89,7 +133,7 @@
         var heading = document.createElement("h2");
         heading.textContent = labels[id];
         var grid = document.createElement("div");
-        grid.className = "cards";
+        grid.className = "pub-list";
         items.forEach(function (card) {
           var match = card.dataset.program === id || card.dataset.secondary === id;
           if (match) {
@@ -132,6 +176,7 @@
         render();
       });
     }
+    render();
   }
 
   var essay = document.querySelector(".essay-body");
@@ -158,6 +203,16 @@
       link.addEventListener("mouseleave", function () { light([]); });
     });
   }
+
+  document.querySelectorAll("details[data-abstract-heading]").forEach(function (details) {
+    var heading = details.querySelector("summary h2");
+    if (!heading) return;
+    function paint() {
+      heading.textContent = details.open ? "Abstract" : "Read the abstract";
+    }
+    paint();
+    details.addEventListener("toggle", paint);
+  });
 
   document.querySelectorAll("[data-cite]").forEach(function (btn) {
     btn.addEventListener("click", function () {

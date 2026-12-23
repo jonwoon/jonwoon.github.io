@@ -8,7 +8,7 @@ lede: Every published article. Work in progress is on
 lede_link: current projects
 programs:
 - id: rules
-  title: "Democracy's Rules"
+  title: "Democracy’s Rules"
   color: "#0f2137"
   deep: "#d2dae5"
 - id: power
@@ -114,8 +114,8 @@ papers:
   inferred: true
   tags: [elections, lab, theory]
 - key: MinozziWoon:2016
-  program: rules
-  secondary: truth
+  program: truth
+  secondary: rules
   tags: [information, lab, theory]
 - key: WoonCook:2015
   program: rules
@@ -131,7 +131,7 @@ papers:
   program: power
   tags: [elections, lab]
 - key: MinozziWoon:2013
-  program: rules
+  program: truth
   tags: [information, lab, theory]
 - key: WoonAnderson:2012
   program: rules
@@ -160,5 +160,5 @@ papers:
   program: rules
   tags: [congress, observational, theory]
 - key: Woon:2007
-  program: power
+  program: rules
   tags: [institutions, elections, observational]

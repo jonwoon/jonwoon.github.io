@@ -3,14 +3,14 @@
 # Asymmetric Partisan Perceptions is assigned to Power, Contested for now.
 headline: Work in progress
 lede: >-
-  My current projects carry forward the idea that runs through all of my research:
-  institutions and evidence matter through how people understand them.
+  My current projects build on longstanding interests in political behavior and collective decision-making while taking me in some new directions, particularly toward questions of knowledge, justice, and moral reasoning.
 why:
-  - "Most arguments about fairness are arguments about the present: who has what, and whether they earned it. But real inequalities are inherited. If people’s sense of justice depends on which of those stories they can see, then disagreement about fairness is partly disagreement about history."
-  - "Standard models treat voters as calculating actors in equilibrium. They struggle with familiar facts about elections: people turn out when their vote is almost never pivotal, momentum matters, and strategic voting fails where theory says it should succeed."
+  - For much of my career, I studied democratic institutions and political behavior without engaging very deeply with questions of justice. Although some of my experiments examined fairness in collective decisions, the moral dimensions of politics were not central to my research.
+  - In the aftermath of George Floyd’s murder, I began reflecting on what I could contribute through both academic leadership and scholarship. I also became more conscious of how limited my own knowledge of American racial history was. Learning more about that history led me to wonder how differences in historical knowledge might shape how people understand contemporary inequality and what to do about it.
 going:
-  - From several directions at once. A theory paper asks whether justice should be judged by the path an outcome took or only by the outcome itself. Experiments build that history into the lab, and survey experiments carry the question to real inequalities.
-  - With Jonathan Bendor, I develop an account in which people represent elections as ordinary contests. A companion project sets equilibrium aside, modeling political behavior as something that adapts and evolves rather than something that is solved.
+  - My interest in historical awareness has led me to consider both empirical and normative questions about justice. What makes history morally relevant? How should we understand the relationship between past injustice and present inequality, and what would constitute meaningful repair?
+  - I’m increasingly interested in how normative theory and empirical research can inform one another, particularly in the study of moral reasoning. I want to understand whether reflection and deliberation can help people reason more carefully about questions of justice, even when they continue to disagree.
+  - "Alongside these interests, I’m revisiting some foundational questions in positive political theory: how people represent the strategic situations they encounter, how those representations influence political behavior, and how computational approaches might help us characterize political systems without relying on equilibrium assumptions."
 papers:
   - slug: awareness-and-fairness
     file: awareness-fairness.md

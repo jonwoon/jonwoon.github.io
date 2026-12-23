@@ -2,10 +2,10 @@
 # How to edit this file, the bibliography, and the short titles:
 # project-status/EDITING.md
 # Published papers are bibliography keys. The sidebar uses shorttitle from
-# _bibliography/papers.bib. The cites in the prose match each paper's n.
+# _bibliography/papers.bib. The cites in the prose match each paper’s n.
 ---
 headline: Research
-lede: "My work is organized around two broad areas of emphasis: how rules shape outcomes and behavior, and how people navigate informational and fairness demands."
+lede: "My research has two broad areas of emphasis: how political rules shape behavior and collective outcomes, and how people navigate questions concerning information and fairness. I’ve organized my work into four overlapping themes that bring out connections across individual studies."
 umbrellas:
 - id: together
   title: Making Decisions Together
@@ -17,35 +17,37 @@ umbrellas:
   hot: "#c2cddb"
   programs:
   - id: rules
-    title: Democracy's Rules
-    question: How do political rules shape collective decisions?
-    take: What political rules accomplish depends on how authority is distributed
-      and how people use it.
+    title: Democracy’s Rules
+    question: How do democratic institutions channel individual motivations into collective outcomes, and how do people decide which institutions they want to govern them?
+    take: What democratic institutions accomplish depends on how authority is distributed and exercised, and on how the incentives for gaining power align with those for exercising it.
     tier: upper
     paragraphs:
-    - - text: 'Political rules distribute authority: who can propose a policy, block
-          an agreement, or make decisions on others’ behalf. I study how those
-          arrangements shape behavior and collective outcomes.'
+    - - text: Political institutions distribute authority and create opportunities for people to exercise it. I’m interested in how these arrangements shape the pursuit of individual goals and what people can accomplish collectively.
         cites: ''
-    - - text: In legislatures, institutional influence matters before a vote is cast.
+    - - text: My research on legislative politics examines how the distribution of power affects behavior at different stages of the legislative process.
         cites: ''
-      - text: " Greater influence over the agenda encourages legislators to propose
-          more moderate policies."
+      - text: " Legislators with greater influence over the agenda tend to pursue policy change rather than simply take positions for electoral purposes."
         cites: '1'
-      - text: " Bargaining arrangements also shape when agreements are reached and
-          whose preferences prevail."
-        cites: '2'
-    - - text: My experiments examine what happens when groups delegate decisions
-          to elected leaders.
+      - text: " Institutional arrangements also affect "
         cites: ''
-      - text: " Elections can help groups overcome free riding by selecting cooperative
-          leaders and replacing those who fail to cooperate."
+      - text: how long negotiations last
+        cites: '2'
+      - text: " and "
+        cites: ''
+      - text: what opportunities exist for policy change.
+        cites: '3'
+    - - text: In a series of experiments, I examine the possibilities and limitations of electoral delegation.
+        cites: ''
+      - text: " Elections can help groups overcome collective action problems by selecting leaders who are inclined to cooperate."
         cites: '4'
-      - text: " But accountability also depends on how voters evaluate leaders,"
-        cites: '5'
-      - text: " and people may prefer to retain electoral control even when an
-          alternative institution offers higher expected payoffs."
+      - text: " Although theoretical models suggest that reputational concerns can undermine accountability by encouraging politicians to pander, my experiments suggest these problems may be less severe than theory predicts."
+        cites: '5,7'
+    - - text: I am also interested in how people choose the institutions that govern them.
+        cites: ''
+      - text: " My historical research on malapportionment examines how voters’ economic interests shape their preferences over representation."
         cites: '6'
+      - text: " My experiments on institutional choice suggest that people value retaining democratic control even when they stand to benefit materially from delegating authority to an unaccountable decision-maker."
+        cites: '7'
     papers:
     - "n": '1'
       key: Woon:2008
@@ -58,56 +60,53 @@ umbrellas:
     - "n": '5'
       key: Woon:2012
     - "n": '6'
+      key: Woon:2007
+    - "n": '7'
       key: Woon:2014
   - id: power
     title: Power, Contested
-    question: How do parties, candidates, and voters shape the competition for power?
-    take: Competition for power depends on who enters, what parties stand for,
-      and how voters judge their choices.
+    question: How does the competition for political power shape who seeks office, what candidates and parties stand for, and how voters choose among them?
+    take: Political competition shapes the choices available to voters, but its consequences also depend on how candidates and voters understand and respond to the nature of the contest.
     tier: lower
     paragraphs:
-    - - text: Electoral competition begins before votes are cast. Who chooses to run,
-          what parties come to stand for, and how voters judge candidates all shape
-          the choices an election offers.
+    - - text: Electoral competition begins well before votes are cast. Political parties develop reputations through their actions in government, and those reputations shape the choices voters face. My research examines
         cites: ''
-    - - text: My research examines how party reputations connect governing to elections.
-        cites: ''
-      - text: " Congressional voting records help shape the ideological brands under
-          which candidates compete, especially challengers."
+      - text: " how parties acquire ideological reputations through their behavior in Congress"
         cites: '1'
-      - text: " But reputations for handling policy problems follow a different pattern:
-          they are closely tied to public approval of the president, with a less
-          consistent connection to evaluations of Congress."
+      - text: " and "
+        cites: ''
+      - text: how they acquire reputations for handling policy problems largely through the performance of presidents.
         cites: '2'
-    - - text: Competition also shapes who becomes a candidate.
+    - - text: Competition also influences who seeks office and how candidates present themselves. My experiments suggest that
         cites: ''
-      - text: " In laboratory experiments, women and men are equally likely to volunteer
-          when a representative is selected randomly, but women are less likely to
-          enter when selection requires an election. The difference depends on the
-          conditions of campaigning, rather than differences in ability."
+      - text: " aversion to electoral competition contributes to gender differences in candidate entry"
         cites: '3'
-      - text: " Other experiments show how competition shapes what candidates say:
-          expectations that opponents will exaggerate their qualifications can induce
-          dishonesty even when candidates’ and voters’ incentives are aligned."
+      - text: " and that "
+        cites: ''
+      - text: the expectation that other candidates will exaggerate their qualifications can lead even well-intentioned candidates to do the same.
         cites: '4'
-    - - text: My work on primaries asks whether nomination contests push candidates
-          toward ideological extremes.
+    - - text: Much of my research on elections focuses on primaries.
         cites: ''
-      - text: " Behavioral theory shows that primaries can encourage either moderation
-          or extremism, depending on candidates’ and voters’ beliefs about their
-          opponents. In laboratory experiments, primaries produce more ideologically
-          homogeneous parties without increasing the divergence of candidate positions."
+      - text: " My theoretical and experimental work examines how candidates’ strategic beliefs influence whether primaries lead to ideological polarization or greater ideological cohesion within parties."
         cites: '5'
-    - - text: Related studies examine voters’ choices in presidential primaries.
+      - text: " Related studies examine "
         cites: ''
-      - text: " Research on the 2016 Republican contest challenges the claim that Trump
-          won because his opponents failed to coordinate: his support was broader
-          than that account assumes."
+      - text: the nature of preferences among primary voters,
         cites: '6'
-      - text: " A survey experiment during the 2020 Democratic primary shows that
-          making electability salient can lead voters to base their choices solely
-          on perceived chances of winning."
+      - text: " "
+        cites: ''
+      - text: how voters weigh their candidate preferences against considerations of electability,
         cites: '7'
+      - text: " and "
+        cites: ''
+      - text: how partisan norms constrain strategic voting.
+        cites: '8'
+    - - text: I’m also interested in how people understand the nature of competition itself.
+        cites: ''
+      - text: " My work on strategic sophistication examines how people take into account their opponents’ incentives and learn from experience."
+        cites: '9'
+      - text: " In ongoing work, I explore how people’s tendency to think about elections as contests helps explain turnout, momentum, and other puzzling aspects of electoral behavior."
+        cites: '10'
     papers:
     - "n": '1'
       key: WoonPope:2008
@@ -123,6 +122,14 @@ umbrellas:
       key: Woon_etal:2020
     - "n": '7'
       key: MinozziWoon:2023
+    - "n": '8'
+      title: Party Norms Prevail
+      wip: true
+    - "n": '9'
+      key: ChaudoinWoon:2018
+    - "n": '10'
+      title: Voting as Fighting
+      wip: true
 - id: sense
   title: Making Sense of Politics
   question: How do people decide what is true, important, and fair?
@@ -134,93 +141,99 @@ umbrellas:
   programs:
   - id: truth
     title: Truth, Mediated
-    question: How do people learn from others when information comes through interested sources?
-    take: What people learn from others depends on how information is communicated,
-      interpreted, and discussed.
+    question: How do people come to know what they know when information and beliefs are mediated by others?
+    take: What we learn from others depends not only on the information they possess, but also on their motivations, our expectations of them, and the ways we exchange and evaluate information.
     tier: upper
     paragraphs:
-    - - text: Much of what people know about politics comes from others. I study how
-          people communicate and interpret information when their interests differ,
-          and how discussion shapes what groups come to believe.
+    - - text: Much of what we know about politics comes from other people. My work on strategic communication examines how people’s motivations influence what they choose to reveal and how others interpret their messages.
         cites: ''
-    - - text: In strategic communication experiments, people often reveal more
-          information than standard theory predicts.
-        cites: '1,2'
-      - text: " Senders exaggerate, but receivers can recognize that tendency and
-          still extract useful information. Competition between sources does not
-          necessarily improve decisions: a second opinion can add little value,"
-        cites: '2'
-      - text: " and in some settings communication deteriorates as exaggeration grows."
-        cites: '1'
-    - - text: Related work examines how the form of communication and the procedures
-          used in experiments shape behavior.
+      - text: " Exaggeration is common, yet people often recognize it and extract more useful information than theory predicts."
+        cites: '1,2,3'
+      - text: " Competition among information sources does not necessarily make us better informed."
+        cites: '2,3'
+    - - text: My work on political beliefs examines
         cites: ''
-      - text: " Exaggeration persists when people communicate in ordinary language
-          rather than numeric messages, although text messages can improve efficiency."
-        cites: '3'
-      - text: " Changing how participants make decisions can also change the strategies
-          they use."
-        cites: '6'
-      - text: " Work on belief measurement similarly examines how the demands of
-          elicitation procedures affect the beliefs people report."
-        cites: '5'
-    - - text: Communication matters for collective judgment as well.
-        cites: ''
-      - text: " In experiments where groups evaluate politically relevant claims,
-          discussion improves accuracy when individuals tend to be wrong, but reduces
-          it when individuals tend to be right. Deliberation can help people reason
-          together, but it can also build agreement around mistaken beliefs."
+      - text: " how partisan identities influence judgments about the truth of political claims"
         cites: '4'
+      - text: " and "
+        cites: ''
+      - text: how people perceive the beliefs of fellow partisans and political opponents.
+        cites: '5'
+      - text: " I’m particularly interested in the extent to which partisan bias distorts people’s understanding of the world."
+        cites: ''
+    - - text: I also study whether discussion helps groups arrive at accurate judgments.
+        cites: ''
+      - text: " Experiments on collective truth finding suggest that discussion can help groups overcome individual errors, but it can also lead them to converge on mistaken conclusions."
+        cites: '6'
+    - - text: Finally, I study how we as researchers learn what people believe. Some of this work examines
+        cites: ''
+      - text: how choices about experimental design, such as the forms of communication available to participants and the procedures used to elicit decisions, affect the behavior we observe.
+        cites: '7,8'
+      - text: " Other work examines "
+        cites: ''
+      - text: how elicitation procedures and their cognitive demands influence the beliefs people report.
+        cites: '9,10'
+      - text: " How we ask matters for what we learn."
+        cites: ''
     papers:
     - "n": '1'
-      key: MinozziWoon:2016
+      key: MinozziWoon:2013
     - "n": '2'
-      key: MinozziWoon:2019
+      key: MinozziWoon:2016
     - "n": '3'
-      key: MinozziWoon:2025
+      key: MinozziWoon:2019
     - "n": '4'
-      key: BurdeaWoon:2025
+      title: Veracity Judgments and the Limits of Partisan Bias
+      wip: true
     - "n": '5'
-      key: BurdeaWoon:2022
+      title: Partisan Bias in Second Order Beliefs
+      wip: true
     - "n": '6'
+      key: BurdeaWoon:2025
+    - "n": '7'
+      key: MinozziWoon:2025
+    - "n": '8'
       key: MinozziWoon:2020
+    - "n": '9'
+      key: BurdeaWoon:2022
+    - "n": '10'
+      title: Comparing Belief Elicitation Methods with Online Participants
+      wip: true
   - id: justice
     title: The Scope of Justice
-    question: What shapes who and what people include in their sense of justice?
-    take: The scope of justice depends on whose interests count and which inequalities
-      call for repair.
+    question: How do people decide whose interests matter and what considerations are relevant to questions of justice?
+    take: Judgments about justice depend on more than principles of fairness. They also depend on whose interests we recognize, what we know about the origins of inequality, and how we understand our obligations to others.
     tier: lower
     paragraphs:
-    - - text: Whose interests count, and what does fair treatment require? My research
-          examines these questions through collective decisions, historical inequality,
-          and political communication.
+    - - text: Democratic procedures can influence the extent to which people take others’ interests into account.
         cites: ''
-      - text: " Published experiments show that discussion before a vote can encourage
-          equal treatment, but can also help majorities coordinate at minorities’ expense."
+      - text: " My experiments on communication and majority voting show that discussion can encourage egalitarian choices, but it can also help majorities coordinate at the expense of minorities."
         cites: '1,2'
-    - - text: Current work asks how the origins of inequality matter for justice.
+    - - text: More recently, I’ve been interested in the significance of history for questions of justice.
         cites: ''
-      - text: " Does recognizing the link between historical extraction and present
-          opportunity change which institutions people consider fair?"
+      - text: " I study how knowledge of the origins of inequality and an understanding of the connection between past injustice and present circumstances shape judgments about fairness."
         cites: '3'
-      - text: " How can institutions repair injustice by weakening its continuing effects?"
+      - text: " These questions increasingly lead me into normative theory, where I develop criteria for evaluating whether institutions are effective in repairing historical injustices."
         cites: '4'
-      - text: " Related studies examine how historical knowledge and racial identity
-          shape recognition of racism,"
+    - - text: Related studies examine
+        cites: ''
+      - text: " how historical knowledge and racial identity shape people’s recognition of racism"
         cites: '5'
-      - text: " and whether connecting past injustice to present health disparities
-          changes explanations of inequality."
+      - text: " and "
+        cites: ''
+      - text: whether understanding the historical origins of health disparities changes how people explain those disparities.
         cites: '6'
-    - - text: Another project asks how people judge government communication that
-          ridicules those subject to state power. Does exclusion from political
-          membership diminish the respect someone deserves—and does official authorship
-          make ridicule more objectionable or more acceptable?
+    - - text: An emerging direction in my research concerns how moral reflection and deliberation influence the way people reason about justice and their obligations to others.
         cites: '7'
+    - - text: Another question concerns the moral boundaries of political communities.
+        cites: ''
+      - text: " Through studies of official political communication, I examine how people judge the treatment of those subject to state authority and whether perceptions of belonging influence the respect and consideration people believe others deserve."
+        cites: '8'
     papers:
     - "n": '1'
-      key: Woon_etal:2024
-    - "n": '2'
       key: ProninWoon:2023
+    - "n": '2'
+      key: Woon_etal:2024
     - "n": '3'
       title: Awareness and Fairness
       wip: true
@@ -235,5 +248,8 @@ umbrellas:
         and Structural Racism?
       wip: true
     - "n": '7'
+      title: Religious Compassion
+      wip: true
+    - "n": '8'
       title: Just a Meme?
       wip: true

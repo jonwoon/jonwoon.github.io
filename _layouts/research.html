@@ -1,0 +1,88 @@
+---
+layout: default
+---
+<div class="study" data-research data-program="">
+  <header class="study-head">
+    <h1 class="study-title">{{ site.data.research.headline }}</h1>
+    <p class="study-lede">{{ site.data.research.lede }}</p>
+  </header>
+
+  <div class="study-overview">
+    <div class="umb-row">
+      {% for umbrella in site.data.research.umbrellas %}
+      <section class="umb" data-umbrella="{{ umbrella.id }}" style="--c: {{ umbrella.color }};">
+        <div class="umb-head">
+          <img class="umb-figure" src="{{ umbrella.image | relative_url }}" alt="">
+          <div class="umb-copy">
+            <h2 class="umb-title">{{ umbrella.title }}</h2>
+            <p class="umb-q">{{ umbrella.question }}</p>
+          </div>
+        </div>
+        <span class="umb-rule" aria-hidden="true"></span>
+        <div class="umb-tabs">
+          {% for program in umbrella.programs %}
+          <a class="umb-tab" data-open="{{ program.id }}" href="#{{ program.id }}">{{ program.title }}</a>
+          {% endfor %}
+        </div>
+      </section>
+      {% endfor %}
+    </div>
+
+    <div class="stage">
+      {% for umbrella in site.data.research.umbrellas %}
+        {% for program in umbrella.programs %}
+        <div class="prog place-{{ program.id }} tier-{{ program.tier }}">
+          <div class="prog-namebox" data-open="{{ program.id }}" data-umbrella="{{ umbrella.id }}" style="--c: {{ umbrella.color }}; --tint: {{ umbrella.tint }}; --hot: {{ umbrella.hot }};">
+            <a class="prog-name" href="#{{ program.id }}">{{ program.title }}</a>
+            <span class="prog-line" aria-hidden="true"></span>
+          </div>
+          <a class="prog-card" data-open="{{ program.id }}" data-umbrella="{{ umbrella.id }}" href="#{{ program.id }}" style="--c: {{ umbrella.color }}; --tint: {{ umbrella.tint }}; --hot: {{ umbrella.hot }};">{{ program.question }}</a>
+        </div>
+        {% endfor %}
+      {% endfor %}
+    </div>
+  </div>
+
+  {% for umbrella in site.data.research.umbrellas %}
+    {% for program in umbrella.programs %}
+    <article class="program" id="{{ program.id }}" data-panel="{{ program.id }}" style="--c: {{ umbrella.color }}; --deep: {{ umbrella.deep }};">
+      <span class="program-band" aria-hidden="true"></span>
+      <div class="program-grid">
+        <div class="program-copy">
+          <p class="program-q">{{ program.question }}</p>
+          {% for para in program.paragraphs %}
+          <p>
+            {% for seg in para %}
+              {% if seg.cites != "" %}
+              <span class="cite" data-cites="{{ seg.cites }}" data-key="{{ forloop.parentloop.index }}-{{ forloop.index }}" tabindex="0">{{ seg.text }}<sup>{{ seg.cites }}</sup></span>
+              {% else %}
+              <span>{{ seg.text }}</span>
+              {% endif %}
+            {% endfor %}
+          </p>
+          {% endfor %}
+          <p class="take">{{ program.take }}</p>
+        </div>
+        <div class="papers">
+          <p class="papers-label">Papers</p>
+          {% for paper in program.papers %}
+          <a class="paper" data-n="{{ paper.n }}" href="{% if paper.wip %}{{ '/research/current/' | relative_url }}{% elsif paper.url %}{{ paper.url }}{% else %}{{ '/publications/' | relative_url }}{% endif %}">
+            <span class="paper-n">{{ paper.n }}</span>
+            <span class="paper-copy">
+              <span class="paper-title">{{ paper.title }}</span>
+              {% if paper.wip %}
+              <span class="paper-chip">Work in progress</span>
+              {% else %}
+              <span class="paper-venue">{{ paper.venue }}</span>
+              {% endif %}
+            </span>
+          </a>
+          {% endfor %}
+        </div>
+      </div>
+    </article>
+    {% endfor %}
+  {% endfor %}
+
+  <a class="study-back" href="{{ '/research/' | relative_url }}">← all four programs</a>
+</div>

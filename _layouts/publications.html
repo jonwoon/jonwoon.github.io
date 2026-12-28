@@ -1,0 +1,130 @@
+---
+layout: default
+---
+<div class="pubs" data-publications data-by="date" data-sel="all" data-asc="false">
+  <header class="pubs-head">
+    <h1 class="pubs-title">{{ site.data.publications.headline }}</h1>
+    <p class="pubs-lede">{{ site.data.publications.lede }} <a href="{{ '/research/current/' | relative_url }}">{{ site.data.publications.lede_link }}</a>.</p>
+  </header>
+
+  <div class="pubs-organize">
+    <div class="pub-modes">
+      <span class="pub-kicker">Organize by</span>
+      <button type="button" class="pub-mode is-on" data-by="date" aria-pressed="true">date</button>
+      <button type="button" class="pub-mode" data-by="program" aria-pressed="false">program</button>
+      <button type="button" class="pub-mode" data-by="topic" aria-pressed="false">topic</button>
+      <button type="button" class="pub-mode" data-by="method" aria-pressed="false">method</button>
+    </div>
+
+    <div class="pub-level">
+      <div class="pub-options" data-for="date">
+        <button type="button" class="pub-opt is-on" data-by="date" data-asc="false">newest first</button>
+        <button type="button" class="pub-opt" data-by="date" data-asc="true">oldest first</button>
+      </div>
+
+      {% assign total = site.data.publications.records | size %}
+      <div class="pub-options pub-options-program" data-for="program">
+        <button type="button" class="pub-opt" data-by="program" data-sel="all" data-label="All programs"><span class="pub-opt-label">All programs</span> <span class="pub-opt-n">{{ total }}</span></button>
+        <div class="pub-programs">
+          {% for program in site.data.publications.programs %}
+          {% assign count = 0 %}
+          {% for record in site.data.publications.records %}
+            {% if record.program == program.id %}{% assign count = count | plus: 1 %}{% endif %}
+          {% endfor %}
+          {% if count > 0 %}
+          <button type="button" class="pub-opt" data-by="program" data-sel="{{ program.id }}" data-label="{{ program.title }}" data-color="{{ program.color }}" style="--tint: {{ program.deep }}; --swatch: {{ program.color }};">
+            <span class="pub-swatch" aria-hidden="true"></span>
+            <span class="pub-opt-label">{{ program.title }}</span>
+            <span class="pub-opt-n">{{ count }}</span>
+          </button>
+          {% endif %}
+          {% endfor %}
+        </div>
+      </div>
+
+      {% assign kinds = "topic,method" | split: "," %}
+      {% for kind in kinds %}
+      <div class="pub-options" data-for="{{ kind }}">
+        <button type="button" class="pub-opt" data-by="{{ kind }}" data-sel="all" data-label="All {{ kind }}s"><span class="pub-opt-label">All {{ kind }}s</span> <span class="pub-opt-n">{{ total }}</span></button>
+        {% for tag in site.data.publications.tags %}
+          {% if tag.type == kind %}
+          {% assign count = 0 %}
+          {% for record in site.data.publications.records %}
+            {% if record.tags contains tag.key %}{% assign count = count | plus: 1 %}{% endif %}
+          {% endfor %}
+          {% if count > 0 %}
+          <button type="button" class="pub-opt" data-by="{{ kind }}" data-sel="{{ tag.key }}" data-label="{{ tag.label }}">
+            <span class="pub-opt-label">{{ tag.label }}</span>
+            <span class="pub-opt-n">{{ count }}</span>
+          </button>
+          {% endif %}
+          {% endif %}
+        {% endfor %}
+      </div>
+      {% endfor %}
+
+      <button type="button" class="pub-dir">newest first ⇅</button>
+    </div>
+    <p class="pub-note" hidden>Papers with more than one topic appear under each.</p>
+  </div>
+
+  <div class="pub-groups">
+    {% assign last_year = "" %}
+    {% for record in site.data.publications.records %}
+    <article class="pub-row{% if forloop.first %} is-first{% endif %}{% if record.year != last_year %} is-year{% unless forloop.first %} is-year-rule{% endunless %}{% else %} is-rule{% endif %}" data-key="{{ record.key }}" data-year="{{ record.year }}" data-program="{{ record.program }}" data-tags="{{ record.tags | join: ',' }}" data-order="{{ forloop.index }}" style="--c: {{ record.color }}; --deep: {{ record.deep }};">
+      <span class="pub-year">{{ record.year }}</span>
+      <div class="pub-main">
+        {% if record.abstract != "" %}
+        <button type="button" class="pub-title" aria-expanded="false">{{ record.title }}<span class="pub-hint"><span class="hint-closed">+ abstract</span><span class="hint-open">− abstract</span></span></button>
+        {% else %}
+        <p class="pub-title">{{ record.title }}</p>
+        {% endif %}
+        <p class="pub-authors">{{ record.authors }}</p>
+        <p class="pub-cite">{{ record.cite }}</p>
+        {% if record.chips.size > 0 %}
+        <div class="pub-tags">
+          {% for chip in record.chips %}
+          <button type="button" class="pub-tag pub-tag-{{ chip.type }}" data-tag="{{ chip.key }}" data-type="{{ chip.type }}">{{ chip.label }}</button>
+          {% endfor %}
+        </div>
+        {% endif %}
+        {% if record.abstract != "" %}
+        <div class="pub-abs">
+          <span class="pub-abs-label">Abstract</span>
+          <p>{{ record.abstract }}</p>
+        </div>
+        {% endif %}
+      </div>
+      <div class="pub-side">
+        <button type="button" class="pub-prog" data-program="{{ record.program }}">
+          <span class="pub-prog-swatch" aria-hidden="true"></span>
+          <span>{{ record.program_title }}{% if record.inferred %} °{% endif %}</span>
+        </button>
+        {% if record.url != "" or record.pdf != "" %}
+        <div class="pub-icons">
+          {% if record.url != "" %}
+          <span class="pub-icon">
+            <a href="{{ record.url }}" target="_blank" rel="noopener" aria-label="Journal page">
+              <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+            </a>
+            <span class="pub-tip">Journal page{% if record.host != "" %} · {{ record.host }}{% endif %}</span>
+          </span>
+          {% endif %}
+          {% if record.pdf != "" %}
+          <span class="pub-icon">
+            <a href="{{ record.pdf }}" aria-label="PDF">
+              <i class="fa-regular fa-file-pdf" aria-hidden="true"></i>
+            </a>
+            <span class="pub-tip">PDF</span>
+          </span>
+          {% endif %}
+        </div>
+        {% endif %}
+      </div>
+    </article>
+    {% assign last_year = record.year %}
+    {% endfor %}
+  </div>
+
+  <p class="pubs-foot"><a href="{{ '/research/' | relative_url }}">research by program →</a></p>
+</div>

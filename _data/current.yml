@@ -1,0 +1,197 @@
+# Current projects. Edit this file to change /research/current/.
+# How to edit it: project-status/EDITING.md
+# A project with no summary is listed without one. Do not add placeholder notes.
+---
+headline: What I’m working on
+lede: >-
+  My current projects carry forward the idea that runs through all of my research:
+  institutions and evidence matter through how people understand them. Two are taking
+  most of my attention.
+features:
+- id: history
+  title: When inequality has a history
+  program: The Scope of Justice
+  question: Does knowing how today’s inequality came about change what people think is fair?
+  color: "#35506b"
+  tint: "#d4dee6"
+  hot: "#c5d3de"
+  ground: "#d9e2e9"
+  lit: "#c7d3de"
+  hair: "#b4c2cf"
+  fig: "#d4dee6"
+  figure: Awareness and Fairness
+  take: What people think fairness requires depends on what they can see about how inequality arose.
+  projects: [pij, af, wsr, lpp, mm]
+  movements:
+  - label: Why it matters
+    paragraphs:
+    - - text: >-
+          Most arguments about fairness are arguments about the present: who has what,
+          and whether they earned it. But real inequalities are inherited. Advantages
+          extracted generations ago compound into gaps that look, from where we stand,
+          like differences in effort or luck. If people’s sense of justice depends on
+          which of those stories they can see, then disagreement about fairness is
+          partly disagreement about history.
+  - label: How I’m approaching it
+    paragraphs:
+    - - text: >-
+          From several directions at once. A theory paper asks whether justice should
+          be judged by the path an outcome took or only by the outcome itself.
+        cite: pij
+      - text: " An experimental framework builds that history into the lab: early decisions create unearned advantage, and I vary only what participants know about where it came from."
+        cite: af
+      - text: " Survey experiments carry the question to real inequalities: who recognizes racism as structural,"
+        cite: wsr
+      - text: " and whether linking past injustice to present-day health gaps changes how people explain them."
+        cite: lpp
+      - text: " A related project looks at how political memes make norm-breaking feel normal: another way what people see shapes what they will accept."
+        cite: mm
+  - label: What we’re finding
+    paragraphs:
+    - - text: >-
+          Pilot results suggest awareness does more than shift choices: participants
+          move from merit-based justifications toward arguments about opportunity and
+          repairing inherited disadvantage.
+        cite: af
+      - text: " Across two preregistered studies, the strength of racial identity shapes how both Black and white Americans perceive racism, and historical knowledge is independently associated with recognizing it."
+        cite: wsr
+- id: contest
+  title: Politics as a contest
+  program: Power, Contested
+  question: What if voting is less like choosing and more like fighting?
+  color: "#0f2137"
+  tint: "#d0d9e4"
+  hot: "#c2cddb"
+  ground: "#d2dae5"
+  lit: "#c2ccda"
+  hair: "#aebbcc"
+  fig: "#b9c6d6"
+  figure: Voting as Fighting
+  take: Elections may work less like a calculation and more like a fight people join.
+  projects: [vf, be]
+  movements:
+  - label: Why it matters
+    paragraphs:
+    - - text: >-
+          Standard models treat voters as calculating actors in equilibrium. They are
+          elegant, but they struggle with some of the most familiar facts about
+          elections: people turn out when their vote is almost never pivotal, momentum
+          matters, and strategic voting fails where theory says it should succeed. How
+          we explain those patterns shapes what we think elections ask of citizens, and
+          what representation they deliver.
+  - label: How I’m approaching it
+    paragraphs:
+    - - text: >-
+          With Jonathan Bendor, I develop an account in which people represent elections
+          as ordinary contests, fights won by effort and visible participation.
+        cite: vf
+      - text: " A companion project sets equilibrium aside, modeling political behavior as something that adapts and evolves rather than something that is solved."
+        cite: be
+      - text: " Both build on behavioral models of how people actually reason about strategic situations."
+  - label: What we’re finding
+    paragraphs:
+    - - text: >-
+          The contest account ties effort, visible participation, momentum, and
+          strategic-voting failures together, and links them to political institutions
+          and representation.
+        cite: vf
+programs:
+- id: power
+  title: Power, Contested
+  color: "#0f2137"
+- id: truth
+  title: Truth, Mediated
+  color: "#35506b"
+- id: justice
+  title: The Scope of Justice
+  color: "#35506b"
+projects:
+- id: vf
+  feature: contest
+  program: power
+  title: "Voting as Fighting: Contest Representation and Political Behavior"
+  question: What if voting is less like choosing and more like fighting?
+  summary: >-
+    An account in which people represent elections as ordinary contests, tying effort,
+    visible participation, momentum, and strategic-voting failures to institutions and
+    representation.
+  with: Jonathan Bendor
+- id: be
+  feature: contest
+  program: power
+  title: Computation and the Dynamics of Political Systems
+  question: What do we learn by modeling political behavior as adaptation rather than equilibrium?
+- id: pij
+  feature: history
+  program: justice
+  title: "Path-Independent Justice: A Structural Criterion for Historical Repair"
+  question: Should justice be judged by the path an outcome took, or only the outcome?
+  summary: A theory paper proposing a structural criterion for historical repair.
+- id: af
+  feature: history
+  program: justice
+  title: "Awareness and Fairness: Structural Knowledge and Justice Judgments"
+  question: Does knowing how inequality arose change what people think is fair?
+  summary: >-
+    Experiments that vary only what participants know about the origins of unearned
+    advantage; pilot results show a shift from merit toward opportunity and repair.
+- id: wsr
+  feature: history
+  program: justice
+  title: "Who Sees Racism? Identity, History, and the Politics of Ignorance"
+  question: Who recognizes racism as structural, and why?
+  summary: >-
+    Two preregistered studies find racial identity strength moderates perceptions of
+    racism; historical knowledge is independently associated with recognizing it.
+- id: lpp
+  feature: history
+  program: justice
+  title: Does Linking Past to Present Change Beliefs about Health Disparities and Structural Racism?
+  question: Does connecting past injustice to present health gaps change how people explain them?
+  summary: >-
+    A preregistered experiment testing whether a narrative link between past and present
+    raises awareness of disparities and structural attributions.
+- id: mm
+  feature: history
+  program: justice
+  title: Memes Matter
+  question: How do political memes make norm-breaking feel normal?
+- id: crossover
+  program: power
+  title: "Party Norms Prevail: Instrumental Voting and Resistance to Crossover Voting"
+  question: Why do so few partisans cross over to vote in the other party’s primary?
+  summary: >-
+    Two preregistered studies find that instrumental logic explains much of crossover
+    voting, but internalized norms that crossing party lines is inappropriate suppress
+    it, even among voters with strong incentives to cross.
+- id: veracity
+  program: truth
+  title: Veracity Judgments and the Limits of Partisan Bias
+  question: Can citizens tell political truth from political lies?
+  summary: >-
+    Respondents judge real fact-checked statements under randomized source cues.
+    Aggregate judgments track the truth; partisan attribution increases polarization
+    but does not eliminate responsiveness to the facts.
+- id: beliefs
+  program: truth
+  title: Partisan Bias in Second Order Beliefs
+  question: How do partisans judge what others know?
+  summary: >-
+    In-group partisans are seen as more knowledgeable than out-group partisans, a gap
+    driven mainly by feelings toward each party rather than by party-specific knowledge.
+- id: elicit
+  program: truth
+  title: Comparing Belief Elicitation Methods with Online Participants
+  question: Which belief-elicitation methods work best with online participants?
+  summary: >-
+    A comparison of three widely used methods, incentivized and unincentivized, that
+    makes their cognitive costs and accuracy directly observable.
+  with: Daniel Banko and Valeria Burdea
+- id: mercy
+  program: justice
+  title: Religious Compassion and Political Attitudes
+  question: Can reflecting on compassion soften support for exclusionary policies?
+  summary: >-
+    A preregistered experiment tests whether reflecting on teachings of mercy, rather
+    than secular civic values, reduces support for hardline immigration and humanitarian
+    policies.

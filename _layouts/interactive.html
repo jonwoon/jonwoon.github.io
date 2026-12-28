@@ -1,0 +1,52 @@
+---
+layout: default
+---
+<main class="wrap">
+  <div class="title-row">
+    <h1 class="page-title">{{ page.heading | default: page.title }}</h1>
+    <div class="title-side">
+      <div class="links">
+        <a href="{{ '/interactives/' | relative_url }}">All interactives</a>
+      </div>
+    </div>
+  </div>
+  <div class="block">
+    {{ content }}
+  </div>
+</main>
+<script>
+(function () {
+  var pages = document.querySelectorAll(".instruction-page");
+  if (!pages.length) return;
+  function syncHidden() {
+    pages.forEach(function (page) { page.hidden = !page.classList.contains("active"); });
+  }
+  if (document.getElementById("myCanvas")) {
+    var observer = new MutationObserver(syncHidden);
+    pages.forEach(function (page) { observer.observe(page, { attributes: true, attributeFilter: ["class"] }); });
+    syncHidden();
+    return;
+  }
+  var current = 0;
+  var prevBtn = document.getElementById("prevPageBtn");
+  var nextBtn = document.getElementById("nextPageBtn");
+  var indicator = document.getElementById("pageIndicator");
+  function paint() {
+    pages.forEach(function (page, i) {
+      page.classList.toggle("active", i === current);
+      page.hidden = i !== current;
+    });
+    if (indicator) indicator.textContent = "Page " + (current + 1) + " of " + pages.length;
+    if (prevBtn) prevBtn.disabled = current === 0;
+    if (nextBtn) nextBtn.disabled = current === pages.length - 1;
+  }
+  if (prevBtn) prevBtn.addEventListener("click", function () { if (current > 0) { current -= 1; paint(); } });
+  if (nextBtn) nextBtn.addEventListener("click", function () { if (current < pages.length - 1) { current += 1; paint(); } });
+  document.addEventListener("keydown", function (event) {
+    if (event.target.tagName === "INPUT" || event.target.tagName === "SELECT" || event.target.tagName === "TEXTAREA") return;
+    if (event.key === "ArrowLeft" && current > 0) { current -= 1; paint(); }
+    if (event.key === "ArrowRight" && current < pages.length - 1) { current += 1; paint(); }
+  });
+  paint();
+})();
+</script>

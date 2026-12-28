@@ -1,0 +1,18 @@
+headline: "People disagree. The politics of navigating differences is what I study."
+lede: "I’m a professor of political science at the University of Pittsburgh. I’m interested in how people make decisions together and how they make sense of the political world. My work draws on economics, psychology, and philosophy, with an emphasis on modeling, experimentation, and the study of political behavior and institutions."
+doors:
+  - key: bio
+    label: Bio
+    url: /bio/
+    image: /assets/img/site/portrait-door.png
+    image_alt: Portrait illustration of Jonathan Woon
+  - key: research
+    label: Research
+    url: /research/
+    image: /assets/img/site/research-door.png
+    image_alt: Illustration of people connected by a network of paths
+  - key: writing
+    label: Writing
+    url: /writing/
+    image: /assets/img/site/wren-pond.png
+    image_alt: A wren drinking at the edge of a pond

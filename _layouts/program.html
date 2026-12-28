@@ -1,0 +1,68 @@
+---
+layout: default
+---
+{% assign program = page.record %}
+<div class="band">
+  <div class="band-inner">
+    <nav class="crumb" aria-label="Breadcrumb">
+      <a href="{{ '/research/' | relative_url }}">Research</a>
+      <span aria-hidden="true">/</span>
+      <span>{{ program.area }}</span>
+    </nav>
+    <h1 class="program-name">{{ program.title }}</h1>
+  </div>
+</div>
+<main class="program-main">
+  <div class="program-lead">
+    <p class="program-question">{{ program.question }}</p>
+    {% if program.take != empty %}
+    <p class="program-take">{{ program.take }}</p>
+    {% endif %}
+  </div>
+  <div class="xgrid">
+    <div>
+      <div class="essay-body">
+        {% for paragraph in program.paragraphs %}
+        <p>
+          {% for segment in paragraph %}
+          <span class="seg"{% if segment.cites.size > 0 %} data-cites="{{ segment.cites | join: ',' }}"{% endif %}>{{ segment.text }}{% if segment.cites.size > 0 %}<sup>{% for n in segment.cites %}{% assign cited = false %}{% for paper in program.cited %}{% if paper.n == n %}{% assign cited = paper %}{% endif %}{% endfor %}{% if cited %}<a href="{{ cited.url | relative_url }}">{{ n }}</a>{% else %}{{ n }}{% endif %}{% unless forloop.last %},{% endunless %}{% endfor %}</sup>{% endif %}</span>
+          {% endfor %}
+        </p>
+        {% endfor %}
+      </div>
+    </div>
+    <aside class="side">
+      <h2>Papers discussed</h2>
+      {% for paper in program.cited %}
+      <a href="{{ paper.url | relative_url }}" data-paper="{{ paper.n }}">
+        <span class="n">{{ paper.n }}</span>
+        <span>
+          <span class="t">{{ paper.short_title }}</span>
+          <span class="v{% if paper.kind == 'working' %} work{% endif %}">{{ paper.venue }}</span>
+        </span>
+      </a>
+      {% endfor %}
+    </aside>
+  </div>
+  <div class="all-papers">
+    <details class="qa">
+      <summary>
+        <h2>All papers in this program</h2>
+        <span class="mk" aria-hidden="true">+</span>
+      </summary>
+      <ul style="margin:0;padding:12px 0 10px;list-style:none">
+        {% for paper in program.listed %}
+        <li style="display:flex;flex-direction:column;gap:6px;padding:14px 0;border-top:1px solid #d7dde4">
+          <a href="{{ paper.url | relative_url }}" style="font-size:19.5px;line-height:1.4;color:#14181d">{{ paper.title }}</a>
+          <span class="v{% if paper.kind == 'working' %} work{% endif %}">{{ paper.program_line }}{% if paper.secondary == program.id %} · also {{ paper.program_title }}{% endif %}</span>
+        </li>
+        {% endfor %}
+      </ul>
+    </details>
+  </div>
+  <nav class="program-nav" aria-label="Research programs">
+    {% for other in site.data.program_pages %}
+    <a href="{{ other.url | relative_url }}"{% if other.id == program.id %} aria-current="page"{% endif %}>{{ other.title }}</a>
+    {% endfor %}
+  </nav>
+</main>

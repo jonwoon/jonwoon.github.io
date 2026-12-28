@@ -1,0 +1,59 @@
+<aside class="rail">
+  <div class="rail-top">
+    <a class="rail-portrait-link" href="{{ '/' | relative_url }}">
+      <img class="rail-portrait" src="{{ '/assets/img/redesign/portrait-illustration-cream-paper.png' | relative_url }}" alt="Jonathan Woon">
+    </a>
+    <a class="rail-id" href="{{ '/' | relative_url }}">
+      <span class="rail-name">Jonathan Woon</span>
+      <span class="rail-affil">Political Science<br>University of Pittsburgh</span>
+    </a>
+    <button type="button" class="rail-menu" aria-expanded="false" aria-controls="rail-drop">menu</button>
+  </div>
+  <div class="rail-drop" id="rail-drop">
+    <nav class="rail-nav" aria-label="Site">
+      {% assign here = page.url | replace: 'index.html', '' %}
+      {% assign on_overview = false %}
+      {% assign on_current = false %}
+      {% if here == '/research/' or here == '/research' %}
+        {% assign on_overview = true %}
+      {% endif %}
+      {% if here contains '/research/current' %}
+        {% assign on_current = true %}
+      {% endif %}
+      {% assign in_research = false %}
+      {% if here == '/research' or here contains '/research/' %}
+        {% assign in_research = true %}
+      {% endif %}
+
+      <a class="rail-link{% if here == '/' %} is-current{% endif %}" href="{{ '/' | relative_url }}">about</a>
+
+      <div class="rail-group{% if in_research %} is-open{% endif %}">
+        <a class="rail-link{% if in_research %} is-section{% endif %}" href="{{ '/research/' | relative_url }}" aria-haspopup="true" aria-expanded="{% if in_research %}true{% else %}false{% endif %}" aria-controls="research-sub">research</a>
+        <div class="rail-sub" id="research-sub">
+          <a class="rail-sublink{% if on_overview %} is-current{% endif %}" href="{{ '/research/' | relative_url }}">overview</a>
+          <a class="rail-sublink{% if on_current %} is-current{% endif %}" href="{{ '/research/current/' | relative_url }}">current projects</a>
+        </div>
+      </div>
+
+      <a class="rail-link{% if here contains '/publications' %} is-current{% endif %}" href="{{ '/publications/' | relative_url }}">publications</a>
+      <a class="rail-link{% if here contains '/explore' %} is-current{% endif %}" href="{{ '/explore/' | relative_url }}">explore</a>
+      <a class="rail-link{% if here contains '/writing' %} is-current{% endif %}" href="{{ '/writing/' | relative_url }}">writing</a>
+      <a class="rail-link{% if here contains '/cv' %} is-current{% endif %}" href="{{ '/cv/' | relative_url }}">cv</a>
+    </nav>
+    <div class="rail-bottom">
+    <a class="rail-mail" href="mailto:{{ site.email | encode_email }}">{{ site.email }}</a>
+    <div class="rail-social">
+      {%- if site.scholar_userid -%}
+      <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}" title="Google Scholar"><i class="ai ai-google-scholar"></i></a>
+      {%- endif -%}
+      {%- if site.orcid_id -%}
+      <a href="https://orcid.org/{{ site.orcid_id }}" title="ORCID"><i class="ai ai-orcid"></i></a>
+      {%- endif -%}
+      {%- if site.linkedin_username -%}
+      <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      {%- endif -%}
+    </div>
+    <p class="rail-copy">© {{ 'now' | date: '%Y' }} Jonathan Woon</p>
+    </div>
+  </div>
+</aside>

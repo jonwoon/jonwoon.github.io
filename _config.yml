@@ -8,7 +8,7 @@ middle_name:
 last_name: Woon
 email: woon@pitt.edu
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Jonathan Woon, University of Pittsburgh
+  I’m a professor of political science at the University of Pittsburgh. I’m interested in how people make decisions together and how they make sense of the political world. My work draws on economics, psychology, and philosophy, with an emphasis on modeling, experimentation, and the study of political behavior and institutions.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
@@ -109,7 +109,7 @@ contact_note:
 # Analytics and search engine verification
 # -----------------------------------------------------------------------------
 
-google_analytics:  # your Google Analytics measurement ID (format: G-XXXXXXXXXX)
+google_analytics: G-4VSWFSSTB4  # your Google Analytics measurement ID (format: G-XXXXXXXXXX)
 cronitor_analytics:  # cronitor RUM analytics site ID (format: XXXXXXXXX)
 
 google_site_verification:  # your google-site-verification ID (Google Search Console)
@@ -165,10 +165,10 @@ collections:
   news:
     defaults:
       layout: post
-    output: true
+    output: false
     permalink: /news/:path/
   projects:
-    output: true
+    output: false
     permalink: /projects/:path/
   wip:
     output: false
@@ -207,6 +207,15 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - vendor
+  - project-status
+  - README.md
+  - CONTRIBUTING.md
+  - news.html
+  - blog
+  - _archive
+  - _news
+  - _projects
+  - tools
 keep_files:
   - CNAME
   - .nojekyll
@@ -293,6 +302,7 @@ scholar:
   details_dir: bibliography
   details_layout: bibtex.html
   details_link: Details
+  bibtex_skip: true
 
   query: "@*"
   group_by: year
@@ -304,7 +314,7 @@ enable_publication_badges:
   dimensions: true # Dimensions badge (https://badge.dimensions.ai/)
 
 # Filter out certain bibtex entry keywords used internally from the bib output
-filtered_bibtex_keywords: [abbr, abstract, arxiv, bibtex_show, html, pdf, selected, supp, blog, code, poster, slides, website, preview, altmetric]
+filtered_bibtex_keywords: [abbr, abstract, arxiv, bibtex_show, html, pdf, selected, shorttitle, supp, blog, code, poster, slides, website, preview, altmetric]
 
 # Maximum number of authors to be shown for each publication (more authors are visible on click)
 max_author_limit: 3  # leave blank to always show all authors
@@ -358,7 +368,7 @@ jekyll-diagrams:
 # Optional Features
 # -----------------------------------------------------------------------------
 
-enable_google_analytics:    false  # enables google analytics
+enable_google_analytics:    true  # enables google analytics
 enable_cronitor_analytics: false  # enables cronitor RUM analytics
 enable_google_verification: false  # enables google site verification
 enable_bing_verification:   false  # enables bing site verification

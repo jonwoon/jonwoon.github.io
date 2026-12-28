@@ -1,72 +1,49 @@
-<!DOCTYPE html>
-<html lang="{{ site.lang }}">
-
-  <!-- Head -->
-  <head>
-  {%- if page.redirect -%}
-    <meta http-equiv="refresh" content="3; url={{ site.baseurl }}/" />
-  {%- endif -%}
-  {% include head.html %}
-  </head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-4VSWFSSTB4"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-
-    gtag('config', 'G-4VSWFSSTB4');
-  </script>
-
-  <!-- Body -->
-  <body class="{% if site.navbar_fixed %}fixed-top-nav{% endif %} {% unless site.footer_fixed %}sticky-bottom-footer{% endunless %}">
-
-    <!-- Header -->
-    {%- include header.html %}
-
-    <!-- Content -->
-    <div class="container mt-5">
-      {% if page.toc and page.toc.sidebar %}
-        {% if page.toc.sidebar == "right" %}
-        <div class="row">
-          <!-- main content area -->
-          <div class="col-sm-9">
-            {{ content }}
-          </div>
-          <!-- sidebar, which will move to the top on a small screen -->
-          <div class="col-sm-3">
-            <nav id="toc-sidebar" class="sticky-top"></nav>
-          </div>
-        </div>
-        {% else %}
-        <div class="row">
-          <!-- sidebar, which will move to the top on a small screen -->
-          <div class="col-sm-3">
-            <nav id="toc-sidebar" class="sticky-top"></nav>
-          </div>
-          <!-- main content area -->
-          <div class="col-sm-9">
-            {{ content }}
-          </div>
-        </div>
-        {% endif %}
-      {% else %}
-        {{ content }}
-      {% endif %}
+<!doctype html>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% assign meta_heading = page.heading | default: page.title %}
+  {% if page.record.title %}{% assign meta_heading = page.record.title %}{% endif %}
+  {% if page.title == 'home' or page.url == '/' %}
+    {% assign document_title = 'Jonathan Woon' %}
+  {% else %}
+    {% assign document_title = meta_heading | append: ' · Jonathan Woon' %}
+  {% endif %}
+  {% assign meta_description = page.description | default: page.lede | default: page.record.question | default: site.description %}
+  {% assign canonical = page.url | replace: 'index.html', '' | absolute_url %}
+  <title>{{ document_title }}</title>
+  <meta name="author" content="Jonathan Woon">
+  <meta name="description" content="{{ meta_description | strip_html | escape }}">
+  <link rel="canonical" href="{{ canonical }}">
+  <meta property="og:site_name" content="Jonathan Woon">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ document_title | escape }}">
+  <meta property="og:description" content="{{ meta_description | strip_html | escape }}">
+  <meta property="og:url" content="{{ canonical }}">
+  <meta property="og:image" content="{{ '/assets/img/site/portrait-bio.png' | absolute_url }}">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="{{ document_title | escape }}">
+  <meta name="twitter:description" content="{{ meta_description | strip_html | escape }}">
+  <meta name="twitter:image" content="{{ '/assets/img/site/portrait-bio.png' | absolute_url }}">
+  <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="48x48" href="{{ '/assets/img/site/favicon-48.png' | relative_url }}">
+  <link rel="icon" type="image/png" sizes="150x150" href="{{ '/assets/img/site/favicon-150.png' | relative_url }}">
+  <link rel="apple-touch-icon" sizes="180x180" href="{{ '/assets/img/site/apple-touch-icon.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+  {% include scripts/analytics.html %}
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <div class="site">
+    {% include site-header.html %}
+    <div id="content">
+      {{ content }}
     </div>
-
-    <!-- Footer -->
-    {%- include footer.html %}
-
-    <!-- JavaScripts -->
-    {% include scripts/jquery.html %}
-    {% include scripts/bootstrap.html %}
-    {% include scripts/masonry.html %}
-    {% include scripts/misc.html %}
-    {% include scripts/badges.html %}
-    {% include scripts/mathjax.html %}
-    {% include scripts/analytics.html %}
-    {% include scripts/progressBar.html %}
-    {% include scripts/wechatModal.html %}
-  </body>
+    {% include site-footer.html %}
+  </div>
+  <script src="{{ '/assets/js/site.js' | relative_url }}"></script>
+  {% if page.d3 %}<script src="{{ '/assets/js/interactives/d3.v6.min.js' | relative_url }}"></script>{% endif %}
+  {% if page.script %}<script src="{{ page.script | relative_url }}"></script>{% endif %}
+</body>
 </html>

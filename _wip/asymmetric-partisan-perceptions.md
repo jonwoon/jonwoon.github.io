@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Blind Partisan Perception
+title: "Asymmetric Partisan Perceptions: Information, Affect, and the Influence of Partisanship on Perceptions of Parties"
 subtitle: Information, Affect, and the Influence of Partisanship on Perceptions of Parties
 short_title: Asymmetric Perceptions
 description: How partisans see the same political world through very different lenses
@@ -13,5 +13,9 @@ abstract: "This paper investigates the effect of mass partisanship on perception
 # draft: |
 #   ## Current Status
 #   Data collection in progress...
+status: "working paper"
+manuscript_date: "2024-10-19"
+pdf: ''
+pdf_public: false
 ---
 

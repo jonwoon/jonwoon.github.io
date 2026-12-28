@@ -1,0 +1,162 @@
+---
+layout: default
+---
+<div class="current" data-current data-view="">
+  <header class="current-head">
+    <h1 class="current-title">{{ site.data.current.headline }}</h1>
+    <p class="current-lede">{{ site.data.current.lede }}</p>
+  </header>
+
+  <div class="current-landing">
+    <div class="feat-row">
+      {% for feature in site.data.current.features %}
+      {% assign count = 0 %}
+      {% for project in site.data.current.projects %}
+        {% if project.feature == feature.id %}{% assign count = count | plus: 1 %}{% endif %}
+      {% endfor %}
+      <a class="feat-card" href="#{{ feature.id }}" style="--c: {{ feature.color }}; --tint: {{ feature.tint }}; --hot: {{ feature.hot }}; --fig: {{ feature.fig }};">
+        <span class="feat-top">
+          <span class="feat-copy">
+            <span class="feat-kicker">{{ feature.program }}</span>
+            <span class="feat-title">{{ feature.title }}</span>
+          </span>
+          <span class="feat-thumb">Key figure</span>
+        </span>
+        <span class="feat-q">{{ feature.question }}</span>
+        <span class="feat-count">{{ count }} project{% unless count == 1 %}s{% endunless %} →</span>
+      </a>
+      {% endfor %}
+    </div>
+
+    <div class="also">
+      <div class="also-head">
+        <span class="also-label">Also in progress</span>
+        <a class="also-all" href="#all" data-open-all data-filter="" data-featured="true">see all {{ site.data.current.projects.size }} →</a>
+      </div>
+      <div class="also-row">
+        {% for program in site.data.current.programs %}
+        {% assign count = 0 %}
+        {% for project in site.data.current.projects %}
+          {% if project.program == program.id and project.feature == nil %}{% assign count = count | plus: 1 %}{% endif %}
+        {% endfor %}
+        {% if count > 0 %}
+        <a class="also-card" href="#all" data-open-all data-filter="{{ program.id }}" data-featured="false" style="--c: {{ program.color }};">
+          <span class="also-name">{{ program.title }}</span>
+          <span class="also-count">{{ count }} project{% unless count == 1 %}s{% endunless %}</span>
+        </a>
+        {% endif %}
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+
+  <div class="current-open">
+    <div class="view-tabs" role="tablist">
+      {% for feature in site.data.current.features %}
+      <a class="view-tab" role="tab" data-view="{{ feature.id }}" href="#{{ feature.id }}" style="--c: {{ feature.color }};">{{ feature.title }}</a>
+      {% endfor %}
+      <a class="view-tab view-tab-all" role="tab" data-view="all" href="#all">All in progress</a>
+    </div>
+
+    {% for feature in site.data.current.features %}
+    <article class="feature" data-panel="{{ feature.id }}" data-ground="{{ feature.ground }}" style="--c: {{ feature.color }}; --hot: {{ feature.hot }}; --lit: {{ feature.lit }}; --hair: {{ feature.hair }}; --fig: {{ feature.fig }};">
+      <p class="feature-q">{{ feature.question }}</p>
+      <div class="keyfig">Key figure · {{ feature.figure }}</div>
+      <div class="feature-grid">
+        <div class="feature-copy">
+          {% for movement in feature.movements %}
+          {% assign mi = forloop.index %}
+          <section class="movement">
+            <h3>{{ movement.label }}</h3>
+            {% for para in movement.paragraphs %}
+            {% assign pi = forloop.index %}
+            <p>
+              {% for seg in para %}
+                {% if seg.cite %}
+                {% assign n = "" %}
+                {% for pid in feature.projects %}
+                  {% if pid == seg.cite %}{% assign n = forloop.index %}{% endif %}
+                {% endfor %}
+                <span class="cite" data-cites="{{ n }}" data-key="{{ feature.id }}-{{ mi }}-{{ pi }}-{{ forloop.index }}" tabindex="0">{{ seg.text }}<sup>{{ n }}</sup></span>
+                {% else %}
+                <span>{{ seg.text }}</span>
+                {% endif %}
+              {% endfor %}
+            </p>
+            {% endfor %}
+          </section>
+          {% endfor %}
+          <p class="take">{{ feature.take }}</p>
+        </div>
+        <aside class="projects">
+          <p class="projects-label">Projects</p>
+          {% for pid in feature.projects %}
+          {% assign item = nil %}
+          {% for project in site.data.current.projects %}
+            {% if project.id == pid %}{% assign item = project %}{% endif %}
+          {% endfor %}
+          <button type="button" class="paper" data-n="{{ forloop.index }}">
+            <span class="paper-n">{{ forloop.index }}</span>
+            <span class="paper-copy">
+              <span class="paper-title">{{ item.title }}</span>
+              {% if item.with %}<span class="paper-with">with {{ item.with }}</span>{% endif %}
+            </span>
+          </button>
+          {% endfor %}
+          <span class="wip-chip">All work in progress</span>
+        </aside>
+      </div>
+    </article>
+    {% endfor %}
+
+    <div class="all-view" data-panel="all">
+      <div class="all-tools">
+        <div class="filters" role="group" aria-label="Programs">
+          <button type="button" class="filter-chip" data-filter="" aria-pressed="true" style="--c: #0e1116;">All</button>
+          {% for program in site.data.current.programs %}
+          <button type="button" class="filter-chip" data-filter="{{ program.id }}" aria-pressed="false" style="--c: {{ program.color }};">{{ program.title }}</button>
+          {% endfor %}
+        </div>
+        <div class="modes">
+          <button type="button" class="feat-toggle">hide featured</button>
+          <span class="mode-label">show</span>
+          <button type="button" class="mode-btn" data-mode="titles" aria-pressed="true">titles</button>
+          <button type="button" class="mode-btn" data-mode="questions" aria-pressed="false">questions</button>
+        </div>
+      </div>
+      <div class="work-list" data-filter="" data-featured="true" data-mode="titles">
+        {% for project in site.data.current.projects %}
+        {% assign prog = nil %}
+        {% assign feat = nil %}
+        {% for program in site.data.current.programs %}
+          {% if program.id == project.program %}{% assign prog = program %}{% endif %}
+        {% endfor %}
+        {% for feature in site.data.current.features %}
+          {% if feature.id == project.feature %}{% assign feat = feature %}{% endif %}
+        {% endfor %}
+        <div class="work-row" data-program="{{ project.program }}" data-featured="{% if project.feature %}true{% else %}false{% endif %}" style="--c: {{ prog.color }};">
+          <div class="work-meta">
+            <span>{{ prog.title }}</span>
+            {% if project.feature %}<span class="work-flag">Featured</span>{% endif %}
+          </div>
+          <div class="work-body">
+            <button type="button" class="work-lead" aria-expanded="false">
+              <span class="lead-t">{{ project.title }}</span>
+              <span class="lead-q">{{ project.question }}</span>
+            </button>
+            <div class="work-more">
+              <span class="sub-q">{{ project.question }}</span>
+              <span class="sub-t">{{ project.title }}</span>
+              {% if project.summary %}<span class="work-sum">{{ project.summary }}</span>{% endif %}
+              {% if feat %}<a class="work-story" href="#{{ feat.id }}">Read the story: {{ feat.title }} →</a>{% endif %}
+              {% if project.with %}<span class="work-with">with {{ project.with }}</span>{% endif %}
+            </div>
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+
+    <a class="current-back" href="{{ '/research/current/' | relative_url }}">← overview</a>
+  </div>
+</div>

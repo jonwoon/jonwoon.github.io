@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Site editor · Jonathan Woon</title>
+  <link rel="stylesheet" href="/app.css?v=essay">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <strong>Site editor</strong>
+      <span>Local only. Saves write the site source files.</span>
+    </div>
+    <div class="top-actions">
+      <a href="/api/export">Export copy</a>
+      <label class="import-label">Import copy<input id="import-file" type="file" accept=".md,text/markdown,text/plain"></label>
+      <a href="http://127.0.0.1:4000" target="_blank" rel="noreferrer">Open preview</a>
+    </div>
+  </header>
+  <nav class="tabs">
+    <button type="button" data-view="inventory" aria-current="page">Inventory</button>
+    <button type="button" data-view="pages">Pages</button>
+    <button type="button" data-view="programs">Programs</button>
+    <button type="button" data-view="history">History</button>
+  </nav>
+  <main id="app">Loading…</main>
+  <p id="status" class="status" hidden></p>
+  <script src="/app.js?v=essay"></script>
+</body>
+</html>

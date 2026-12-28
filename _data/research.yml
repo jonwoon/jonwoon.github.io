@@ -1,0 +1,255 @@
+# Research overview prose and paper list.
+# How to edit this file, the bibliography, and the short titles:
+# project-status/EDITING.md
+# Published papers are bibliography keys. The sidebar uses shorttitle from
+# _bibliography/papers.bib. The cites in the prose match each paper’s n.
+---
+headline: Research
+lede: "My research has two broad areas of emphasis: how political rules shape behavior and collective outcomes, and how people navigate questions concerning information and fairness. I’ve organized my work into four overlapping themes that bring out connections across individual studies."
+umbrellas:
+- id: together
+  title: Making Decisions Together
+  question: How do rules turn individual choices into collective outcomes?
+  image: "/assets/img/redesign/fig-decisions-w1050.png"
+  color: "#0f2137"
+  deep: "#d2dae5"
+  tint: "#d0d9e4"
+  hot: "#c2cddb"
+  programs:
+  - id: rules
+    title: Democracy’s Rules
+    question: How do democratic institutions channel individual motivations into collective outcomes, and how do people decide which institutions they want to govern them?
+    take: What democratic institutions accomplish depends on how authority is distributed and exercised, and on how the incentives for gaining power align with those for exercising it.
+    tier: upper
+    paragraphs:
+    - - text: Political institutions distribute authority and create opportunities for people to exercise it. I’m interested in how these arrangements shape the pursuit of individual goals and what people can accomplish collectively.
+        cites: ''
+    - - text: My research on legislative politics examines how the distribution of power affects behavior at different stages of the legislative process.
+        cites: ''
+      - text: " Legislators with greater influence over the agenda tend to pursue policy change rather than simply take positions for electoral purposes."
+        cites: '1'
+      - text: " Institutional arrangements also affect "
+        cites: ''
+      - text: how long negotiations last
+        cites: '2'
+      - text: " and "
+        cites: ''
+      - text: what opportunities exist for policy change.
+        cites: '3'
+    - - text: In a series of experiments, I examine the possibilities and limitations of electoral delegation.
+        cites: ''
+      - text: " Elections can help groups overcome collective action problems by selecting leaders who are inclined to cooperate."
+        cites: '4'
+      - text: " Although theoretical models suggest that reputational concerns can undermine accountability by encouraging politicians to pander, my experiments suggest these problems may be less severe than theory predicts."
+        cites: '5,7'
+    - - text: I am also interested in how people choose the institutions that govern them.
+        cites: ''
+      - text: " My historical research on malapportionment examines how voters’ economic interests shape their preferences over representation."
+        cites: '6'
+      - text: " My experiments on institutional choice suggest that people value retaining democratic control even when they stand to benefit materially from delegating authority to an unaccountable decision-maker."
+        cites: '7'
+    papers:
+    - "n": '1'
+      key: Woon:2008
+    - "n": '2'
+      key: WoonAnderson:2012
+    - "n": '3'
+      key: WoonCook:2015
+    - "n": '4'
+      key: HWW:2011
+    - "n": '5'
+      key: Woon:2012
+    - "n": '6'
+      key: Woon:2007
+    - "n": '7'
+      key: Woon:2014
+  - id: power
+    title: Power, Contested
+    question: How does the competition for political power shape who seeks office, what candidates and parties stand for, and how voters choose among them?
+    take: Political competition shapes the choices available to voters, but its consequences also depend on how candidates and voters understand and respond to the nature of the contest.
+    tier: lower
+    paragraphs:
+    - - text: Electoral competition begins well before votes are cast. Political parties develop reputations through their actions in government, and those reputations shape the choices voters face. My research examines
+        cites: ''
+      - text: " how parties acquire ideological reputations through their behavior in Congress"
+        cites: '1'
+      - text: " and "
+        cites: ''
+      - text: how they acquire reputations for handling policy problems largely through the performance of presidents.
+        cites: '2'
+    - - text: Competition also influences who seeks office and how candidates present themselves. My experiments suggest that
+        cites: ''
+      - text: " aversion to electoral competition contributes to gender differences in candidate entry"
+        cites: '3'
+      - text: " and that "
+        cites: ''
+      - text: the expectation that other candidates will exaggerate their qualifications can lead even well-intentioned candidates to do the same.
+        cites: '4'
+    - - text: Much of my research on elections focuses on primaries.
+        cites: ''
+      - text: " My theoretical and experimental work examines how candidates’ strategic beliefs influence whether primaries lead to ideological polarization or greater ideological cohesion within parties."
+        cites: '5'
+      - text: " Related studies examine "
+        cites: ''
+      - text: the nature of preferences among primary voters,
+        cites: '6'
+      - text: " "
+        cites: ''
+      - text: how voters weigh their candidate preferences against considerations of electability,
+        cites: '7'
+      - text: " and "
+        cites: ''
+      - text: how partisan norms constrain strategic voting.
+        cites: '8'
+    - - text: I’m also interested in how people understand the nature of competition itself.
+        cites: ''
+      - text: " My work on strategic sophistication examines how people take into account their opponents’ incentives and learn from experience."
+        cites: '9'
+      - text: " In ongoing work, I explore how people’s tendency to think about elections as contests helps explain turnout, momentum, and other puzzling aspects of electoral behavior."
+        cites: '10'
+    papers:
+    - "n": '1'
+      key: WoonPope:2008
+    - "n": '2'
+      key: Dancey_etal:2019
+    - "n": '3'
+      key: KW:2014
+    - "n": '4'
+      key: WoonKanthak:2019
+    - "n": '5'
+      key: Woon:2018
+    - "n": '6'
+      key: Woon_etal:2020
+    - "n": '7'
+      key: MinozziWoon:2023
+    - "n": '8'
+      title: Party Norms Prevail
+      wip: true
+    - "n": '9'
+      key: ChaudoinWoon:2018
+    - "n": '10'
+      title: Voting as Fighting
+      wip: true
+- id: sense
+  title: Making Sense of Politics
+  question: How do people decide what is true, important, and fair?
+  image: "/assets/img/redesign/fig-sense-w1050.png"
+  color: "#35506b"
+  deep: "#d0dbe5"
+  tint: "#d4dee6"
+  hot: "#c5d3de"
+  programs:
+  - id: truth
+    title: Truth, Mediated
+    question: How do people come to know what they know when information and beliefs are mediated by others?
+    take: What we learn from others depends not only on the information they possess, but also on their motivations, our expectations of them, and the ways we exchange and evaluate information.
+    tier: upper
+    paragraphs:
+    - - text: Much of what we know about politics comes from other people. My work on strategic communication examines how people’s motivations influence what they choose to reveal and how others interpret their messages.
+        cites: ''
+      - text: " Exaggeration is common, yet people often recognize it and extract more useful information than theory predicts."
+        cites: '1,2,3'
+      - text: " Competition among information sources does not necessarily make us better informed."
+        cites: '2,3'
+    - - text: My work on political beliefs examines
+        cites: ''
+      - text: " how partisan identities influence judgments about the truth of political claims"
+        cites: '4'
+      - text: " and "
+        cites: ''
+      - text: how people perceive the beliefs of fellow partisans and political opponents.
+        cites: '5'
+      - text: " I’m particularly interested in the extent to which partisan bias distorts people’s understanding of the world."
+        cites: ''
+    - - text: I also study whether discussion helps groups arrive at accurate judgments.
+        cites: ''
+      - text: " Experiments on collective truth finding suggest that discussion can help groups overcome individual errors, but it can also lead them to converge on mistaken conclusions."
+        cites: '6'
+    - - text: Finally, I study how we as researchers learn what people believe. Some of this work examines
+        cites: ''
+      - text: how choices about experimental design, such as the forms of communication available to participants and the procedures used to elicit decisions, affect the behavior we observe.
+        cites: '7,8'
+      - text: " Other work examines "
+        cites: ''
+      - text: how elicitation procedures and their cognitive demands influence the beliefs people report.
+        cites: '9,10'
+      - text: " How we ask matters for what we learn."
+        cites: ''
+    papers:
+    - "n": '1'
+      key: MinozziWoon:2013
+    - "n": '2'
+      key: MinozziWoon:2016
+    - "n": '3'
+      key: MinozziWoon:2019
+    - "n": '4'
+      title: Veracity Judgments and the Limits of Partisan Bias
+      wip: true
+    - "n": '5'
+      title: Partisan Bias in Second Order Beliefs
+      wip: true
+    - "n": '6'
+      key: BurdeaWoon:2025
+    - "n": '7'
+      key: MinozziWoon:2025
+    - "n": '8'
+      key: MinozziWoon:2020
+    - "n": '9'
+      key: BurdeaWoon:2022
+    - "n": '10'
+      title: Comparing Belief Elicitation Methods with Online Participants
+      wip: true
+  - id: justice
+    title: The Scope of Justice
+    question: How do people decide whose interests matter and what considerations are relevant to questions of justice?
+    take: Judgments about justice depend on more than principles of fairness. They also depend on whose interests we recognize, what we know about the origins of inequality, and how we understand our obligations to others.
+    tier: lower
+    paragraphs:
+    - - text: Democratic procedures can influence the extent to which people take others’ interests into account.
+        cites: ''
+      - text: " My experiments on communication and majority voting show that discussion can encourage egalitarian choices, but it can also help majorities coordinate at the expense of minorities."
+        cites: '1,2'
+    - - text: More recently, I’ve been interested in the significance of history for questions of justice.
+        cites: ''
+      - text: " I study how knowledge of the origins of inequality and an understanding of the connection between past injustice and present circumstances shape judgments about fairness."
+        cites: '3'
+      - text: " These questions increasingly lead me into normative theory, where I develop criteria for evaluating whether institutions are effective in repairing historical injustices."
+        cites: '4'
+    - - text: Related studies examine
+        cites: ''
+      - text: " how historical knowledge and racial identity shape people’s recognition of racism"
+        cites: '5'
+      - text: " and "
+        cites: ''
+      - text: whether understanding the historical origins of health disparities changes how people explain those disparities.
+        cites: '6'
+    - - text: An emerging direction in my research concerns how moral reflection and deliberation influence the way people reason about justice and their obligations to others.
+        cites: '7'
+    - - text: Another question concerns the moral boundaries of political communities.
+        cites: ''
+      - text: " Through studies of official political communication, I examine how people judge the treatment of those subject to state authority and whether perceptions of belonging influence the respect and consideration people believe others deserve."
+        cites: '8'
+    papers:
+    - "n": '1'
+      key: ProninWoon:2023
+    - "n": '2'
+      key: Woon_etal:2024
+    - "n": '3'
+      title: Awareness and Fairness
+      wip: true
+    - "n": '4'
+      title: Path-Independent Justice
+      wip: true
+    - "n": '5'
+      title: Who Sees Racism?
+      wip: true
+    - "n": '6'
+      title: Does Linking Past to Present Change Beliefs about Health Disparities
+        and Structural Racism?
+      wip: true
+    - "n": '7'
+      title: Religious Compassion
+      wip: true
+    - "n": '8'
+      title: Just a Meme?
+      wip: true

@@ -1,0 +1,17 @@
+---
+layout: page
+title: "Path-Independent Justice"
+subtitle: "A Structural Criterion for Historical Repair"
+full_title: "Path-Independent Justice: A Structural Criterion for Historical Repair"
+short_title: "Path-Independent Justice"
+description: "How institutions can repair historical injustice by weakening its continuing effects on present outcomes."
+authors:
+  - "Jonathan Woon"
+manuscript_date: "2026-12-21"
+category: Race and History
+importance: 4
+status: working paper
+pdf_public: true
+pdf: "/assets/pdf/working-papers/Woon.PathIndependentJustice.Dec2026.pdf"
+abstract: "Historical injustice poses a distinctive question for theories of justice: when should the historical origins of present inequalities matter to what justice requires? Existing approaches typically assess distributions of outcomes or their proximate causes, whereas theories of rectification often require counterfactual or compensatory judgments that real-world institutions cannot reliably make. I develop injustice-path independence, a structural criterion under which outcomes should be independent of inherited positions produced by unjust historical processes, conditional on legitimate determinants such as effort. Drawing on Sen’s comparative approach, the criterion offers a practical standard for evaluating institutional repair without reconstructing an ideal historical baseline. It also gives normative theory, empirical inquiry, and institutional design a shared target: normative theory identifies unjust origins, empirical research establishes whether those origins still shape present outcomes, and institutional design evaluates interventions that weaken those causal pathways. The resulting framework is empirically tractable and compatible with diverse theories of justice."
+---

@@ -1,0 +1,528 @@
+// Left rail and homepage. Tokens from the locked 22b board.
+
+body.shell {
+  margin: 0;
+  padding: 0;
+  background: #f1f2f0;
+  color: #0e1116;
+  font-family: "Archivo", sans-serif;
+}
+
+.skip {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  z-index: 5;
+  padding: 8px 12px;
+  background: #0e1116;
+  color: #f1f2f0;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 13px;
+  transform: translateY(-150%);
+}
+
+.skip:focus {
+  transform: none;
+  color: #f1f2f0;
+}
+
+.shell-frame {
+  display: grid;
+  grid-template-columns: 248px minmax(0, 1fr);
+  min-height: 100vh;
+}
+
+.shell-main {
+  min-height: 100vh;
+}
+
+.rail {
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 36px;
+  height: 100vh;
+  overflow-y: auto;
+  padding: 52px 36px 40px 44px;
+  background: #f1f2f0;
+  border-right: 1px solid #d6dad6;
+}
+
+.rail-drop {
+  display: contents;
+}
+
+.rail-menu {
+  display: none;
+}
+
+.rail-top {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+.rail-portrait {
+  display: block;
+  width: 132px;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 50% 18%;
+}
+
+.rail-id,
+.rail-portrait-link {
+  text-decoration: none;
+  color: #0e1116;
+}
+
+.rail-id:hover,
+.rail-portrait-link:hover {
+  color: #0e1116;
+}
+
+.rail-id {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.rail-name {
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.022em;
+}
+
+.rail-affil {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11.5px;
+  line-height: 1.5;
+  color: #5a6168;
+}
+
+.rail-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+}
+
+.rail-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.rail-link,
+.rail-sublink {
+  text-decoration: none;
+  color: #5a6168;
+  font-weight: 400;
+}
+
+.rail-link:hover,
+.rail-sublink:hover {
+  color: #1b4ff0;
+}
+
+.rail-link.is-current,
+.rail-sublink.is-current {
+  color: #0e1116;
+  font-weight: 500;
+}
+
+.rail-link.is-current:hover,
+.rail-sublink.is-current:hover {
+  color: #0e1116;
+}
+
+.rail-link.is-section {
+  color: #0e1116;
+}
+
+.rail-link.is-section:hover {
+  color: #0e1116;
+}
+
+.rail-group:hover > .rail-link,
+.rail-group:focus-within > .rail-link,
+.rail-group.is-open > .rail-link {
+  color: #0e1116;
+}
+
+.rail-sub {
+  display: none;
+  flex-direction: column;
+  gap: 9px;
+  margin-left: 2px;
+  padding: 2px 0 4px 14px;
+  border-left: 1px solid #b9c1bb;
+  font-size: 13px;
+}
+
+.rail-group:hover .rail-sub,
+.rail-group:focus-within .rail-sub,
+.rail-group.is-open .rail-sub {
+  display: flex;
+}
+
+.rail-sublink {
+  color: #5a6168;
+}
+
+.rail-group .rail-sublink {
+  color: #3a4148;
+}
+
+.rail-sublink.is-current {
+  color: #0e1116;
+}
+
+.rail-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: auto;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 12px;
+  color: #5a6168;
+}
+
+.rail-mail {
+  color: #0e1116;
+  text-decoration: underline;
+}
+
+.rail-mail:hover {
+  color: #0e1116;
+}
+
+.rail-social {
+  display: flex;
+  gap: 16px;
+  font-size: 15px;
+}
+
+.rail-social a {
+  color: #5a6168;
+  text-decoration: none;
+}
+
+.rail-social a:hover {
+  color: #1b4ff0;
+}
+
+.rail-copy {
+  margin: 8px 0 0;
+  font-size: 11px;
+}
+
+.shell-main {
+  min-width: 0;
+  background: #f1f2f0;
+}
+
+.shell-home .shell-main {
+  padding: 120px 96px 72px;
+  background: #e3e8ef;
+  transition: background 320ms;
+}
+
+.shell-home .shell-main[data-door="now"] { background: #e2e9ef; }
+.shell-home .shell-main[data-door="explore"] { background: #e4e9e5; }
+.shell-home .shell-main[data-door="writing"] { background: #eeebe4; }
+
+.shell-legacy {
+  padding: 72px 64px 80px;
+  max-width: 1100px;
+}
+
+.home-body {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+  max-width: 900px;
+}
+
+.home-lead {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  max-width: 700px;
+}
+
+.home-title {
+  margin: 0;
+  font-family: "Archivo", sans-serif;
+  font-size: 44px;
+  font-weight: 600;
+  line-height: 1.06;
+  letter-spacing: -0.032em;
+  text-wrap: balance;
+  color: #0e1116;
+}
+
+.home-lede {
+  margin: 0;
+  max-width: 58ch;
+  font-size: 19px;
+  line-height: 1.55;
+  color: #2a3036;
+  text-wrap: pretty;
+}
+
+.home-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1fr);
+  gap: 56px;
+  align-items: start;
+}
+
+.door-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-left: -22px;
+}
+
+.door {
+  display: grid;
+  grid-template-columns: 14px minmax(0, 1fr);
+  gap: 18px;
+  align-items: baseline;
+  padding: 20px 22px;
+  background: transparent;
+  color: #3a4148;
+  text-decoration: none;
+  transition: background 220ms, color 220ms;
+}
+
+.door[data-door-key="research"] { --field: #0f2137; --deep: #d2dae5; }
+.door[data-door-key="now"] { --field: #35506b; --deep: #d0dbe5; }
+.door[data-door-key="explore"] { --field: #3e4a45; --deep: #d3dbd6; }
+.door[data-door-key="writing"] { --field: #a3461f; --deep: #e2dbd0; }
+
+.door:hover,
+.door:focus {
+  color: #3a4148;
+  text-decoration: none;
+}
+
+.door.is-active {
+  background: var(--deep);
+}
+
+.door-dot {
+  width: 14px;
+  height: 14px;
+  background: var(--field);
+}
+
+.door-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.door-title {
+  font-size: 25px;
+  font-weight: 600;
+  letter-spacing: -0.024em;
+  color: #3a4148;
+}
+
+.door.is-active .door-title {
+  color: var(--field);
+}
+
+.door-line {
+  font-size: 15.5px;
+  line-height: 1.5;
+  color: #3a4148;
+}
+
+.door:focus-visible,
+.preview:focus-visible,
+.rail a:focus-visible {
+  outline: 2px solid #1b4ff0;
+  outline-offset: 3px;
+}
+
+.previews {
+  min-width: 0;
+}
+
+.preview {
+  display: none;
+  flex-direction: column;
+  gap: 16px;
+  color: #0e1116;
+  text-decoration: none;
+}
+
+.shell-main[data-door="research"] .preview[data-preview="research"],
+.shell-main[data-door="now"] .preview[data-preview="now"],
+.shell-main[data-door="explore"] .preview[data-preview="explore"],
+.shell-main[data-door="writing"] .preview[data-preview="writing"] {
+  display: flex;
+}
+
+.preview:hover,
+.preview:focus {
+  color: #0e1116;
+  text-decoration: none;
+}
+
+.preview-img,
+.preview-ph {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.3 / 1;
+}
+
+.preview-img {
+  object-fit: cover;
+  object-position: center;
+}
+
+.preview-ph {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.preview[data-preview="now"] .preview-ph {
+  display: flex;
+  background: #41607e;
+  color: #cdd8e3;
+}
+
+.preview[data-preview="explore"] .preview-ph {
+  display: flex;
+  background: #4a5751;
+  color: #c8d2cc;
+}
+
+.preview-text {
+  font-size: 17px;
+  line-height: 1.55;
+  color: #2a3036;
+  text-wrap: pretty;
+}
+
+.preview-dest {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 12.5px;
+  color: #3a4148;
+}
+
+.shell-legacy .post-title,
+.shell-legacy .post-description {
+  font-family: "Archivo", sans-serif;
+}
+
+@media (max-width: 960px) {
+  .shell-frame {
+    grid-template-columns: 1fr;
+  }
+
+  .rail {
+    z-index: 30;
+    height: auto;
+    gap: 0;
+    overflow: visible;
+    padding: 12px 16px;
+    border-right: 0;
+    border-bottom: 1px solid #d6dad6;
+  }
+
+  .rail-top {
+    flex-direction: row;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .rail-portrait {
+    width: 44px;
+  }
+
+  .rail-name {
+    font-size: 18px;
+  }
+
+  .rail-affil {
+    display: none;
+  }
+
+  .rail-menu {
+    display: block;
+    margin-left: auto;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 13px;
+    letter-spacing: 0.02em;
+    color: #5a6168;
+  }
+
+  .rail-menu:hover,
+  .rail.is-open .rail-menu {
+    color: #0e1116;
+  }
+
+  .rail-drop {
+    display: none;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    flex-direction: column;
+    gap: 28px;
+    padding: 8px 20px 24px;
+    background: #f1f2f0;
+    border-bottom: 1px solid #d6dad6;
+  }
+
+  .rail:hover .rail-drop,
+  .rail:focus-within .rail-drop,
+  .rail.is-open .rail-drop {
+    display: flex;
+  }
+
+  .shell-home .shell-main,
+  .shell-legacy {
+    padding: 40px 24px 56px;
+  }
+
+  .home-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .home-body {
+    gap: 48px;
+  }
+
+  .home-title {
+    font-size: 34px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shell-home .shell-main,
+  .door {
+    transition: none;
+  }
+}

@@ -1,27 +1,33 @@
 ---
 layout: default
 ---
-<!-- page.html -->
-<div class="post">
-
-  <header class="post-header">
-    <h1 class="post-title">{{ page.title }}</h1>
-    <p class="post-description">{{ page.description }}</p>
-  </header>
-
-  <article>
-    {{ content }}
-  </article>
-
-  {%- if page.related_publications != null and page.related_publications.size > 0 -%}
-  {% assign publications = page.related_publications | replace: ", ", "," | split: "," | join: "|" %}
-  <h2>References</h2>
-  <div class="publications">
-    {% bibliography -f {{ site.scholar.bibliography }} -q @*[key^={{ publications }}]* %}
+<main class="wrap">
+  <div class="title-row">
+    <div class="title-main">
+      <h1 class="page-title">{{ page.heading | default: page.title }}</h1>
+      {% if page.title_links %}
+      <div class="title-links">
+        {% for link in page.title_links %}
+          <a href="{% if link.url contains '://' or link.url contains '#' %}{{ link.url }}{% else %}{{ link.url | relative_url }}{% endif %}">{{ link.label }}</a>
+        {% endfor %}
+      </div>
+      {% endif %}
+    </div>
+    {% if page.lede or page.lede_html or page.links and page.links_after != true %}
+    <div class="title-side">
+      {% if page.lede %}<p class="lede">{{ page.lede }}</p>{% endif %}
+      {% if page.lede_html %}<p class="lede">{{ page.lede_html }}</p>{% endif %}
+      {% if page.links and page.links_after != true %}
+      <div class="links">
+        {% for link in page.links %}
+          <a href="{% if link.url contains '://' or link.url contains '#' %}{{ link.url }}{% else %}{{ link.url | relative_url }}{% endif %}">{{ link.label }}</a>
+        {% endfor %}
+      </div>
+      {% endif %}
+    </div>
+    {% endif %}
   </div>
-  {%- endif %}
-
-  {%- if site.giscus and page.giscus_comments -%}
-    {% include giscus.html %}
-  {%- endif -%}
-</div>
+  <div class="block">
+    {{ content }}
+  </div>
+</main>

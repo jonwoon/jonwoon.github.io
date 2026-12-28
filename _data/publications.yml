@@ -1,0 +1,157 @@
+# Publications page. Articles come from _bibliography/papers.bib.
+# This file assigns each published article a program and tags.
+# How to edit: project-status/EDITING.md
+# inferred: true marks a program that was not in the atlas export.
+---
+headline: Publications
+lede: Every published article. Work in progress is on
+lede_link: current projects
+programs:
+- id: rules
+  title: "Democracy’s Rules"
+  color: "#0f2137"
+  deep: "#d2dae5"
+- id: power
+  title: "Power, Contested"
+  color: "#0f2137"
+  deep: "#d2dae5"
+- id: truth
+  title: "Truth, Mediated"
+  color: "#35506b"
+  deep: "#d0dbe5"
+- id: justice
+  title: "The Scope of Justice"
+  color: "#35506b"
+  deep: "#d0dbe5"
+tags:
+  - key: congress
+    type: topic
+    label: "Congress & lawmaking"
+  - key: bargaining
+    type: topic
+    label: "Bargaining & standoffs"
+  - key: elections
+    type: topic
+    label: "Elections & candidates"
+  - key: parties
+    type: topic
+    label: "Parties & reputations"
+  - key: opinion
+    type: topic
+    label: "Public opinion"
+  - key: information
+    type: topic
+    label: "Information & beliefs"
+  - key: collective
+    type: topic
+    label: "Collective choice & fairness"
+  - key: institutions
+    type: topic
+    label: "Institutional design"
+  - key: lab
+    type: method
+    label: "Lab experiment"
+  - key: online
+    type: method
+    label: "Online & survey experiment"
+  - key: observational
+    type: method
+    label: "Observational data"
+  - key: theory
+    type: method
+    label: "Formal & behavioral theory"
+  - key: measurement
+    type: method
+    label: "Measurement & methods"
+papers:
+- key: BurdeaWoon:2025
+  program: truth
+  tags: [information, collective, lab]
+- key: MinozziWoon:2025
+  program: truth
+  tags: [information, lab, measurement]
+- key: Woon_etal:2024
+  program: justice
+  tags: [collective, information, lab]
+- key: ProninWoon:2023
+  program: justice
+  tags: [collective, information, lab]
+- key: MinozziWoon:2023
+  program: power
+  tags: [elections, opinion, online]
+- key: BurdeaWoon:2022
+  program: truth
+  tags: [information, online, measurement]
+- key: Woon_etal:2020
+  program: power
+  tags: [elections, opinion, observational]
+- key: CookWoon:2020
+  program: rules
+  tags: [bargaining, lab]
+- key: MinozziWoon:2020
+  program: truth
+  tags: [information, lab, measurement]
+- key: MinozziWoon:2019
+  program: truth
+  tags: [information, lab, theory]
+- key: Dancey_etal:2019
+  program: power
+  tags: [parties, opinion, observational, measurement]
+- key: WoonKanthak:2019
+  program: power
+  tags: [elections, information, lab]
+- key: Woon:2018
+  program: power
+  tags: [elections, lab, theory]
+- key: ChaudoinWoon:2018
+  program: power
+  tags: [elections, lab, theory]
+- key: MinozziWoon:2016
+  program: truth
+  secondary: rules
+  tags: [information, lab, theory]
+- key: WoonCook:2015
+  program: rules
+  tags: [congress, observational, theory, measurement]
+- key: Woon:2014
+  program: power
+  secondary: rules
+  tags: [elections, institutions, lab]
+- key: AndersonWoon:2014
+  program: rules
+  tags: [congress, bargaining, observational, theory]
+- key: KW:2014
+  program: power
+  tags: [elections, lab]
+- key: MinozziWoon:2013
+  program: truth
+  tags: [information, lab, theory]
+- key: WoonAnderson:2012
+  program: rules
+  tags: [congress, bargaining, observational]
+- key: Woon:2012
+  program: power
+  secondary: rules
+  tags: [elections, lab]
+- key: HWW:2011
+  program: power
+  secondary: rules
+  tags: [elections, collective, institutions, lab]
+- key: PopeWoon:2009
+  program: power
+  tags: [parties, opinion, observational, measurement]
+- key: Woon:2009LSQ
+  program: rules
+  tags: [congress, observational]
+- key: Woon:2009PS
+  program: rules
+  tags: [congress, observational, theory]
+- key: WoonPope:2008
+  program: power
+  tags: [parties, congress, elections, observational]
+- key: Woon:2008
+  program: rules
+  tags: [congress, observational, theory]
+- key: Woon:2007
+  program: rules
+  tags: [institutions, elections, observational]

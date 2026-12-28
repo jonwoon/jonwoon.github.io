@@ -1,0 +1,20 @@
+---
+layout: default
+---
+<main class="wrap">
+  <div class="home-grid">
+    <div class="home-copy">
+      <h1 class="home-title">{% if site.data.home.headline == "People disagree. The politics of navigating differences is what I study." %}People disagree.<br>The politics of navigating differences<br>is what I study.{% else %}{{ site.data.home.headline }}{% endif %}</h1>
+      <p class="lede">{{ site.data.home.lede }}</p>
+    </div>
+    <div class="doors">
+      {% for door in site.data.home.doors %}
+      <a class="door door-{{ door.key }}" href="{{ door.url | relative_url }}" aria-label="{{ door.label }}">
+        <img src="{{ door.image | relative_url }}" alt="{{ door.image_alt }}">
+        <span class="ov"><span class="mask"></span><strong>{{ door.label }}</strong></span>
+        <span class="door-caption">{{ door.label }}</span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</main>

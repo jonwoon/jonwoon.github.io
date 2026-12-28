@@ -3,7 +3,33 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.title and page.title != 'home' %}{{ page.title | capitalize }} · {% endif %}Jonathan Woon</title>
+  {% assign meta_heading = page.heading | default: page.title %}
+  {% if page.record.title %}{% assign meta_heading = page.record.title %}{% endif %}
+  {% if page.title == 'home' or page.url == '/' %}
+    {% assign document_title = 'Jonathan Woon' %}
+  {% else %}
+    {% assign document_title = meta_heading | append: ' · Jonathan Woon' %}
+  {% endif %}
+  {% assign meta_description = page.description | default: page.lede | default: page.record.question | default: site.description %}
+  {% assign canonical = page.url | replace: 'index.html', '' | absolute_url %}
+  <title>{{ document_title }}</title>
+  <meta name="author" content="Jonathan Woon">
+  <meta name="description" content="{{ meta_description | strip_html | escape }}">
+  <link rel="canonical" href="{{ canonical }}">
+  <meta property="og:site_name" content="Jonathan Woon">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ document_title | escape }}">
+  <meta property="og:description" content="{{ meta_description | strip_html | escape }}">
+  <meta property="og:url" content="{{ canonical }}">
+  <meta property="og:image" content="{{ '/assets/img/site/portrait-bio.png' | absolute_url }}">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="{{ document_title | escape }}">
+  <meta name="twitter:description" content="{{ meta_description | strip_html | escape }}">
+  <meta name="twitter:image" content="{{ '/assets/img/site/portrait-bio.png' | absolute_url }}">
+  <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="48x48" href="{{ '/assets/img/site/favicon-48.png' | relative_url }}">
+  <link rel="icon" type="image/png" sizes="150x150" href="{{ '/assets/img/site/favicon-150.png' | relative_url }}">
+  <link rel="apple-touch-icon" sizes="180x180" href="{{ '/assets/img/site/apple-touch-icon.png' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
   {% include scripts/analytics.html %}
 </head>

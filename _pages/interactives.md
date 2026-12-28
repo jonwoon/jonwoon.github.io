@@ -3,7 +3,9 @@ layout: page
 title: interactives
 heading: Interactives
 permalink: /interactives/
+published: false
 lede: These models make political ideas easier to explore by hand. Change a position, a distribution, or an assumption, and watch the result change with it.
+description: These models make political ideas easier to explore by hand. Change a position, a distribution, or an assumption, and watch the result change with it.
 ---
 <div class="interactive-gallery">
   <a class="interactive-card" href="{{ '/interactives/candidate-competition/' | relative_url }}">

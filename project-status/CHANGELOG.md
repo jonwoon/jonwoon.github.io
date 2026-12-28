@@ -692,3 +692,33 @@
   - Eleven working papers that previously showed only a program link now list confirmed connected work.
   - Belief Elicitation lists Online Belief Elicitation, Getting It Right, and Second Order Beliefs.
   - Just a Meme? and Religious Compassion list each other.
+
+## 2026-12-28T17:23:23-05:00 — Add the favicon, LinkedIn footer icons, and drafted page metadata.
+
+- Previous version: [2026-12-28T172323-0500-status.md](history/2026-12-28T172323-0500-status.md)
+- Previous SHA-256: `3d4de5f9e5a9171ecf30a33bebf849d3f4adb2b510d4f93ecad3090ce1603544`
+- Current SHA-256: `edeaf1ecfa225f881ea97de5075650c82968fa7e893a398720aaaad5b1efa992`
+- Material changes:
+  - The supplied 48, 150, and 180 pixel favicon files are wired into the December preview.
+  - The footer keeps the email address as text and uses the old al-folio icons for Scholar, ORCID, and LinkedIn.
+  - Page titles, descriptions, canonical URLs, and Open Graph tags are drafted from existing copy.
+  - The committed paper-page dates, citations, renamed PDFs, and connected-work lists are recorded as 3f89b5d.
+
+## 2026-12-28T17:32:27-05:00 — Add OSF, unpublish Interactives, and record the page-metadata check.
+
+- Previous version: [2026-12-28T173227-0500-status.md](history/2026-12-28T173227-0500-status.md)
+- Previous SHA-256: `edeaf1ecfa225f881ea97de5075650c82968fa7e893a398720aaaad5b1efa992`
+- Current SHA-256: `f36c2d02fd57e3aa23d365e9f38ed0adf37a6e973ada70c55bb0119943e04a8a`
+- Material changes:
+  - The footer now includes the OSF icon for https://osf.io/hbyxj/.
+  - Interactives are off the nav and unpublished until those pages are ready.
+  - Page metadata is implemented on the December pages and was checked across the local preview.
+
+## 2026-12-28T18:06:25-05:00 — Confirm the Publications description and bio-portrait preview image.
+
+- Previous version: [2026-12-28T180625-0500-status.md](history/2026-12-28T180625-0500-status.md)
+- Previous SHA-256: `f36c2d02fd57e3aa23d365e9f38ed0adf37a6e973ada70c55bb0119943e04a8a`
+- Current SHA-256: `727840e84b607b8de7546bba586448410406371aea051e39a436e818433dd155`
+- Material changes:
+  - Jonathan confirmed the Publications description “Published papers by Jonathan Woon.”
+  - Jonathan confirmed the bio portrait as the Open Graph and Twitter preview image.

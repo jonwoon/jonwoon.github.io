@@ -4,6 +4,7 @@ title: bio
 heading: Bio
 permalink: /bio/
 lede_html: I’m a professor of political science at the <a href="https://www.pitt.edu/">University of Pittsburgh</a>.
+description: I study human behavior and democratic decision-making. Mostly, I am fascinated by the way information, beliefs, and incentives interact to shape individual and collective choices, how electoral and legislative institutions shape those choices, and how behavioral models and experiments structure our inquiry.
 ---
 <div class="bio-grid">
   <div class="bio-side">

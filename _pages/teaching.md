@@ -4,6 +4,7 @@ title: teaching
 heading: Teaching
 permalink: /teaching/
 lede: My goal as a teacher is to develop students’ capacity to reason independently and exercise judgment. I use classroom games, data analysis, discussion, and writing to help students engage with political questions and learn to use theoretical and analytical tools themselves.
+description: My goal as a teacher is to develop students’ capacity to reason independently and exercise judgment. I use classroom games, data analysis, discussion, and writing to help students engage with political questions and learn to use theoretical and analytical tools themselves.
 ---
 <div class="two-col teaching-cols">
   <section>

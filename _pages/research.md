@@ -4,6 +4,7 @@ title: research
 heading: Research
 permalink: /research/
 lede: "My research has two broad areas of emphasis: how political rules shape behavior and collective outcomes, and how people navigate questions concerning information and fairness. I’ve organized my work into four overlapping themes that bring out connections across individual studies."
+description: "My research has two broad areas of emphasis: how political rules shape behavior and collective outcomes, and how people navigate questions concerning information and fairness. I’ve organized my work into four overlapping themes that bring out connections across individual studies."
 links:
   - label: See what I’m working on now
     url: /work-in-progress/

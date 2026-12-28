@@ -3,6 +3,8 @@ layout: interactive
 title: candidate competition
 heading: Candidate competition
 permalink: /interactives/candidate-competition/
+published: false
+description: You can use this demo to investigate candidate competition and the spatial model of voting.
 script: /assets/js/interactives/candidates_1d.js
 ---
 <div class="interactive-shell">

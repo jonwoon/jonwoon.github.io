@@ -8,7 +8,7 @@ middle_name:
 last_name: Woon
 email: woon@pitt.edu
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Jonathan Woon, University of Pittsburgh
+  I’m a professor of political science at the University of Pittsburgh. I’m interested in how people make decisions together and how they make sense of the political world. My work draws on economics, psychology, and philosophy, with an emphasis on modeling, experimentation, and the study of political behavior and institutions.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.

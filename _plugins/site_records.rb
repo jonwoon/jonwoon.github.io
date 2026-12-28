@@ -27,7 +27,11 @@ module Jekyll
         published_record(entry, assignments[entry.key.to_s] || {})
       end
       published.sort_by! { |paper| [-paper["year"].to_i, paper["title"]] }
-      published.each { |paper| paper["plain"] = (site.data["paper_pages"] || {})[paper["slug"]] }
+      published.each do |paper|
+        paper["plain"] = (site.data["paper_pages"] || {})[paper["slug"]]
+        reader_question = paper.dig("plain", "question").to_s
+        paper["question"] = reader_question unless reader_question.empty?
+      end
 
       wip = Array(working["papers"]).map { |item| working_record(site, item) }
 
@@ -187,6 +191,8 @@ module Jekyll
       page.content = ""
       page.data["layout"] = layout
       page.data["title"] = record["title"] || record["title"]
+      page.data["heading"] = record["title"]
+      page.data["description"] = record["question"].to_s
       page.data["permalink"] = record["url"]
       page.data["record"] = record
       page.data["nav_section"] = dir == "research" ? "research" : "publications"

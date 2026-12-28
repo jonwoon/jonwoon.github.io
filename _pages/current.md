@@ -4,6 +4,7 @@ title: work in progress
 heading: Work in progress
 permalink: /work-in-progress/
 lede: "My current projects build on longstanding interests in political behavior and collective decision-making while taking me in some new directions, particularly toward questions of knowledge, justice, and moral reasoning."
+description: "My current projects build on longstanding interests in political behavior and collective decision-making while taking me in some new directions, particularly toward questions of knowledge, justice, and moral reasoning."
 title_links:
   - label: Explore my research themes
     url: /research/

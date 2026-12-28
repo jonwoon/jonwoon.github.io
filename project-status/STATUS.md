@@ -1,10 +1,10 @@
 # Jonathan Woon site redesign
 
-Last updated: 2026-12-28. Evidence cutoff: local branch `december` in `/Users/WOON/Projects/jonwoon.github.io`, commit `4affaa8`, plus the uncommitted paper-page description and column-width update, the repaired working-paper front matter, the revised 404 page, the revised Work in progress descriptions, Google Analytics, the program-page paper order, later editor saves, the working-paper manuscript dates, the APSR paper-page citations, the renamed working-paper and published PDFs, and the working-paper connected-work lists. Preview is at http://127.0.0.1:4000. The local editor is at http://127.0.0.1:4001. `december` has no upstream, and nothing from `redesign` or `december` has been pushed. The live site is unchanged.
+Last updated: 2026-12-28. Evidence cutoff: local branch `december` in `/Users/WOON/Projects/jonwoon.github.io`, commit `3f89b5d`, plus the uncommitted favicon, footer, page metadata, OSF icon, and unpublished Interactives pages. Preview is at http://127.0.0.1:4000. The local editor is at http://127.0.0.1:4001. `december` has no upstream, and nothing from `redesign` or `december` has been pushed. The live site is unchanged.
 
 ## Summary
 
-The December 2026 design is the local site. October records remain the content source. The working-paper records, paper pages, homepage headline, research submenu, Publications header, Belief Elicitation author order, and connected-work display are committed as `4affaa8`. Uncommitted work removes the short topic description from paper pages, keeps the 820px reading column the same width whether sections are open or closed, replaces the 404 redirect message, updates the Work in progress descriptions, restores Google Analytics, reorders the program-page paper lists, records a manuscript date for every working paper, puts paper-page citations in APSR form, renames the working-paper and published PDFs, and adds connected-work lists to the working papers that previously had none. Jonathan confirmed on 2026-12-28 that all six public drafts stay public. Paper pages show a serif author byline, one reading column, a subdued Research / program breadcrumb, and curated connected work. Every published paper shows its 2026-12-28 reader question. The question is italic and 26px, in the lighter blue used before. The live GitHub Pages site still deploys from `master` only.
+The December 2026 design is the local site. October records remain the content source. The paper-page dates, APSR citations, renamed PDFs, and working-paper connected-work lists are committed as `3f89b5d`. Uncommitted work adds the supplied favicon files, puts Scholar, ORCID, OSF, and LinkedIn in the footer as icons while leaving the email address as text, implements page titles, descriptions, canonical URLs, and Open Graph tags from existing copy, and takes Interactives off the nav and the public site until those pages are ready. Jonathan confirmed on 2026-12-28 that all six public drafts stay public. Paper pages show a serif author byline, one reading column, a subdued Research / program breadcrumb, and curated connected work. Every published paper shows its 2026-12-28 reader question. The question is italic and 26px, in the lighter blue used before. The live GitHub Pages site still deploys from `master` only.
 
 ## Objective
 
@@ -12,14 +12,14 @@ Rebuild the public site in the December design, fill it with the settled October
 
 ## Current phase
 
-A local December preview is in place on `december`. The filled site through `4affaa8` is committed. The paper-page description and column-width update, the repaired working-paper front matter, the revised 404 page, the revised Work in progress descriptions, Google Analytics, the program-page paper order, later editor saves, the working-paper manuscript dates, the APSR paper-page citations, the renamed PDFs, and the working-paper connected-work lists are in the working tree and visible at http://127.0.0.1:4000. The editor runs at http://127.0.0.1:4001.
+A local December preview is in place on `december`. The filled site through `3f89b5d` is committed. The favicon, footer, page metadata, OSF icon, and unpublished Interactives pages are in the working tree and visible at http://127.0.0.1:4000. The editor runs at http://127.0.0.1:4001.
 
 ## Confirmed
 
 Repository:
 
 - `redesign` is frozen at `3719190`.
-- `december` is the working branch. The December rebuild is `63a7a24`. The type scale is `4a55181`. The page tweaks are `82ca431`. The local editor is `8b0c755`. The filled December site is `0a4e672`. Leadership, Interactives, the later Bio updates, and the December 2026 working-paper PDFs are `837524c`. The later Leadership, Research, Work in progress, and Teaching reviews are `8417a15`. The working-paper records, paper pages, and later page reviews are `4affaa8`.
+- `december` is the working branch. The December rebuild is `63a7a24`. The type scale is `4a55181`. The page tweaks are `82ca431`. The local editor is `8b0c755`. The filled December site is `0a4e672`. Leadership, Interactives, the later Bio updates, and the December 2026 working-paper PDFs are `837524c`. The later Leadership, Research, Work in progress, and Teaching reviews are `8417a15`. The working-paper records, paper pages, and later page reviews are `4affaa8`. The paper-page dates, citations, renamed PDFs, and connected-work lists are `3f89b5d`.
 - Do not push, merge, or edit the live site until Jonathan asks.
 - October data stays canonical. December pages are generated from it. There is no separate `_papers` collection.
 - Publication metadata, scholarly abstracts, and DOIs stay as recorded. Program assignments in `_data/publications.yml` include the three later reassignments. Published PDF paths come from the Writing Corpus.
@@ -28,7 +28,12 @@ Design:
 
 - Sticky navy top bar. Nav: bio, research, publications, writing, ···, cv. CV stays at the right.
 - Research opens a submenu like the ··· menu. The items are thematic overview, which goes to `/research/`, then work in progress, which goes to `/work-in-progress/`. The labels are lowercase, like the rest of the nav. The research label itself still goes to `/research/`. On desktop the submenu opens on hover or keyboard focus. On phone it stays open under research when the menu is open.
-- The ··· menu holds teaching, leadership, and interactives. If `nav.more` is empty, the ··· control is omitted.
+- The ··· menu holds teaching and leadership. If `nav.more` is empty, the ··· control is omitted.
+- Interactives are off the nav and unpublished. `/interactives/`, `/interactives/candidate-competition/`, `/interactives/spatial-voting/`, and `/explore/` return the 404 page. The source files remain in the repo for later work.
+- The footer keeps `woon@pitt.edu` as text. Scholar, ORCID, OSF, and LinkedIn use the old al-folio icons. OSF is `https://osf.io/hbyxj/`, from `osf_id` in `_config.yml`. LinkedIn is `https://www.linkedin.com/in/jonathan-woon-pitt`.
+- The supplied favicon files are in use: 48×48 PNG, 150×150 PNG, 180×180 apple-touch icon, and a 48×48 `favicon.ico` made from the 48×48 PNG.
+- Page metadata is implemented in the shared December layout. Titles use the page heading or paper title, then “Jonathan Woon.” Descriptions come from existing ledes, Bio and Leadership copy, reader questions, and program questions. Canonical, Open Graph, and Twitter tags are present on December pages.
+- Jonathan confirmed on 2026-12-28 that the Publications description is “Published papers by Jonathan Woon,” and that Open Graph and Twitter tags use the bio portrait as the preview image.
 - CV opens the October 2026 PDF in a new tab.
 - Source Serif 4 and IBM Plex Mono are self-hosted.
 - Phone layout is one column, captioned door photos, and a single menu button.
@@ -76,7 +81,7 @@ Content:
 - Working-paper titles follow the CV, except Religious Compassion keeps the October title, the meme paper uses “Just a Meme? When Official Communication Disrespects,” and papers with a public draft use the title on that draft. Party Norms Prevail now uses “Party Norms Prevail: Instrumental Voting and Resistance to Crossover Voting.” The former Beyond Equilibrium paper now uses “Computation and the Dynamics of Political Systems.”
 - Teaching lists the handoff undergraduate and graduate courses, except Business, Politics, and Public Policy, which Jonathan asked to remove.
 - Leadership uses 52 cards and bird illustrations. The introduction is Jonathan’s shortened copy: “These notes are invitations to think about the practice of leadership. They began as reminders to myself, a way of distilling what I’ve learned and keeping in mind the principles I’ve tried to live by.” The first paragraph sits under the title. The invitation “I sometimes expand on these ideas at The Reflective Wren” and the invitation to write sit under the reader, and both contain links.
-- Interactives currently offers Candidate competition and Spatial voting in two dimensions, using the existing Dropbox apps in `website/apps`.
+- Interactives source pages remain in the repo, but they are unpublished until Jonathan says they are ready.
 - Portrait currently uses the December illustration, recropped for the homepage door and the bio page.
 - Homepage research door uses `website/materials/Mosaic-topped research path in watercolor.png`.
 - Homepage writing door uses the updated Reflective Wren by the Pond image from `website/materials`.
@@ -126,8 +131,8 @@ Editor:
 7. Design the phone layout more fully if the current one-column treatment is not enough.
 8. Confirm the publications link placement.
 9. Review the reader questions now on the paper pages. The Work in progress descriptions were revised on 2026-12-28.
-10. Decide whether Crossover Voting or NOMINATE should join Interactives later.
-11. Review the uncommitted paper-page, 404, Work in progress description, Analytics, program-list, manuscript-date, citation, PDF filename, and working-paper connected-work updates, then say when to commit.
+10. Finish the Interactives pages before making them public again. Decide later whether Crossover Voting or NOMINATE should join that page.
+11. Review the uncommitted favicon, footer, metadata, OSF, and Interactives updates, then say when to commit.
 
 ## Leave behind
 
@@ -212,6 +217,8 @@ Editor:
 - Showing an empty Connected work heading, with “More from {program}” under a curated list.
 - Keeping the 404 message that promised a redirect to the home page.
 - Keeping the old corpus and working-paper PDF filenames on the local site.
+- Leaving Interactives on the public nav before those pages are ready.
+- Omitting OSF from the December footer.
 
 ## Sources
 

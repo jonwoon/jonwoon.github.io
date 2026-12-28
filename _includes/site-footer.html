@@ -1,10 +1,22 @@
 <footer class="foot">
   <div class="foot-inner">
     <span>{{ site.data.siteinfo.footer }}</span>
-    <span>
+    <span class="foot-links">
       <a class="mail" href="mailto:{{ site.email }}">{{ site.email }}</a>
-      · <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}">Scholar</a>
-      · <a href="https://orcid.org/{{ site.orcid_id }}">ORCID</a>
+      <span class="foot-social">
+        {%- if site.scholar_userid -%}
+        <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}" title="Google Scholar" aria-label="Google Scholar"><i class="ai ai-google-scholar" aria-hidden="true"></i></a>
+        {%- endif -%}
+        {%- if site.orcid_id -%}
+        <a href="https://orcid.org/{{ site.orcid_id }}" title="ORCID" aria-label="ORCID"><i class="ai ai-orcid" aria-hidden="true"></i></a>
+        {%- endif -%}
+        {%- if site.osf_id -%}
+        <a href="https://osf.io/{{ site.osf_id }}/" title="Open Science Framework" aria-label="Open Science Framework"><i class="ai ai-osf" aria-hidden="true"></i></a>
+        {%- endif -%}
+        {%- if site.linkedin_username -%}
+        <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+        {%- endif -%}
+      </span>
     </span>
   </div>
 </footer>

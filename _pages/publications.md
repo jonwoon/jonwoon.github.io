@@ -3,6 +3,7 @@ layout: page
 title: publications
 heading: Publications
 permalink: /publications/
+description: Published papers by Jonathan Woon.
 title_links:
   - label: Explore my research themes
     url: /research/

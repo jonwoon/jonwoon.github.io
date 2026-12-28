@@ -331,10 +331,23 @@ blockquote span{font-family:var(--mono);font-size:15px;color:var(--muted)}
 #candidateTable th,#candidateTable td{padding:8px 10px;border-bottom:1px solid var(--rule);text-align:left}
 #candidateTable th{font-family:var(--mono);font-size:13px;font-weight:500;color:var(--muted)}
 a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--deep);outline-offset:3px}
+@font-face{font-family:"Academicons";font-style:normal;font-weight:400;font-display:block;src:url("../fonts/academicons.woff") format("woff"),url("../fonts/academicons.ttf") format("truetype")}
+@font-face{font-family:"Font Awesome 6 Brands";font-style:normal;font-weight:400;font-display:block;src:url("../webfonts/fa-brands-400.woff2") format("woff2")}
 .foot{width:100%;margin-top:auto}
-.foot-inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:16px;padding-bottom:24px;margin-top:32px;border-top:1px solid var(--rule);font-family:var(--mono);font-size:15px;color:var(--muted)}
+.foot-inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center;padding-top:16px;padding-bottom:24px;margin-top:32px;border-top:1px solid var(--rule);font-family:var(--mono);font-size:15px;color:var(--muted)}
 .foot a{color:var(--deep)}
 .foot .mail{text-decoration:underline;text-underline-offset:3px}
+.foot-links{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.foot-social{display:flex;align-items:center;gap:14px}
+.foot-social a{color:var(--muted);text-decoration:none;font-size:18px;line-height:1}
+.foot-social a:hover{color:var(--deep);text-decoration:none}
+.foot .ai,.foot .fab{font-style:normal;font-weight:400;display:inline-block;line-height:1;-webkit-font-smoothing:antialiased}
+.foot .ai{font-family:"Academicons"}
+.foot .fab{font-family:"Font Awesome 6 Brands"}
+.foot .ai-google-scholar:before{content:"\e9d4"}
+.foot .ai-orcid:before{content:"\e9d9"}
+.foot .ai-osf:before{content:"\e9ef"}
+.foot .fa-linkedin:before{content:"\f08c"}
 
 @media (max-width:860px){
   .top-inner,.wrap,.foot-inner,.band-inner,.program-main,.paper-main{padding-left:24px;padding-right:24px}

@@ -4,6 +4,7 @@ title: writing
 heading: Writing
 permalink: /writing/
 lede: Beyond my academic research, I write reflective essays on higher education, leadership, faith, and everyday life at The Reflective Wren. Writing for a wider audience gives me room to explore questions that don’t always fit within the boundaries of academic scholarship.
+description: Beyond my academic research, I write reflective essays on higher education, leadership, faith, and everyday life at The Reflective Wren. Writing for a wider audience gives me room to explore questions that don’t always fit within the boundaries of academic scholarship.
 links:
   - label: Subscribe on Substack ↗
     url: https://reflectivewren.substack.com/subscribe

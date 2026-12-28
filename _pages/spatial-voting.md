@@ -3,6 +3,8 @@ layout: interactive
 title: spatial voting
 heading: Spatial voting in two dimensions
 permalink: /interactives/spatial-voting/
+published: false
+description: Welcome to the spatial voting model in two dimensions. Click on the canvas to place candidates in the policy space.
 d3: true
 script: /assets/js/interactives/voting_2d.js
 ---

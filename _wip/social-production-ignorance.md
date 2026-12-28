@@ -7,6 +7,7 @@ short_title: "Who Sees Racism?"
 description: "How historical knowledge and racial identity shape recognition of interpersonal and systemic racism."
 authors:
   - "Jonathan Woon"
+manuscript_date: "2026-10-11"
 category: Race and History
 importance: 1
 status: under review

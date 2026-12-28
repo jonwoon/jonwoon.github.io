@@ -12,8 +12,9 @@ abstract: "Political polarization over basic facts poses a serious challenge to 
 # draft: |
 #   ## Current Status
 #   Data collection in progress...
-  status: "working paper"
-  pdf: ''
-  pdf_public: false
+status: "working paper"
+manuscript_date: "2026-05-19"
+pdf: ''
+pdf_public: false
 ---
 

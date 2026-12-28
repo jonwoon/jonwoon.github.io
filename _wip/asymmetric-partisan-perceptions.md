@@ -13,8 +13,9 @@ abstract: "This paper investigates the effect of mass partisanship on perception
 # draft: |
 #   ## Current Status
 #   Data collection in progress...
-  status: "working paper"
-  pdf: ''
-  pdf_public: false
+status: "working paper"
+manuscript_date: "2024-10-19"
+pdf: ''
+pdf_public: false
 ---
 

@@ -27,7 +27,7 @@ papers:
     program: justice
     list: history-justice
     question: Does knowing how inequality arose change what people think is fair?
-    summary: Historical advantage and judgments of fairness
+    summary: Seeing how past advantages carry forward
     status: "working paper"
   - slug: who-sees-racism
     file: social-production-ignorance.md
@@ -36,7 +36,7 @@ papers:
     program: justice
     list: history-justice
     question: How do racial identity and knowledge of history shape perceptions of racism?
-    summary: Racial identity and historical knowledge
+    summary: How identity shapes what we see and know
     status: revise and resubmit
   - slug: linking-past-to-present
     file: linking-past-present.md
@@ -45,7 +45,7 @@ papers:
     program: justice
     list: history-justice
     question: Does connecting past injustice to present health disparities change how people explain them?
-    summary: The historical roots of racial health disparities
+    summary: Making structural causes visible
     with: Yul Min Park
     status: under review
   - slug: path-independent-justice
@@ -55,7 +55,7 @@ papers:
     program: justice
     list: history-justice
     question: What does justice require when past injustice still shapes present outcomes?
-    summary: A structural standard for historical repair
+    summary: Connecting moral judgment, empirical inquiry, and institutional design
     status: working paper
   - slug: just-a-meme
     file: memes-matter.md
@@ -64,7 +64,7 @@ papers:
     program: justice
     list: history-justice
     question: Does knowing the government is behind a meme change how people judge its treatment of others?
-    summary: Government humor, exclusion, and respect
+    summary: What changes when the government tells the joke
     with: Yul Min Park
     status: in progress
   - slug: religious-compassion
@@ -74,16 +74,16 @@ papers:
     program: justice
     list: history-justice
     question: Can reflecting on religious teachings change attitudes toward exclusionary policies?
-    summary: Religious reflection and exclusionary policies
+    summary: An experiment in religious and secular moral reflection
     status: in progress
   - slug: belief-elicitation
     file: belief-elicitation-methods.md
     title: Comparing Belief Elicitation Methods with Online Participants
-    short_title: Belief Elicitation
+    short_title: "Comparing Belief Elicitation Methods"
     program: truth
     list: beliefs-behavior
     question: Does paying people for accurate answers improve how we measure their beliefs online?
-    summary: The accuracy and effort of measuring beliefs
+    summary: "The cognitive costs of incentivizing accuracy"
     with: Daniel Banko and Valeria Burdea
     status: revise and resubmit
   - slug: veracity-judgments
@@ -93,7 +93,7 @@ papers:
     program: truth
     list: beliefs-behavior
     question: How does knowing who made a political claim affect our ability to judge whether it is true?
-    summary: Partisanship and judgments of truth
+    summary: When the message matters more than the messenger
     status: revise and resubmit
   - slug: partisan-bias-second-order
     file: partisan-bias-second-order.md
@@ -102,7 +102,7 @@ papers:
     program: truth
     list: beliefs-behavior
     question: Do people think those who share their politics know more than those who disagree?
-    summary: Partisan bias in judging others’ knowledge
+    summary: From feelings about others to beliefs about the world
     with: Valeria Burdea and William Minozzi
     status: "working paper"
   - slug: party-norms-prevail
@@ -112,16 +112,17 @@ papers:
     program: power
     list: beliefs-behavior
     question: Why do voters resist voting in another party’s primary, even when it might help them?
-    summary: Party loyalty and strategic voting
+    summary: When voting strategically feels wrong
     with: Yul Min Park
     status: under review
   - slug: voting-as-fighting
-    title: "Voting as Fighting: Problem Representations and Political Behavior"
+    file: voting-as-fighting.md
+    title: "Voting as Fighting: Contest Representation and Political Behavior"
     short_title: Voting as Fighting
     program: power
     list: beliefs-behavior
     question: What if voting is less like choosing and more like fighting?
-    summary: Elections as contests rather than choices
+    summary: When modern institutions trigger ancient ways of thinking
     with: Jonathan Bendor
     status: "working paper"
   - slug: beyond-equilibrium
@@ -131,7 +132,7 @@ papers:
     program: power
     list: modeling-politics
     question: What can computation teach us about how political systems change over time?
-    summary: Computation and the dynamics of political systems
+    summary: Lessons from ecology for building and comparing models
     status: "working paper"
   - slug: asymmetric-partisan-perceptions
     file: asymmetric-partisan-perceptions.md
@@ -140,6 +141,6 @@ papers:
     program: power
     list: beliefs-behavior
     question: Why does partisanship shape how voters see the other party more than their own?
-    summary: Partisan perceptions of party positions
+    summary: Strong attachments, limited knowledge, distorted perceptions
     with: Matthew Tarpey
     status: "working paper"

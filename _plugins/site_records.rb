@@ -60,6 +60,7 @@ module Jekyll
         "year" => year,
         "journal" => journal,
         "cite" => cite(entry),
+        "citation" => published_citation(entry),
         "abstract" => plain(entry[:abstract]),
         "publisher_url" => plain(entry[:html]),
         "pdf" => existing_pdf(plain(entry[:pdf])),
@@ -94,6 +95,7 @@ module Jekyll
         "year" => date[0, 4],
         "journal" => "",
         "cite" => "",
+        "citation" => working_citation(front, item, date),
         "abstract" => curly(front["abstract"].to_s),
         "publisher_url" => "",
         "pdf" => pdf,
@@ -156,7 +158,10 @@ module Jekyll
     def listed_papers(program_id, published, wip)
       pubs = published.select { |paper| paper["program"] == program_id || paper["secondary"] == program_id }
       works = wip.select { |paper| paper["program"] == program_id }
-      pubs + works
+      undated, dated = works.partition { |paper| paper["year"].to_s.empty? }
+      undated.sort_by! { |paper| paper["title"].to_s.downcase }
+      dated.sort_by! { |paper| [-paper["year"].to_i, paper["title"].to_s.downcase] }
+      undated + dated + pubs
     end
 
     def essay_paragraphs(program)
@@ -221,12 +226,16 @@ module Jekyll
     end
 
     def authors_from_wip(front, with)
+      join_names(wip_names(front, with))
+    end
+
+    def wip_names(front, with)
       names = Array(front["authors"]).map(&:to_s).reject(&:empty?)
       if names.empty?
         extra = with.to_s.split(/\s*(?:,| and )\s*/).reject(&:empty?)
         names = ["Jonathan Woon"] + extra
       end
-      join_names(names)
+      names
     end
 
     def join_names(names)
@@ -250,6 +259,87 @@ module Jekyll
       [journal, volume].reject(&:empty?).join(" · ")
     end
 
+    def published_citation(entry)
+      citation_sentence([cite_authors(entry), plain(entry.year), quoted_title(plain(entry.title)), journal_citation(entry)])
+    end
+
+    def working_citation(front, item, date)
+      names = wip_names(front, item["with"])
+      names[0] = invert_display_name(names[0]) unless names.empty?
+      year = date.to_s[0, 4]
+      title = curly(item["title"].to_s)
+      unpublished = "Unpublished manuscript"
+      modified = format_full_date(date)
+      unpublished = "#{unpublished}, #{modified}" unless modified.empty?
+      citation_sentence([join_cite_names(names), year, quoted_title(title), unpublished])
+    end
+
+    def cite_authors(entry)
+      return "" unless entry.author
+
+      names = entry.author.map { |name| cite_person(name) }.reject(&:empty?)
+      return "" if names.empty?
+
+      names[0] = invert_cite_person(entry.author.first)
+      join_cite_names(names)
+    end
+
+    def join_cite_names(names)
+      return "" if names.empty?
+      return names.first if names.length == 1
+
+      "#{names[0..-2].join(", ")}, and #{names.last}"
+    end
+
+    def citation_sentence(parts)
+      authors, year, title, venue = parts
+      head = [authors, year].reject(&:empty?).join(". ")
+      head = "#{head}." unless head.empty?
+      text = [head, title, venue].reject(&:empty?).join(" ")
+      text.end_with?(".", "?", "!") ? text : "#{text}."
+    end
+
+    def cite_person(name)
+      person(name)
+    end
+
+    def invert_cite_person(name)
+      given = [name.first, name.prefix].map { |part| plain(part) }.reject(&:empty?).join(" ")
+      family = [name.last, name.suffix].map { |part| plain(part) }.reject(&:empty?).join(" ")
+      return person(name) if family.empty? || given.empty?
+
+      "#{family}, #{given}"
+    end
+
+    def invert_display_name(name)
+      parts = name.to_s.split
+      return name.to_s if parts.length < 2
+
+      "#{parts.last}, #{parts[0..-2].join(" ")}"
+    end
+
+    def quoted_title(title)
+      text = title.to_s.strip
+      return "" if text.empty?
+
+      return "“#{text}”" if text.end_with?("?", "!")
+
+      "“#{text}.”"
+    end
+
+    def journal_citation(entry)
+      journal = plain(entry[:journal])
+      volume = plain(entry[:volume])
+      number = plain(entry[:number])
+      number = plain(entry[:issue]) if number.empty?
+      pages = plain(entry[:pages]).gsub(/(\d)-(\d)/, '\1–\2')
+      venue = journal
+      venue = "#{venue} #{volume}" unless volume.empty?
+      venue = "#{venue}(#{number})" unless number.empty? || volume.empty?
+      venue = "#{venue}: #{pages}" unless pages.empty? || volume.empty?
+      venue
+    end
+
     def working_status(status, date)
       label = status.to_s.empty? ? "Working paper" : status.sub(/\A./, &:upcase)
       month = format_month(date)
@@ -260,6 +350,14 @@ module Jekyll
       return "" if date.to_s.empty?
 
       Date.parse(date).strftime("%B %Y")
+    rescue ArgumentError
+      ""
+    end
+
+    def format_full_date(date)
+      return "" if date.to_s.empty?
+
+      Date.parse(date).strftime("%B %-d, %Y")
     rescue ArgumentError
       ""
     end

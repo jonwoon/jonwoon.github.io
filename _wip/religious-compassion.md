@@ -4,6 +4,7 @@ title: Religious Compassion and Political Attitudes
 subtitle: Does Reflection Reduce Support for Exclusionary Policies?
 short_title: Religious Reflection
 description: Whether reflecting on compassion can soften support for exclusionary policies
+manuscript_date: "2026-07-28"
 category: Moral Reasoning and Political Cognition
 importance: 2
 status: in progress

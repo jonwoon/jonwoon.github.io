@@ -602,3 +602,93 @@
 - Material changes:
   - Belief Elicitation now lists Daniel Banko, Valeria Burdea, and Jonathan Woon, in last-name order.
   - Paper pages hide Connected work when no papers are listed, and show More from the program only in that case.
+
+## 2026-12-28T15:48:20-05:00 — Remove paper-page short descriptions and keep the reading column width fixed.
+
+- Previous version: [2026-12-28T154820-0500-status.md](history/2026-12-28T154820-0500-status.md)
+- Previous SHA-256: `da284229809a28c3264987c1496c93433bb6c2f85a7ce321f5d0b048ba3fe83f`
+- Current SHA-256: `d74f92f710657ebb458768de7ca56a17ae68ca4ae07099b47f1816e09c00bc95`
+- Material changes:
+  - Paper pages no longer show the Work in progress short description.
+  - The paper reading column stays 820px wide whether sections are open or closed.
+  - Repaired working-paper front matter so recorded abstracts and the Veracity PDF load again.
+
+## 2026-12-28T15:57:50-05:00 — Revise the 404 message so it no longer promises a redirect.
+
+- Previous version: [2026-12-28T155750-0500-status.md](history/2026-12-28T155750-0500-status.md)
+- Previous SHA-256: `d74f92f710657ebb458768de7ca56a17ae68ca4ae07099b47f1816e09c00bc95`
+- Current SHA-256: `8d99b8acfca38f57a32cd917bb53ed649b036979837fb5d24b38dc6b3718dd32`
+- Material changes:
+  - The 404 page now says the requested page does not seem to exist, and it stays on that page.
+  - Recorded that the December site does not yet embed the live Google Analytics tag.
+
+## 2026-12-28T16:16:13-05:00 — Replace the Work in progress short descriptions.
+
+- Previous version: [2026-12-28T161613-0500-status.md](history/2026-12-28T161613-0500-status.md)
+- Previous SHA-256: `8d99b8acfca38f57a32cd917bb53ed649b036979837fb5d24b38dc6b3718dd32`
+- Current SHA-256: `e183379abc31c4b197a58b75b1aa278d34fa66480a595e981b75b686f6a168bf`
+- Material changes:
+  - Updated all 13 working-paper descriptions on the Work in progress list.
+
+## 2026-12-28T16:26:02-05:00 — Enable Google Analytics on the December site.
+
+- Previous version: [2026-12-28T162602-0500-status.md](history/2026-12-28T162602-0500-status.md)
+- Previous SHA-256: `e183379abc31c4b197a58b75b1aa278d34fa66480a595e981b75b686f6a168bf`
+- Current SHA-256: `c0818ddb55d8c88062373977cd2367cca5650c2061411dfab945e929df95a61a`
+- Material changes:
+  - The December site now loads Google Analytics G-4VSWFSSTB4.
+
+## 2026-12-28T16:29:22-05:00 — Reorder program-page paper lists.
+
+- Previous version: [2026-12-28T162922-0500-status.md](history/2026-12-28T162922-0500-status.md)
+- Previous SHA-256: `c0818ddb55d8c88062373977cd2367cca5650c2061411dfab945e929df95a61a`
+- Current SHA-256: `9e7b98ff12559a6e5d7813a3cb37759f3faed7dbb105b8c0e0820f1497637cc2`
+- Material changes:
+  - All papers in this program now lists undated working papers, then dated working papers, then published papers.
+
+## 2026-12-28T16:41:44-05:00 — Record manuscript dates for all working papers.
+
+- Previous version: [2026-12-28T164144-0500-status.md](history/2026-12-28T164144-0500-status.md)
+- Previous SHA-256: `9e7b98ff12559a6e5d7813a3cb37759f3faed7dbb105b8c0e0820f1497637cc2`
+- Current SHA-256: `9cbc44d6bd06a8ac15a0476b068b842adf0d814309dcb43350d95cfcc99883c7`
+- Material changes:
+  - Jonathan supplied dates for Who Sees Racism, Religious Compassion, Belief Elicitation, Second Order Beliefs, Voting as Fighting, and Asymmetric Partisan Perceptions.
+  - All 13 working papers now have manuscript dates, and paper pages show the month and year.
+
+## 2026-12-28T16:47:34-05:00 — Put paper-page citations in APSR form.
+
+- Previous version: [2026-12-28T164734-0500-status.md](history/2026-12-28T164734-0500-status.md)
+- Previous SHA-256: `9cbc44d6bd06a8ac15a0476b068b842adf0d814309dcb43350d95cfcc99883c7`
+- Current SHA-256: `ae2a069d205fd52e84ad4d52326f1d2dcb49570990971d651acd77667595b494`
+- Material changes:
+  - Cite now uses APSR author-date citations: inverted first author, year, quoted title, and journal or Unpublished manuscript.
+  - Working-paper citations use Unpublished manuscript and the manuscript date instead of the review status.
+
+## 2026-12-28T16:55:59-05:00 — Record PDF filename choices without renaming files.
+
+- Previous version: [2026-12-28T165559-0500-status.md](history/2026-12-28T165559-0500-status.md)
+- Previous SHA-256: `ae2a069d205fd52e84ad4d52326f1d2dcb49570990971d651acd77667595b494`
+- Current SHA-256: `178a38c55f2daed4dbb615504c2f5906663dfd14774afbd0a0ceea851c2be515`
+- Material changes:
+  - Who Sees Racism and Path-Independent Justice keep their current PDF filenames.
+  - Awareness and Fairness is recorded to become Woon.AwarenessFairness.Aug2026.pdf, and published-paper PDF names are under review.
+
+## 2026-12-28T17:00:00-05:00 — Apply the confirmed working-paper and published PDF filenames.
+
+- Previous version: [2026-12-28T170000-0500-status.md](history/2026-12-28T170000-0500-status.md)
+- Previous SHA-256: `178a38c55f2daed4dbb615504c2f5906663dfd14774afbd0a0ceea851c2be515`
+- Current SHA-256: `fbdb9f41e56a451781115479e9a3f725bf28bcc05ce609fd9c99ff49af5b6ec6`
+- Material changes:
+  - Working-paper PDFs now use the confirmed names, and Who Sees Racism and Path-Independent Justice keep their previous filenames.
+  - All 29 published PDFs now use Author.Keyword.Journal.Year names, and the bibliography and paper pages link those files.
+  - Filename confirmation is no longer remaining owner work.
+
+## 2026-12-28T17:13:56-05:00 — Add the confirmed connected-work lists to the working-paper pages.
+
+- Previous version: [2026-12-28T171356-0500-status.md](history/2026-12-28T171356-0500-status.md)
+- Previous SHA-256: `fbdb9f41e56a451781115479e9a3f725bf28bcc05ce609fd9c99ff49af5b6ec6`
+- Current SHA-256: `3d4de5f9e5a9171ecf30a33bebf849d3f4adb2b510d4f93ecad3090ce1603544`
+- Material changes:
+  - Eleven working papers that previously showed only a program link now list confirmed connected work.
+  - Belief Elicitation lists Online Belief Elicitation, Getting It Right, and Second Order Beliefs.
+  - Just a Meme? and Religious Compassion list each other.

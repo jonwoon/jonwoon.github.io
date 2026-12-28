@@ -19,6 +19,10 @@ awareness-and-fairness:
   conducted_note: "Two preregistered studies on Prolific (N = 463 and N = 400). Participants were paid according to their choices and performance."
   figure: awareness
   try_it: "Play the game in either role: earn points, decide whether to take, then choose the rule you think is fairest."
+  related:
+    - path-independent-justice
+    - who-sees-racism
+    - linking-past-to-present
 
 woon-2008:
   question: Are legislators introducing bills to change policy or to show voters where they stand?
@@ -59,29 +63,28 @@ kw-2014:
     - woon-2018
 
 woon-2018:
-  question: Do primary elections make candidates take more extreme positions?
-  epigraph: The partisan primary system, which favors more ideologically pure candidates, has contributed to the election of more extreme officeholders and increased political polarization.
-  epigraph_source: Senator Charles Schumer, “Adopt the Open Primary,” The New York Times, July 21, 2014
-  about_heading: What is this study about?
-  results_heading: What were the results?
-  conducted_heading: How was the study conducted?
-  about:
-    - The usual argument is that candidates must appeal to more ideological voters in their party before competing in the general election. But candidates also have to think about whom they are likely to face in the general election.
-    - I developed a mathematical model and conducted laboratory experiments to examine how the effects of primaries depend on what candidates and voters expect their opponents to do.
-  results:
-    - Candidates took positions well away from the political center, even in elections without primaries. Introducing primaries made relatively little difference to their average positions but made candidates within each party more ideologically similar.
-    - Primary voters tended to weed out candidates at both ends of their party’s ideological spectrum. They favored candidates who offered a meaningful policy difference without sacrificing too much of their chance of winning the general election.
-    - A separate experiment found that candidates took more extreme positions when they expected to face more extreme opponents. This suggests that political polarization can be driven by strategic expectations as well as by differences in political preferences.
-  conducted:
-    - In a laboratory experiment involving 182 participants, I compared elections with and without primaries while holding political preferences and other features of the electoral environment constant. Participants made campaign promises and voted in a series of elections, earning money based on the winning candidate’s policy position rather than on whether they personally won office.
-    - A follow-up experiment with 54 participants varied the information candidates received about their opposing candidates, allowing me to test the role of strategic beliefs more directly.
+  question: "Do primary elections make candidates take more extreme positions?"
+  epigraph: "The partisan primary system, which favors more ideologically pure candidates, has contributed to the election of more extreme officeholders and increased political polarization."
+  epigraph_source: "Senator Charles Schumer, “Adopt the Open Primary,” July 2014"
+  about_heading: "What is this study about?"
+  results_heading: "What were the results?"
+  conducted_heading: "How was the study conducted?"
   figure: primaries
+  about:
+    - "The usual argument is that candidates must appeal to more ideological voters in their party before competing in the general election. But candidates also have to think about whom they are likely to face in the general election."
+    - "I developed a mathematical model and conducted laboratory experiments to examine how the effects of primaries depend on what candidates and voters expect their opponents to do."
+  results:
+    - "Candidates took positions well away from the political center, even in elections without primaries. Introducing primaries made relatively little difference to their average positions but made candidates within each party more ideologically similar."
+    - "Primary voters tended to weed out candidates at both ends of their party’s ideological spectrum. They favored candidates who offered a meaningful policy difference without sacrificing too much of their chance of winning the general election."
+    - "A separate experiment found that candidates took more extreme positions when they expected to face more extreme opponents. This suggests that political polarization can be driven by strategic expectations as well as by differences in political preferences."
+  conducted:
+    - "In a laboratory experiment involving 182 participants, I compared elections with and without primaries while holding political preferences and other features of the electoral environment constant. Participants made campaign promises and voted in a series of elections, earning money based on the winning candidate’s policy position rather than on whether they personally won office."
+    - "A follow-up experiment with 54 participants varied the information candidates received about their opposing candidates, allowing me to test the role of strategic beliefs more directly."
   related:
     - minozziwoon-2023
     - party-norms-prevail
     - woon-etal-2020
     - chaudoinwoon-2018
-
 veracity-judgments:
   question: How does knowing who made a political claim affect our ability to judge whether it is true?
   about_heading: What is this study about?
@@ -277,3 +280,49 @@ woonpope-2008:
     - popewoon-2009
     - dancey-etal-2019
     - woon-2008
+
+who-sees-racism:
+  related:
+    - awareness-and-fairness
+    - linking-past-to-present
+    - path-independent-justice
+linking-past-to-present:
+  related:
+    - who-sees-racism
+    - awareness-and-fairness
+    - path-independent-justice
+just-a-meme:
+  related:
+    - religious-compassion
+religious-compassion:
+  related:
+    - just-a-meme
+belief-elicitation:
+  related:
+    - burdeawoon-2022
+    - burdeawoon-2025
+    - partisan-bias-second-order
+partisan-bias-second-order:
+  related:
+    - veracity-judgments
+    - burdeawoon-2022
+    - asymmetric-partisan-perceptions
+party-norms-prevail:
+  related:
+    - woon-2018
+    - minozziwoon-2023
+    - woon-etal-2020
+voting-as-fighting:
+  related:
+    - chaudoinwoon-2018
+    - beyond-equilibrium
+    - woon-2018
+beyond-equilibrium:
+  related:
+    - voting-as-fighting
+    - woon-2012
+asymmetric-partisan-perceptions:
+  related:
+    - dancey-etal-2019
+    - popewoon-2009
+    - woonpope-2008

@@ -25,12 +25,12 @@ layout: default
       <div class="meta-actions">
         {% if paper.pdf != empty and paper.pdf %}<a href="{{ paper.pdf | relative_url }}">{% if paper.kind == "working" %}Read the draft (PDF) ↓{% else %}PDF ↓{% endif %}</a>{% endif %}
         {% if paper.publisher_url != empty and paper.publisher_url %}<a href="{{ paper.publisher_url }}">Publisher ↗</a>{% endif %}
-        {% if paper.authors != empty %}<button class="text-btn" type="button" data-cite="{{ paper.authors }}. {{ paper.title }}. {{ paper.status_line }}." aria-expanded="false" aria-controls="paper-cite">Cite</button>{% endif %}
+        {% if paper.citation != empty %}<button class="text-btn" type="button" data-cite="{{ paper.citation }}" aria-expanded="false" aria-controls="paper-cite">Cite</button>{% endif %}
       </div>
     </div>
-    {% if paper.authors != empty %}
+    {% if paper.citation != empty %}
     <div class="cite-panel" id="paper-cite" hidden>
-      <p>{{ paper.authors }}. {{ paper.title }}. {{ paper.status_line }}.</p>
+      <p>{{ paper.citation }}</p>
       <button class="cite-copy" type="button" data-cite-copy aria-label="Copy citation">
         <svg class="copy" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5 15V5.5A1.5 1.5 0 0 1 6.5 4H15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
         <svg class="check" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -45,9 +45,6 @@ layout: default
 </div>
 {% endif %}
 <main class="paper-main">
-  {% if paper.kind == "working" and paper.abstract == empty and paper.summary != empty %}
-  <p class="body">{{ paper.summary }}</p>
-  {% endif %}
   {% if plain.epigraph %}
   <blockquote>
     <p>{{ plain.epigraph }}</p>

@@ -48,7 +48,7 @@ module YamlPatch
     indent = if lines.first.to_s =~ /\A(\s*)-\s+/
       "#{Regexp.last_match(1)}  "
     else
-      "#{lines.first[/\A */]}  "
+      lines.first[/\A */].to_s
     end
     insert_at = lines.length
     if after_key

@@ -31,27 +31,37 @@ layout: default
       </div>
       <div class="bird-nav">
         <div class="bird-nav-seq">
-          <button type="button" class="bird-step" data-bird-prev>← Previous</button>
+          <button type="button" class="bird-chevron" data-bird-prev aria-label="Previous reflection">‹</button>
           <p class="bird-count" data-bird-count aria-live="polite">1 / {{ deck.cards.size }}</p>
-          <button type="button" class="bird-step" data-bird-next>Next →</button>
+          <button type="button" class="bird-chevron" data-bird-next aria-label="Next reflection">›</button>
         </div>
         <div class="bird-nav-browse">
-          <label>
-            <span class="sr-only">Jump to a reflection</span>
+          <label class="bird-browse">
+            <span class="sr-only">Browse reflections</span>
             <select data-bird-select>
+              <option value="" selected>Browse</option>
               {% for card in deck.cards %}
               {% assign option_title = card.title | replace: "<br>", " " | replace: "<br/>", " " | replace: "<br />", " " %}
-              <option value="{{ card.n }}">{{ card.n }}. {{ option_title }}</option>
+              <option value="{{ card.n }}">{{ card.n }}. {{ option_title }} ({{ card.bird }})</option>
               {% endfor %}
             </select>
           </label>
-          <button type="button" class="bird-random" data-bird-random>Random</button>
+          <button type="button" class="bird-random" data-bird-random>
+            <svg class="bird-shuffle" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <polyline points="16 3 21 3 21 8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+              <line x1="4" y1="20" x2="21" y2="3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+              <polyline points="21 16 21 21 16 21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+              <line x1="15" y1="15" x2="21" y2="21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+              <line x1="4" y1="4" x2="9" y2="9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            </svg>
+            Random
+          </button>
         </div>
       </div>
     </div>
   </div>
   <div class="leadership-after">
-    <p class="lede">I explore some of these themes at greater length in my essays at <a href="{{ '/writing/' | relative_url }}">The Reflective Wren</a>.</p>
+    <p class="lede">I sometimes expand on these ideas at <a href="{{ '/writing/' | relative_url }}"><em>The Reflective Wren</em></a>.</p>
     <p class="lede">If any of these reflections resonate with you, or if you have observations of your own to share, <a href="mailto:{{ site.email }}">I’d love to hear from you</a>.</p>
   </div>
 </main>

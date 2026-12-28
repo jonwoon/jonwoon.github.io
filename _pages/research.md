@@ -9,6 +9,7 @@ links:
     url: /work-in-progress/
   - label: See all publications
     url: /publications/
+links_after: true
 ---
 <div class="areas">
   {% for umbrella in site.data.research.umbrellas %}
@@ -26,12 +27,19 @@ links:
       {% if program.id == b.id %}{% assign b_slug = program.url %}{% endif %}
     {% endfor %}
     <a class="pcard" href="{{ a_slug | relative_url }}">
-      <h2>{{ a.title }}</h2>
+      <h2>{{ a.title }} <span class="pcard-arrow" aria-hidden="true">→</span></h2>
       <span class="card-q">{{ a.question }}</span>
     </a>
     <a class="pcard" href="{{ b_slug | relative_url }}">
-      <h2>{{ b.title }}</h2>
+      <h2>{{ b.title }} <span class="pcard-arrow" aria-hidden="true">→</span></h2>
       <span class="card-q">{{ b.question }}</span>
     </a>
   {% endfor %}
 </div>
+{% if page.links %}
+<nav class="research-links" aria-label="Research lists">
+  {% for link in page.links %}
+    <a href="{% if link.url contains '://' or link.url contains '#' %}{{ link.url }}{% else %}{{ link.url | relative_url }}{% endif %}">{{ link.label }} →</a>
+  {% endfor %}
+</nav>
+{% endif %}

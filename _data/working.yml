@@ -7,6 +7,13 @@ lede: >-
 why:
   - For much of my career, I studied democratic institutions and political behavior without engaging very deeply with questions of justice. Although some of my experiments examined fairness in collective decisions, the moral dimensions of politics were not central to my research.
   - In the aftermath of George Floyd’s murder, I began reflecting on what I could contribute through both academic leadership and scholarship. I also became more conscious of how limited my own knowledge of American racial history was. Learning more about that history led me to wonder how differences in historical knowledge might shape how people understand contemporary inequality and what to do about it.
+sections:
+  - id: history-justice
+    title: History, inequality, and justice
+  - id: beliefs-behavior
+    title: Beliefs and behavior
+  - id: modeling-politics
+    title: Modeling politics
 going:
   - My interest in historical awareness has led me to consider both empirical and normative questions about justice. What makes history morally relevant? How should we understand the relationship between past injustice and present inequality, and what would constitute meaningful repair?
   - I’m increasingly interested in how normative theory and empirical research can inform one another, particularly in the study of moral reasoning. I want to understand whether reflection and deliberation can help people reason more carefully about questions of justice, even when they continue to disagree.
@@ -17,6 +24,7 @@ papers:
     title: "Awareness and Fairness: Structural Knowledge and Justice Judgments"
     short_title: Awareness and Fairness
     program: justice
+    list: history-justice
     question: Does knowing how inequality arose change what people think is fair?
     summary: Experiments that vary only what participants know about the origins of unearned advantage; pilot results show a shift from merit toward opportunity and repair.
     status: in progress
@@ -25,6 +33,7 @@ papers:
     title: "Who Sees Racism? Identity, History, and the Politics of Ignorance"
     short_title: Who Sees Racism?
     program: justice
+    list: history-justice
     question: Who recognizes racism as structural, and why?
     summary: Two preregistered studies find racial identity strength moderates perceptions of racism; historical knowledge is independently associated with recognizing it.
     status: revise and resubmit
@@ -33,6 +42,7 @@ papers:
     title: Does Linking Past to Present Change Beliefs about Health Disparities and Structural Racism?
     short_title: Linking Past to Present
     program: justice
+    list: history-justice
     question: Does connecting past injustice to present health gaps change how people explain them?
     summary: A preregistered experiment testing whether a narrative link between past and present raises awareness of disparities and structural attributions.
     with: Yul Min Park
@@ -42,6 +52,7 @@ papers:
     title: "Path-Independent Justice: A Structural Criterion for Historical Repair"
     short_title: Path-Independent Justice
     program: justice
+    list: history-justice
     question: Should justice be judged by the path an outcome took, or only the outcome?
     summary: A theory paper proposing a structural criterion for historical repair.
     status: working paper
@@ -50,6 +61,7 @@ papers:
     title: "Just a Meme? When Official Communication Disrespects"
     short_title: Just a Meme?
     program: justice
+    list: history-justice
     question: Does official authorship make ridicule of people subject to state power more objectionable or more acceptable?
     summary: A proposed survey experiment on immigration-enforcement memes posted by the U.S. Department of Homeland Security.
     with: Yul Min Park
@@ -59,6 +71,7 @@ papers:
     title: Religious Compassion and Political Attitudes
     short_title: Religious Compassion
     program: justice
+    list: history-justice
     question: Can reflecting on compassion soften support for exclusionary policies?
     summary: A preregistered experiment tests whether reflecting on teachings of mercy, rather than secular civic values, reduces support for hardline immigration and humanitarian policies.
     status: in progress
@@ -67,6 +80,7 @@ papers:
     title: Comparing Belief Elicitation Methods with Online Participants
     short_title: Belief Elicitation
     program: truth
+    list: beliefs-behavior
     question: Which belief-elicitation methods work best with online participants?
     summary: A comparison of three widely used methods, incentivized and unincentivized, that makes their cognitive costs and accuracy directly observable.
     with: Daniel Banko and Valeria Burdea
@@ -76,6 +90,7 @@ papers:
     title: Veracity Judgments and the Limits of Partisan Bias
     short_title: Veracity Judgments
     program: truth
+    list: beliefs-behavior
     question: Can citizens tell political truth from political lies?
     summary: "Respondents judge real fact-checked statements under randomized source cues. Aggregate judgments track the truth; partisan attribution increases polarization but does not eliminate responsiveness to the facts."
     status: revise and resubmit
@@ -84,6 +99,7 @@ papers:
     title: Partisan Bias in Second Order Beliefs
     short_title: Second Order Beliefs
     program: truth
+    list: beliefs-behavior
     question: How do partisans judge what others know?
     summary: In-group partisans are seen as more knowledgeable than out-group partisans, a gap driven mainly by feelings toward each party rather than by party-specific knowledge.
     with: Valeria Burdea and William Minozzi
@@ -93,6 +109,7 @@ papers:
     title: Party Norms Prevail
     short_title: Party Norms Prevail
     program: power
+    list: beliefs-behavior
     question: Why do so few partisans cross over to vote in the other party’s primary?
     summary: Two preregistered studies find that instrumental logic explains much of crossover voting, but internalized norms that crossing party lines is inappropriate suppress it.
     with: Yul Min Park
@@ -101,6 +118,7 @@ papers:
     title: "Voting as Fighting: Problem Representations and Political Behavior"
     short_title: Voting as Fighting
     program: power
+    list: beliefs-behavior
     question: What if voting is less like choosing and more like fighting?
     summary: An account in which people represent elections as ordinary contests, tying effort, visible participation, momentum, and strategic-voting failures to institutions and representation.
     with: Jonathan Bendor
@@ -110,6 +128,7 @@ papers:
     title: "Beyond Equilibrium: Computational Theory and the Characterization of Political Systems"
     short_title: Beyond Equilibrium
     program: power
+    list: modeling-politics
     question: What do we learn by modeling political behavior as adaptation rather than equilibrium?
     status: in progress
   - slug: asymmetric-partisan-perceptions
@@ -117,6 +136,7 @@ papers:
     title: "Asymmetric Partisan Perceptions: Information, Affect, and the Influence of Partisanship on Perceptions of Parties"
     short_title: Asymmetric Perceptions
     program: power
+    list: beliefs-behavior
     question: How do partisans see the same political world through very different lenses?
     summary: ANES analysis of how information and partisan affect shape perceptions of the two parties’ positions.
     with: Matthew Tarpey

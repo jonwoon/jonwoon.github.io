@@ -392,3 +392,91 @@
   - The Leadership page uses the standard site background, and the warmer colors stay on the book spread.
   - The card number and bird name sit at the upper right, and the natural-history note stays under the illustration.
   - Navigation now separates sequential Previous and Next from the jump and Random controls.
+
+## 2026-12-28T06:53:10-05:00 — Restyle Leadership navigation and invitation box, and record the committed december work.
+
+- Previous version: [2026-12-28T065310-0500-status.md](history/2026-12-28T065310-0500-status.md)
+- Previous SHA-256: `f56b434b2f68a93adeceb919be3adb899336f25d153d8247d2a9b4877e07e1c8`
+- Current SHA-256: `3eb2d6a57f9286775c59bb7d1fe54e3478387a423eba1eda512a8efbf0ad6014`
+- Material changes:
+  - Leadership sequential controls are unboxed chevrons around the counter, and browsing uses an understated Browse reflections control with shuffle Random.
+  - The Leadership invitation box is pale sage, 80% of the content width, with slightly smaller serif text.
+  - Browse dropdown titles include the bird common name, and the closed label stays Browse reflections.
+  - STATUS now records commit 837524c as the last committed december work, with the navigation restyle still uncommitted and unpushed.
+
+## 2026-12-28T07:03:45-05:00 — Shorten the Leadership introduction, center the invitation, and fix the card titles and Browse control.
+
+- Previous version: [2026-12-28T070345-0500-status.md](history/2026-12-28T070345-0500-status.md)
+- Previous SHA-256: `3eb2d6a57f9286775c59bb7d1fe54e3478387a423eba1eda512a8efbf0ad6014`
+- Current SHA-256: `26b1d2e05c53dc9b371f42002c684804c1cf2daa8f848b82737e344c09f12b34`
+- Material changes:
+  - The Leadership introduction now uses Jonathan’s shorter copy.
+  - The sage invitation text is centered.
+  - The browse control reads Browse, with the caret on the left.
+  - Each Leadership card title now sits in the same place.
+
+## 2026-12-28T07:06:59-05:00 — Make the Research theme cards the primary path, with list links below the grid.
+
+- Previous version: [2026-12-28T070659-0500-status.md](history/2026-12-28T070659-0500-status.md)
+- Previous SHA-256: `26b1d2e05c53dc9b371f42002c684804c1cf2daa8f848b82737e344c09f12b34`
+- Current SHA-256: `e3a2763c7b990b39f999810a27da4b9ed2f5a26e4632e6ac80ca3caf2914007c`
+- Material changes:
+  - Research card titles now include a subtle right-facing arrow.
+  - See what I’m working on now and See all publications moved below the four cards into a centered row.
+
+## 2026-12-28T07:14:09-05:00 — Tighten Leadership card and navigation spacing, and shorten the Reflective Wren invitation.
+
+- Previous version: [2026-12-28T071409-0500-status.md](history/2026-12-28T071409-0500-status.md)
+- Previous SHA-256: `e3a2763c7b990b39f999810a27da4b9ed2f5a26e4632e6ac80ca3caf2914007c`
+- Current SHA-256: `48cd8b98627443fe59ba34ce484fbb2d4c71a5a0fde58ee298164f6ef80314f6`
+- Material changes:
+  - Leadership notes now sit directly under the card titles, without a reserved blank line.
+  - The two Leadership navigation rows sit closer together.
+  - The first invitation line is now “I sometimes expand on these ideas at The Reflective Wren,” with the publication name italicized.
+
+## 2026-12-28T07:18:35-05:00 — Update the Leadership card when the URL fragment changes.
+
+- Previous version: [2026-12-28T071835-0500-status.md](history/2026-12-28T071835-0500-status.md)
+- Previous SHA-256: `48cd8b98627443fe59ba34ce484fbb2d4c71a5a0fde58ee298164f6ef80314f6`
+- Current SHA-256: `c050fd17127b0de87ed1be3f007948bcfebc3e9044dc5b14bd8f1eba08dfafb6`
+- Material changes:
+  - Leadership now listens for hash changes, so moving from #1 to #51 updates the reflection without a reload.
+
+## 2026-12-28T07:35:08-05:00 — Regrouped Work in progress and updated its page navigation.
+
+- Previous version: [2026-12-28T073508-0500-status.md](history/2026-12-28T073508-0500-status.md)
+- Previous SHA-256: `c050fd17127b0de87ed1be3f007948bcfebc3e9044dc5b14bd8f1eba08dfafb6`
+- Current SHA-256: `a0ce70510e95e0940a7d81713a7ff333c0e9e60269e9d3e6eb50d99e02d46dc8`
+- Material changes:
+  - Work in progress now places Back to research and All publications under the title, and Current projects and Research directions under the lede.
+  - The 13 current projects are grouped into three expandable sections: History, inequality, and justice; Beliefs and behavior; and Modeling politics.
+  - The paper-by-paper assignment of those sections remains provisional until Jonathan confirms it.
+
+## 2026-12-28T07:45:57-05:00 — Updated Work in progress labels and removed list descriptions.
+
+- Previous version: [2026-12-28T074557-0500-status.md](history/2026-12-28T074557-0500-status.md)
+- Previous SHA-256: `a0ce70510e95e0940a7d81713a7ff333c0e9e60269e9d3e6eb50d99e02d46dc8`
+- Current SHA-256: `46f49b31c4d0aef0d0d01ab5b402714fe58d41e6f7467e35ab7cc477482a7008`
+- Material changes:
+  - Work in progress now uses Explore my research themes, See all publications, and Read about my current research directions, and no longer has a Current projects link.
+  - Work-in-progress list rows now show the title and coauthors, with no project description.
+  - The two Research list links no longer have a middle dot and sit 22px apart.
+
+## 2026-12-28T07:50:04-05:00 — Restored one-line Work in progress descriptions and collapsed two sections by default.
+
+- Previous version: [2026-12-28T075004-0500-status.md](history/2026-12-28T075004-0500-status.md)
+- Previous SHA-256: `46f49b31c4d0aef0d0d01ab5b402714fe58d41e6f7467e35ab7cc477482a7008`
+- Current SHA-256: `eec246c5bfe0ec8fabeb072ddec62642f6685060b09171a79adbad08585f657a`
+- Material changes:
+  - Work-in-progress paper titles are now semi-bold.
+  - Work-in-progress list rows again show a one-line description, with coauthors first when there are any.
+  - Beliefs and behavior and Modeling politics now start closed. History, inequality, and justice still starts open.
+
+## 2026-12-28T07:55:05-05:00 — Widened the Teaching undergraduate column and removed one course.
+
+- Previous version: [2026-12-28T075505-0500-status.md](history/2026-12-28T075505-0500-status.md)
+- Previous SHA-256: `eec246c5bfe0ec8fabeb072ddec62642f6685060b09171a79adbad08585f657a`
+- Current SHA-256: `c938ee3561f05d48c4482977c126de586147384a5785210de4548224d9d65437`
+- Material changes:
+  - On desktop, the Teaching undergraduate column is wider so the capstone titles fit on one line.
+  - Business, Politics, and Public Policy is no longer listed on the Teaching page.

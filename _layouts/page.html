@@ -3,11 +3,20 @@ layout: default
 ---
 <main class="wrap">
   <div class="title-row">
-    <h1 class="page-title">{{ page.heading | default: page.title }}</h1>
+    <div class="title-main">
+      <h1 class="page-title">{{ page.heading | default: page.title }}</h1>
+      {% if page.title_links %}
+      <div class="title-links">
+        {% for link in page.title_links %}
+          <a href="{% if link.url contains '://' or link.url contains '#' %}{{ link.url }}{% else %}{{ link.url | relative_url }}{% endif %}">{{ link.label }}</a>
+        {% endfor %}
+      </div>
+      {% endif %}
+    </div>
     <div class="title-side">
       {% if page.lede %}<p class="lede">{{ page.lede }}</p>{% endif %}
       {% if page.lede_html %}<p class="lede">{{ page.lede_html }}</p>{% endif %}
-      {% if page.links %}
+      {% if page.links and page.links_after != true %}
       <div class="links">
         {% for link in page.links %}
           <a href="{% if link.url contains '://' or link.url contains '#' %}{{ link.url }}{% else %}{{ link.url | relative_url }}{% endif %}">{{ link.label }}</a>

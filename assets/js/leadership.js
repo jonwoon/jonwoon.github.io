@@ -16,11 +16,18 @@
       card.classList.toggle("is-on", on);
       card.hidden = !on;
     });
-    if (select) select.value = String(index + 1);
+    if (select) select.value = "";
     if (prev) prev.disabled = index === 0;
     if (next) next.disabled = index === cards.length - 1;
     if (count) count.textContent = (index + 1) + " / " + cards.length;
-    if (history.replaceState) history.replaceState(null, "", "#" + (index + 1));
+    var nextHash = "#" + (index + 1);
+    if (location.hash !== nextHash && history.replaceState) history.replaceState(null, "", nextHash);
+  }
+
+  function indexFromHash() {
+    var start = Number((location.hash || "").replace("#", ""));
+    if (!(start >= 1)) return 0;
+    return Math.min(cards.length, start) - 1;
   }
 
   function showRandom() {
@@ -33,13 +40,20 @@
   if (prev) prev.addEventListener("click", function () { show(index - 1); });
   if (next) next.addEventListener("click", function () { show(index + 1); });
   if (random) random.addEventListener("click", showRandom);
-  if (select) select.addEventListener("change", function () { show(Number(select.value) - 1); });
+  if (select) select.addEventListener("change", function () {
+    var chosen = Number(select.value);
+    if (chosen >= 1) show(chosen - 1);
+    else select.value = "";
+  });
   document.addEventListener("keydown", function (event) {
     if (event.target.tagName === "INPUT" || event.target.tagName === "SELECT" || event.target.tagName === "TEXTAREA") return;
     if (event.key === "ArrowLeft") show(index - 1);
     if (event.key === "ArrowRight") show(index + 1);
   });
 
-  var start = Number((location.hash || "").replace("#", ""));
-  show(start >= 1 ? start - 1 : 0);
+  window.addEventListener("hashchange", function () {
+    show(indexFromHash());
+  });
+
+  show(indexFromHash());
 })();

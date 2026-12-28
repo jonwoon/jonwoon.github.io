@@ -16,5 +16,7 @@
     {% include site-footer.html %}
   </div>
   <script src="{{ '/assets/js/site.js' | relative_url }}"></script>
+  {% if page.d3 %}<script src="{{ '/assets/js/interactives/d3.v6.min.js' | relative_url }}"></script>{% endif %}
+  {% if page.script %}<script src="{{ page.script | relative_url }}"></script>{% endif %}
 </body>
 </html>

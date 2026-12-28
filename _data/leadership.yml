@@ -1,0 +1,582 @@
+---
+title: Leadership, Bird by Bird
+preface:
+- These notes began as reminders to myself, distilling observations about leadership and principles I’ve tried to put into practice. They are not rules for how to lead, but invitations to think about the practice of leadership and to consider how we might put these ideas into practice in our own lives.
+- I explore some of these themes at greater length in my essays at The Reflective Wren.
+- If any of these reflections resonate with you, or if you have observations of your own to share, I’d love to hear from you.
+cards:
+- "n": 1
+  id: redtail_whats-your-why
+  title: What’s your why?
+  bird: Red-tailed Hawk
+  scientific: Buteo jamaicensis
+  image: "/assets/img/leadership/redtail.svg"
+  svgSize: 200
+  note: A clear sense of purpose keeps you from mistaking motion for progress. Performance
+    isn’t meaning. Look to your North Star. Everything else is noise.
+  fact: circles for hours, but never loses sight of the one thing it’s after.
+- "n": 2
+  id: carolina-wren_ask-good-questions
+  title: Ask good questions
+  bird: Carolina Wren
+  scientific: Thryothorus ludovicianus
+  image: "/assets/img/leadership/carolina-wren.svg"
+  svgSize: 180
+  note: Questions let you see around corners. Ask what’s working, what isn’t, and
+    what you’re missing. Then ask why. People know things you don’t, but you’ll only
+    know if you ask.
+  fact: one of the loudest birds in North America relative to its size.
+- "n": 3
+  id: sanderling_conduct-small-experiments
+  title: Conduct small experiments
+  bird: Sanderling
+  scientific: Calidris alba
+  image: "/assets/img/leadership/sanderling.svg"
+  svgSize: 200
+  note: You don’t need a five-year plan to find out if an idea works. Try the smallest
+    version of it to see what you learn. Then adjust and repeat.
+  fact: runs the tideline, probing dozens of spots in the sand as each wave recedes.
+- "n": 4
+  id: pygmy-nuthatch_look-for-helpers
+  title: Look for the helpers
+  bird: Pygmy Nuthatch
+  scientific: Sitta pygmaea
+  image: "/assets/img/leadership/pygmy-nuthatch.svg"
+  svgSize: 180
+  note: Who shows up because they care, because the work needs to be done, or because
+    they value serving others? Build your team around them. They’re the ones worth
+    listening to.
+  fact: offspring from a previous brood often stay behind to help their parents feed
+    and defend the next clutch.
+- "n": 5
+  id: turkey-vulture_someone-has-do
+  title: Someone has to do it
+  bird: Turkey Vulture
+  scientific: Cathartes aura
+  image: "/assets/img/leadership/turkey-vulture.svg"
+  svgSize: 209
+  note: Ask the hard questions, explain the difficult decisions, and hold the line
+    when it’s unpopular. Rarely thanked. Sometimes resented. Absolutely necessary.
+  fact: eats what nothing else will, preventing the spread of disease that decomposing
+    carcasses would otherwise cause.
+- "n": 6
+  id: tufted-titmouse_shared-sense-making
+  title: Shared sense-making
+  bird: Tufted Titmouse
+  scientific: Baeolophus bicolor
+  image: "/assets/img/leadership/tufted-titmouse.svg"
+  svgSize: 180
+  note: No single person sees the whole picture. Pooling what different people notice
+    gets you closer to what’s actually true. Faculty, staff, students, and deans all
+    see something the others miss.
+  fact: joins mixed-species winter flocks.
+- "n": 7
+  id: osprey_empower-others
+  title: Empower others
+  bird: Osprey
+  scientific: Pandion haliaetus
+  image: "/assets/img/leadership/osprey.svg"
+  svgSize: 240
+  note: Give a person instructions, and they can do one concrete task. Empower them
+    to use their own judgment, and they’ll have a career of solving problems no one
+    saw coming.
+  fact: parents drop live fish near the nest, forcing the young to practice catching
+    for themselves.
+- "n": 8
+  id: rock-pigeon_email-love-language
+  title: Email is my love language
+  bird: Rock Pigeon
+  scientific: Columba livia
+  image: "/assets/img/leadership/rock-pigeon.svg"
+  svgSize: 180
+  note: Some people show care with gifts or quality time. I show it with a thoughtful
+    subject line and the right people in CC.
+  fact: domesticated, persistent, shows up daily whether or not you asked it to.
+- "n": 9
+  id: killdeer_its-not-about-you
+  title: It’s not about you
+  bird: Killdeer
+  scientific: Charadrius vociferus
+  image: "/assets/img/leadership/killdeer.svg"
+  svgSize: 156
+  note: Check your ego at the door. Managing optics or protecting your feelings are
+    the wrong reasons. Criticism is inevitable, and yes, some of it will be unfair.
+    The work is for the people you serve.
+  fact: performs a broken-wing display to lure predators away from the nest.
+- "n": 10
+  id: peregrine_aim-see-clearly
+  title: Aim to see clearly
+  bird: Peregrine Falcon
+  scientific: Falco peregrinus
+  image: "/assets/img/leadership/peregrine.svg"
+  svgSize: 180
+  note: Most mistakes aren’t failures of effort. They’re failures of seeing what’s
+    actually happening, not what you expect or hope to see. Clarity comes before judgment,
+    and judgment comes before action.
+  fact: some of the sharpest vision of any animal, and the fastest dive of any bird,
+    reaching over 200 mph. The speed only works because the vision finds the target
+    first.
+- "n": 11
+  id: eastern-kingbird_be-unafraid
+  title: Be unafraid
+  bird: Eastern Kingbird
+  scientific: Tyrannus tyrannus
+  image: "/assets/img/leadership/eastern-kingbird.svg"
+  svgSize: 180
+  note: Say the hard things. Make the hard decisions. Not recklessly, but deliberately.
+    Not because it’s comfortable, but because it’s necessary.
+  fact: dive-bombs hawks and crows ten times its size without hesitation.
+- "n": 12
+  id: chickadee_perfect-enemy-good
+  title: Perfect is the enemy of the good
+  bird: Black-capped Chickadee
+  scientific: Poecile atricapillus
+  image: "/assets/img/leadership/chickadee.svg"
+  svgSize: 180
+  note: Getting everything exactly right means never finishing. If it works, it works.
+    Just like the only good dissertation is a done dissertation. You can improve it
+    later.
+  fact: small, unglamorous, and everywhere. Gets through winter just fine.
+- "n": 13
+  id: robin_clarity-connection-care
+  title: Clarity, connection, and care
+  bird: American Robin
+  scientific: Turdus migratorius
+  image: "/assets/img/leadership/robin.svg"
+  svgSize: 180
+  note: Be clear about what you mean. Stay connected to the people you lead and serve.
+    Follow through with care as a practice you show up for daily.
+  fact: clear song at first light, travels in flocks, never stops feeding the nest.
+- "n": 14
+  id: clarks-nutcracker_there-isnt-secret-pot
+  title: There isn’t a secret pot of gold
+  bird: Clark’s Nutcracker
+  scientific: Nucifraga columbiana
+  image: "/assets/img/leadership/clarks-nutcracker.svg"
+  svgSize: 224
+  note: Faculty assume a hidden reserve exists and that if you push hard enough, it
+    will suddenly appear. It doesn’t exist, and it won’t appear. The budget is finite
+    and already spent. Why wouldn’t it be?
+  fact: caches up to 30,000 seeds across a mountainside and remembers nearly every
+    one. If anyone has a hidden stash, it’s this bird.
+- "n": 15
+  id: blue-jay_test-update-repeat
+  title: Test. Update. Repeat.
+  bird: Blue Jay
+  scientific: Cyanocitta cristata
+  image: "/assets/img/leadership/blue-jay.svg"
+  svgSize: 180
+  note: What makes for good science also makes for good governance. Challenge your
+    assumptions, look for disconfirming evidence, and be willing to change course
+    without ego getting in the way.
+  fact: caches food, but relocates it if it suspects it was watched.
+- "n": 16
+  id: belted-kingfisher_take-shot
+  title: Take the shot
+  bird: Belted Kingfisher
+  scientific: Megaceryle alcyon
+  image: "/assets/img/leadership/belted-kingfisher.svg"
+  svgSize: 190
+  note: You miss 100% of the ones you don’t take. Don’t let fear keep you from trying.
+    You can learn from failure. Don’t throw it away.
+  fact: has to commit to the dive.
+- "n": 17
+  id: cedar-waxwing_food-cheap-morale-priceless
+  title: Food is cheap. Morale is priceless.
+  bird: Cedar Waxwing
+  scientific: Bombycilla cedrorum
+  image: "/assets/img/leadership/cedar-waxwing.svg"
+  svgSize: 212
+  note: Pizza isn’t a perk — it’s the cheapest, highest-yield line item in the whole
+    budget. Food gets people in the same room, relationships get built, and a group
+    becomes a community.
+  fact: passes a single berry down a line of birds before one eats it.
+- "n": 18
+  id: nighthawk_disappointed-not-surprised
+  title: Disappointed, not surprised
+  bird: Common Nighthawk
+  scientific: Chordeiles minor
+  image: "/assets/img/leadership/nighthawk.svg"
+  svgSize: 180
+  note: Transparency doesn’t make hard decisions popular. It makes them legible. If
+    you’ve explained the reasoning and the constraints, disappointment is expected
+    and acceptable. Surprise means the communication failed.
+  fact: appears reliably at dusk, but its flight pattern appears erratic.
+- "n": 19
+  id: crow_its-real-job
+  title: It’s a real job
+  bird: American Crow
+  scientific: Corvus brachyrhynchos
+  image: "/assets/img/leadership/crow.svg"
+  svgSize: 209
+  note: Faculty set their own hours, choose their own questions. Administration means
+    meetings, email, red tape, and people problems. The calendar keeps filling up,
+    and the inbox is never empty. It’s dark because the tunnel has no end.
+  fact: commutes to and from a communal roost daily, rain or shine.
+- "n": 20
+  id: song-sparrow_give-ask-for-reasons
+  title: Give and ask for reasons
+  bird: Song Sparrow
+  scientific: Melospiza melodia
+  image: "/assets/img/leadership/song-sparrow.svg"
+  svgSize: 180
+  note: A culture of reason is a culture of accountability. Explaining your thinking
+    and inviting challenge makes decisions legible — to others, and to yourself. That’s
+    how trust gets built and institutions thrive.
+  fact: in territorial disputes, one bird sings, and another responds.
+- "n": 21
+  id: great-blue-heron_risk-probability-magnitude
+  title: Risk is probability and magnitude
+  bird: Great Blue Heron
+  scientific: Ardea herodias
+  image: "/assets/img/leadership/great-blue-heron.svg"
+  svgSize: 270
+  note: Sure, something bad could happen. But how likely is it, and how bad would
+    it actually be? Weigh that against the upside and against your other options.
+  fact: stands motionless, weighing whether this fish is worth the strike.
+- "n": 22
+  id: great-horned-owl_patience
+  title: Patience
+  bird: Great Horned Owl
+  scientific: Bubo virginianus
+  image: "/assets/img/leadership/great-horned-owl.svg"
+  svgSize: 180
+  note: It’s active, not passive. Not disengaged, not idle — watching. Stay alert.
+    Stay present. Stay disciplined.
+  fact: can perch motionless for hours, watching. When it moves, it moves.
+- "n": 23
+  id: arctic-tern_mission-focused
+  title: Mission-focused
+  bird: Arctic Tern
+  scientific: Sterna paradisaea
+  image: "/assets/img/leadership/arctic-tern.svg"
+  svgSize: 230
+  note: The university’s purpose is the production and transmission of knowledge.
+    Stay focused on that as our common cause. Don’t mistake tasks and rhetoric for
+    the mission.
+  fact: migrates pole to pole, roughly 25,000 miles round trip.
+- "n": 24
+  id: barn-owl_whats-problem
+  title: What’s the problem?
+  bird: Barn Owl
+  scientific: Tyto alba
+  image: "/assets/img/leadership/barn-owl.svg"
+  svgSize: 180
+  note: Don’t skip the most important step. The right answer to the wrong problem
+    is still wrong. Articulate clearly what you’re trying to solve.
+  fact: hunts entirely by sound in complete darkness, homing in on what it cannot
+    see. Knows exactly what it’s after.
+- "n": 25
+  id: puffin_find-joy
+  title: Find joy
+  bird: Atlantic Puffin
+  scientific: Fratercula arctica
+  image: "/assets/img/leadership/puffin.svg"
+  svgSize: 180
+  note: It isn’t a bonus; it’s what makes the grind sustainable. Find the parts that
+    light you up — a student breakthrough, a good conversation, a problem finally
+    solved. If you can’t find them, pay attention to that too.
+  fact: recognizes its mate after months apart at sea, with what can only be described
+    as enthusiasm.
+- "n": 26
+  id: hummingbird_know-when-its-time
+  title: Know when it’s time
+  bird: Ruby-throated Hummingbird
+  scientific: Archilochus colubris
+  image: "/assets/img/leadership/hummingbird.svg"
+  svgSize: 165
+  note: Some moments call for departure, others for commitment. The difference isn’t
+    always obvious in advance — but missing the window costs you either way.
+  fact: roughly doubles its body weight before migration, then times departure around
+    weather windows for a nonstop overwater flight.
+- "n": 27
+  id: trumpeter-swan_treat-people-as-ends
+  title: Treat people as ends
+  bird: Trumpeter Swan
+  scientific: Cygnus buccinator
+  image: "/assets/img/leadership/trumpeter-swan.svg"
+  svgSize: 193
+  note: People are not merely resources to be managed. Valuing the judgment, experiences,
+    and perspectives they bring to their work honors their dignity and worth. The
+    people are the point.
+  fact: mates for life, raises young together, and travels in family groups.
+- "n": 28
+  id: redwing-blackbird_make-visible
+  title: Make it visible
+  bird: Red-winged Blackbird
+  scientific: Agelaius phoeniceus
+  image: "/assets/img/leadership/redwing-blackbird.svg"
+  svgSize: 180
+  note: The hidden curriculum, assumptions that go unexamined, criteria that go unstated,
+    rules that only some people know. Make the implicit explicit. Equity requires
+    it.
+  fact: the red epaulets are displayed when it matters.
+- "n": 29
+  id: wood-duck_be-willing-fail
+  title: Be willing to fail
+  bird: Wood Duck
+  scientific: Aix sponsa
+  image: "/assets/img/leadership/wood-duck.svg"
+  svgSize: 230
+  note: You don’t need certainty. You need enough preparation and judgment to trust
+    your team. Waiting feels like prudence, but it’s just anxiety in disguise.
+  fact: ducklings leap from the nest cavity on day one, sometimes 50 feet, before
+    they can fly.
+- "n": 30
+  id: goldfinch_always-faculty
+  title: Always faculty
+  bird: American Goldfinch
+  scientific: Spinus tristis
+  image: "/assets/img/leadership/goldfinch.svg"
+  svgSize: 180
+  note: The best administrators never stop being scholars. Their credibility, their
+    judgment, their sense of what matters — all of it stays grounded in the questions
+    that brought them there in the first place.
+  fact: trades its bright breeding plumage for a more subdued winter coat - different
+    colors, same bird.
+- "n": 31
+  id: cardinal_do-unto-others
+  title: Do unto others
+  bird: Northern Cardinal
+  scientific: Cardinalis cardinalis
+  image: "/assets/img/leadership/cardinal.svg"
+  svgSize: 180
+  note: Be as transparent with others as you expect them to be with you. Explain your
+    reasoning, not just your conclusions. Account-ability runs in both directions.
+  fact: attacks its own reflection for weeks, certain it’s defending territory from
+    a rival that was never there.
+- "n": 32
+  id: burrowing-owl_think-outside-box
+  title: Think outside the box
+  bird: Burrowing Owl
+  scientific: Athene cunicularia
+  image: "/assets/img/leadership/burrowing-owl.svg"
+  svgSize: 190
+  note: Some problems can’t be solved from inside the frame. Nine dots. Four lines.
+    The answer is outside the convex hull.
+  fact: most owls nest in tree cavities - this one digs underground.
+- "n": 33
+  id: cowbird_beware-career-concerns
+  title: Beware career concerns
+  bird: Brown-headed Cowbird
+  scientific: Molothrus ater
+  image: "/assets/img/leadership/cowbird.svg"
+  svgSize: 170
+  note: Some build, others climb. Advancing mission may require the kind of sacrifice
+    and honesty that supports others in the long run. The ladder often rewards saying
+    the right things in the moment. Don’t confuse the two. Do what the institution
+    needs.
+  fact: lays its eggs in nests built and defended by other species, who then raise
+    the cowbird’s chick, often at real cost to their own.
+- "n": 34
+  id: starling_reason-together
+  title: Reason together
+  bird: European Starling
+  scientific: Sturnus vulgaris
+  image: "/assets/img/leadership/starling.svg"
+  svgSize: 240
+  note: Share ideas, then challenge and build on them. Each idea invites a response.
+    Each response opens something new. The back-and-forth is genuine deliberation,
+    and it generates something no individual can reach alone.
+  fact: a murmuration has no leader, with each bird responding to its nearest neighbors.
+- "n": 35
+  id: raven_you-are-not-alone
+  title: You are not alone
+  bird: Common Raven
+  scientific: Corvus corax
+  image: "/assets/img/leadership/raven.svg"
+  svgSize: 235
+  note: No one leads, learns, or succeeds alone. Lean on colleagues, mentors, and
+    communities of practice — they are sources of strength. Build a culture so others
+    can do the same.
+  fact: calls in others so that a group can defend a large food source from a rival
+    pair.
+- "n": 36
+  id: piping-plover_metric-isnt-mission
+  title: Metric isn’t mission
+  bird: Piping Plover
+  scientific: Charadrius melodus
+  image: "/assets/img/leadership/piping-plover.svg"
+  svgSize: 209
+  note: Imperfect proxies for what actually matters shouldn’t be optimized as if they
+    were the real thing. Metrics are information, not a substitute. Don’t let the
+    dashboard become the destination.
+  fact: the threatened shorebirds are among the most studied, with extensive data,
+    yet the population is still declining.
+- "n": 37
+  id: canada-goose_no-surprises
+  title: No surprises
+  bird: Canada Goose
+  scientific: Branta canadensis
+  image: "/assets/img/leadership/canada-goose.svg"
+  svgSize: 208
+  note: Keep people informed, even when something seems straightforward and the details
+    feel unimportant. A quick ”FYI — no action needed” builds trust and alignment.
+  fact: they’re loud and they poop everywhere.
+- "n": 38
+  id: bald-eagle_goal-flourishing
+  title: The goal is flourishing
+  bird: Bald Eagle
+  scientific: Haliaeetus leucocephalus
+  image: "/assets/img/leadership/bald-eagle.svg"
+  svgSize: 234
+  note: People thrive when they grow into their potential, find meaning in their work,
+    and contribute to something larger than themselves. Keep that in view. Build the
+    community and conditions that enable it.
+  fact: nearly gone from the lower 48 by the 1960s. Brought back not by chance, but
+    by deliberate effort.
+- "n": 39
+  id: penguin_everyone-belongs
+  title: Everyone belongs
+  bird: African Penguin
+  scientific: Spheniscus demersus
+  image: "/assets/img/leadership/penguin.svg"
+  svgSize: 230
+  note: Everyone who is here belongs here. Not tolerated, not accommodated — fully
+    included. Make that true in practice.
+  fact: breeds in dense colonies where individuals recognize each other by voice.
+    No penguin is anonymous; no penguin is alone.
+- "n": 40
+  id: dipper_keep-flowing
+  title: Keep flowing
+  bird: American Dipper
+  scientific: Cinclus mexicanus
+  image: "/assets/img/leadership/dipper.svg"
+  svgSize: 180
+  note: When something gets in the way, don’t force your way through it. Stay calm,
+    stay steady. Move gently, but keep moving. The rock will become sand.
+  fact: lives in fast-moving streams, constantly bobbing, never still.
+- "n": 41
+  id: sandhill-crane_chain-command-distributes-authority
+  title: Distribute authority
+  bird: Sandhill Crane
+  scientific: Antigone canadensis
+  image: "/assets/img/leadership/sandhill-crane.svg"
+  svgSize: 218
+  note: The chain of command is not about following orders. Each level is trusted
+    to exercise judgment suited to the conditions on the ground. When responsibility
+    and authority match, the mission succeeds.
+  fact: migrates in formation; the lead position rotates to whoever’s best positioned,
+    not a fixed rank.
+- "n": 42
+  id: mallard_less-more-sometimes
+  title: Less is more, sometimes
+  bird: Mallard
+  scientific: Anas platyrhynchos
+  image: "/assets/img/leadership/mallard.svg"
+  svgSize: 212
+  note: Restraint might be the right call. So might firmness, or visibility. Read
+    the room, and match the approach to the audience and the situation. Consistency
+    in values, flexibility in approach.
+  fact: males bright and showy, females drab and camouflaged.
+- "n": 43
+  id: mockingbird_complexity-requires-resilience
+  title: Complexity requires resilience
+  bird: Northern Mockingbird
+  scientific: Mimus polyglottos
+  image: "/assets/img/leadership/mockingbird.svg"
+  svgSize: 200
+  note: Optimizing for efficiency in complex environments optimizes for fragility.
+    Redundancy, flexibility, and distributed risk prevent a single point of failure
+    from becoming a catastrophe.
+  fact: never stops expanding its repertoire.
+- "n": 44
+  id: kestrel_stop-think
+  title: Stop and think
+  bird: American Kestrel
+  scientific: Falco sparverius
+  image: "/assets/img/leadership/kestrel.svg"
+  svgSize: 180
+  note: Most things feel urgent. Fewer things actually are. Not everything that demands
+    an immediate response deserves one. What can, and should, wait?
+  fact: hovers motionless against the wind before striking.
+- "n": 45
+  id: pileated_leave-better-than-you
+  title: Leave it better than you found it
+  bird: Pileated Woodpecker
+  scientific: Dryocopus pileatus
+  image: "/assets/img/leadership/pileated.svg"
+  svgSize: 220
+  note: 'Your greatest accomplishment is what you leave behind: documented decisions,
+    people ready to lead, systems that don’t depend on any individual. That’s the
+    difference between filling a role and having real impact.'
+  fact: excavates a cavity, uses it for one season, leaves it for other species to
+    use.
+- "n": 46
+  id: catbird_what-was-i-made
+  title: What was I made for?
+  bird: Gray Catbird
+  scientific: Dumetella carolinensis
+  image: "/assets/img/leadership/catbird.svg"
+  svgSize: 180
+  note: Notice what comes naturally, what gives you energy, and where your gifts meet
+    a real need. Vocation is more than what you can do. It is the work that feels
+    distinctly yours.
+  fact: sometimes sounds less like a bird than a cat reconsidering its life choices.
+- "n": 47
+  id: eider_choose-generosity
+  title: Choose generosity
+  bird: Common Eider
+  scientific: Somateria mollissima
+  image: "/assets/img/leadership/eider.svg"
+  svgSize: 280
+  note: Share the credit. Offer what you know. Give people more grace than you think
+    is necessary. Generosity creates trust — and trust makes more possible.
+  fact: females pool their broods and share the work of protecting ducklings, including
+    some that are not their own.
+- "n": 48
+  id: ovenbird_make-more-pie
+  title: Make more pie
+  bird: Ovenbird
+  scientific: Seiurus aurocapilla
+  image: "/assets/img/leadership/ovenbird.svg"
+  svgSize: 210
+  note: Not every conflict is zero-sum. Look for new resources, new combinations,
+    and new possibilities that leave everyone better off. Sometimes the answer is
+    not dividing the pie differently. It is making more pie.
+  fact: builds a domed nest shaped like an old-fashioned oven.
+- "n": 49
+  id: wild-turkey_teach-learn
+  title: Teach and learn
+  bird: Wild Turkey
+  scientific: Meleagris gallopavo
+  image: "/assets/img/leadership/wild-turkey.svg"
+  svgSize: 280
+  note: Every conversation is a chance to pass something on — and to discover what
+    you still don’t know. Develop others without ever deciding that you are finished
+    developing yourself.
+  fact: poults learn what to eat and how to respond to danger by watching and following
+    the hen.
+- "n": 50
+  id: red-knot_its-all-connected
+  title: It’s all connected
+  bird: Red Knot
+  scientific: Calidris canutus
+  image: "/assets/img/leadership/red-knot.svg"
+  svgSize: 180
+  note: A change in one place reshapes incentives, relationships, and outcomes somewhere
+    else. Before fixing one part, ask what else it touches — and what the whole system
+    will do next.
+  fact: crosses continents, relying along the way on intact beaches, horseshoe crabs,
+    and timing across an entire hemisphere.
+- "n": 51
+  id: brown-thrasher_what-doesnt-kill-you
+  title: What doesn’t kill you makes you stronger
+  bird: Brown Thrasher
+  scientific: Toxostoma rufum
+  image: "/assets/img/leadership/brown-thrasher.svg"
+  svgSize: 180
+  note: Trials teach what comfort can’t. Take the time to recover, consider what lessons
+    you learned, and you’ll come out steadier. That’s growth.
+  fact: knows more than 1,100 songs and keeps adding to its repertoire.
+- "n": 52
+  id: sapsucker_pay-forward
+  title: Pay it forward
+  bird: Yellow-bellied Sapsucker
+  scientific: Sphyrapicus varius
+  image: "/assets/img/leadership/sapsucker.svg"
+  svgSize: 230
+  note: You got help along the way — a teacher, a mentor, someone who opened a door.
+    Now it’s your turn. Pass it along, and make the path a little easier for someone
+    who hasn’t yet seen as much as you have.
+  fact: drills sap wells that feed more than the bird that made them.

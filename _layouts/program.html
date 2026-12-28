@@ -25,14 +25,14 @@ layout: default
         {% for paragraph in program.paragraphs %}
         <p>
           {% for segment in paragraph %}
-          <span class="seg"{% if segment.cites.size > 0 %} data-cites="{{ segment.cites | join: ',' }}"{% endif %}>{{ segment.text }}{% if segment.cites.size > 0 %}<sup>{{ segment.cites | join: ',' }}</sup>{% endif %}</span>
+          <span class="seg"{% if segment.cites.size > 0 %} data-cites="{{ segment.cites | join: ',' }}"{% endif %}>{{ segment.text }}{% if segment.cites.size > 0 %}<sup>{% for n in segment.cites %}{% assign cited = false %}{% for paper in program.cited %}{% if paper.n == n %}{% assign cited = paper %}{% endif %}{% endfor %}{% if cited %}<a href="{{ cited.url | relative_url }}">{{ n }}</a>{% else %}{{ n }}{% endif %}{% unless forloop.last %},{% endunless %}{% endfor %}</sup>{% endif %}</span>
           {% endfor %}
         </p>
         {% endfor %}
       </div>
     </div>
     <aside class="side">
-      <h2>Papers</h2>
+      <h2>Papers discussed</h2>
       {% for paper in program.cited %}
       <a href="{{ paper.url | relative_url }}" data-paper="{{ paper.n }}">
         <span class="n">{{ paper.n }}</span>
@@ -60,4 +60,9 @@ layout: default
       </ul>
     </details>
   </div>
+  <nav class="program-nav" aria-label="Research programs">
+    {% for other in site.data.program_pages %}
+    <a href="{{ other.url | relative_url }}"{% if other.id == program.id %} aria-current="page"{% endif %}>{{ other.title }}</a>
+    {% endfor %}
+  </nav>
 </main>

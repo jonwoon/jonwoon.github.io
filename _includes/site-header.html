@@ -20,7 +20,7 @@
         <button class="more-btn" type="button" aria-label="More pages" aria-haspopup="true" aria-expanded="false">···</button>
         <span class="more-menu" role="menu">
           {% for item in site.data.nav.more %}
-            <a href="{{ item.url | relative_url }}" role="menuitem">{{ item.label }}</a>
+            <a href="{{ item.url | relative_url }}" role="menuitem"{% if here == item.url or here contains item.url %} aria-current="page"{% endif %}>{{ item.label }}</a>
           {% endfor %}
         </span>
       </span>

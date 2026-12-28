@@ -285,3 +285,110 @@
 - Material changes:
   - The teaching page now has one rule above the course lists.
   - The course lists sit closer to that remaining rule.
+
+## 2026-12-23T22:19:51-05:00 — Record the review refinements, Leadership reader, Interactives pages, and Jonathan’s two rejected suggestions.
+
+- Previous version: [2026-12-23T221951-0500-status.md](history/2026-12-23T221951-0500-status.md)
+- Previous SHA-256: `4517c2af295b239816ba1fbb3a7cf82dfb9da9aaf91223d5f6752e516f23189c`
+- Current SHA-256: `23fb6446f2f22fe47785d5fd1d441268edbc1e35c98b2337672e6edcfc7825bf`
+- Material changes:
+  - Work-in-progress rows now show full descriptions, program citations link to papers, and program pages include program navigation.
+  - Leadership is a Bird by Bird reader, and Interactives now offers the 1D and 2D spatial models.
+  - Desktop homepage doors stay without persistent captions, and How was the study conducted stays closed by default.
+  - The filled December site is committed as 0a4e672; the later review work remains uncommitted.
+
+## 2026-12-24T10:54:32-05:00 — Remove work-in-progress dates and open the list spacing.
+
+- Previous version: [2026-12-24T105432-0500-status.md](history/2026-12-24T105432-0500-status.md)
+- Previous SHA-256: `23fb6446f2f22fe47785d5fd1d441268edbc1e35c98b2337672e6edcfc7825bf`
+- Current SHA-256: `809c5cf8797df59797901f42600d52914c3633221bfbaaac76f91373666a0d23`
+- Material changes:
+  - Work-in-progress rows no longer show draft dates.
+  - Each work-in-progress row keeps more space between the description and the Abstract or PDF links.
+  - Why this direction now starts farther below the work-in-progress list.
+
+## 2026-12-27T20:50:31-05:00 — Refine the Leadership reader and leave the introduction as a placeholder.
+
+- Previous version: [2026-12-27T205031-0500-status.md](history/2026-12-27T205031-0500-status.md)
+- Previous SHA-256: `809c5cf8797df59797901f42600d52914c3633221bfbaaac76f91373666a0d23`
+- Current SHA-256: `47def82391b29e31c19d32c89264822845cc1562ae16e588ac5f4c225cee9a6f`
+- Material changes:
+  - Leadership bird facts now use the scientific name in italics, and the illustration panel shows only the common name.
+  - Leadership illustration and text panels keep a fixed height, and previous/next are text controls.
+  - The Leadership introduction is a placeholder until Jonathan rewrites it.
+
+## 2026-12-27T21:15:20-05:00 — Put Jonathan’s Leadership introduction on the page and restyle the cards from the Mixam print edition.
+
+- Previous version: [2026-12-27T211520-0500-status.md](history/2026-12-27T211520-0500-status.md)
+- Previous SHA-256: `47def82391b29e31c19d32c89264822845cc1562ae16e588ac5f4c225cee9a6f`
+- Current SHA-256: `b330026377991fb1dce25a7bb12c09cece941f48f85c6593249367f88b4b5e36`
+- Material changes:
+  - Leadership now uses Jonathan’s introduction, with no name and no original flipbook link on that page.
+  - Leadership cards follow the Mixam pocket satin print design, notes are 80% of the previous size, the card select is rounded, and the page title is italic.
+  - The original flipbook remains at /wren-and-reflection/.
+
+## 2026-12-27T21:37:50-05:00 — Tighten the Leadership title block and match Mixam kickers, illustration sizes, and off-white cards.
+
+- Previous version: [2026-12-27T213750-0500-status.md](history/2026-12-27T213750-0500-status.md)
+- Previous SHA-256: `b330026377991fb1dce25a7bb12c09cece941f48f85c6593249367f88b4b5e36`
+- Current SHA-256: `616d84dc1d62966b669abce2d42c9b192cbffe3c8ab3e6acac8d0a08e9ab5497`
+- Material changes:
+  - The first Leadership introduction paragraph sits under the title, and the last two sit under the reader.
+  - Card kickers use the Mixam number-and-bird form, illustrations use Mixam sizes, and cards return to the site off-white background.
+  - Leadership note size and line spacing stay as they are.
+
+## 2026-12-27T22:03:52-05:00 — Link the December 2026 Path-Independent Justice and Beyond Equilibrium drafts.
+
+- Previous version: [2026-12-27T220352-0500-status.md](history/2026-12-27T220352-0500-status.md)
+- Previous SHA-256: `616d84dc1d62966b669abce2d42c9b192cbffe3c8ab3e6acac8d0a08e9ab5497`
+- Current SHA-256: `7c8bc690e00b94a809a206fc6102fc4a252b8ec6606b1496442d64677e73c9fd`
+- Material changes:
+  - Path-Independent Justice now links the December 2026 PDF.
+  - Beyond Equilibrium now has a public December 2026 draft PDF.
+
+## 2026-12-27T22:14:03-05:00 — Shorten the Bio lede to the first sentence.
+
+- Previous version: [2026-12-27T221403-0500-status.md](history/2026-12-27T221403-0500-status.md)
+- Previous SHA-256: `7c8bc690e00b94a809a206fc6102fc4a252b8ec6606b1496442d64677e73c9fd`
+- Current SHA-256: `d7b08b51a1d3e5a440d7451ec7f7de1253871e4acc823e988cc8736dff7e898f`
+- Material changes:
+  - The Bio page lede is now only I’m a professor of political science at the University of Pittsburgh.
+  - The homepage lede still uses the full December 21 paragraph.
+
+## 2026-12-27T22:40:48-05:00 — Restyle Leadership as a warmer illustrated-book spread.
+
+- Previous version: [2026-12-27T224048-0500-status.md](history/2026-12-27T224048-0500-status.md)
+- Previous SHA-256: `d7b08b51a1d3e5a440d7451ec7f7de1253871e4acc823e988cc8736dff7e898f`
+- Current SHA-256: `22330bc23c2172c1d37de066289936eb7b08bd67398df89e524877246adb50bc`
+- Material changes:
+  - Leadership now uses a shorter, borderless spread with observation on the left and the reflection on the right.
+  - Navigation adds prominent arrows, a 1 / 52 counter, and a random reflection control.
+  - Imported dropdown titles restore missing spaces, and the closing Reflective Wren and correspondence lines are links.
+
+## 2026-12-27T22:51:33-05:00 — Add the requested Bio page links.
+
+- Previous version: [2026-12-27T225133-0500-status.md](history/2026-12-27T225133-0500-status.md)
+- Previous SHA-256: `22330bc23c2172c1d37de066289936eb7b08bd67398df89e524877246adb50bc`
+- Current SHA-256: `764b075ef956eec35a98edfed747c39538a2b694c2c1407f8dbf302be8f92aa1`
+- Material changes:
+  - The Bio lede links University of Pittsburgh to the Pitt home page.
+  - Bio paragraphs now link my recent work, Department of Political Science, the nature of leadership, and essays for a wider audience.
+
+## 2026-12-27T22:52:24-05:00 — Move Bio appointments, education, and editorial under the portrait.
+
+- Previous version: [2026-12-27T225224-0500-status.md](history/2026-12-27T225224-0500-status.md)
+- Previous SHA-256: `764b075ef956eec35a98edfed747c39538a2b694c2c1407f8dbf302be8f92aa1`
+- Current SHA-256: `01193be3266da3b038d969b30d1164c0f85160709980b61055e38a2220d1efa1`
+- Material changes:
+  - Appointments, Education, and Editorial now sit under the Bio portrait.
+  - Each facts label sits above its text so the narrower left column stays readable.
+
+## 2026-12-27T23:00:03-05:00 — House the Leadership book on the standard site background and split its navigation.
+
+- Previous version: [2026-12-27T230003-0500-status.md](history/2026-12-27T230003-0500-status.md)
+- Previous SHA-256: `01193be3266da3b038d969b30d1164c0f85160709980b61055e38a2220d1efa1`
+- Current SHA-256: `f56b434b2f68a93adeceb919be3adb899336f25d153d8247d2a9b4877e07e1c8`
+- Material changes:
+  - The Leadership page uses the standard site background, and the warmer colors stay on the book spread.
+  - The card number and bird name sit at the upper right, and the natural-history note stays under the illustration.
+  - Navigation now separates sequential Previous and Next from the jump and Random controls.

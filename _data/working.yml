@@ -106,6 +106,7 @@ papers:
     with: Jonathan Bendor
     status: in progress
   - slug: beyond-equilibrium
+    file: beyond-equilibrium.md
     title: "Beyond Equilibrium: Computational Theory and the Characterization of Political Systems"
     short_title: Beyond Equilibrium
     program: power

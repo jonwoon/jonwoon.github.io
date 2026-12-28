@@ -101,7 +101,7 @@ module EditorStore
         "lede" => home["lede"].to_s
       },
       "bio" => {
-        "lede" => page_front("_pages/bio.md")["lede"].to_s,
+        "lede" => (page_front("_pages/bio.md")["lede_html"] || page_front("_pages/bio.md")["lede"]).to_s,
         "paragraphs" => Array(bio["paragraphs"]),
         "appointments" => bio["appointments"].to_s,
         "education" => bio["education"].to_s,
@@ -208,7 +208,7 @@ module EditorStore
       when "home"
         patch_scalars("_data/home.yml", "headline" => payload["headline"], "lede" => payload["lede"])
       when "bio"
-        update_page_front("_pages/bio.md", "lede" => payload["lede"].to_s)
+        update_page_front("_pages/bio.md", "lede_html" => payload["lede"].to_s)
         patch_file("_data/bio.yml") do |text|
           text = YamlPatch.replace_scalar(text, "lede", payload["lede"].to_s)
           text = YamlPatch.replace_string_list(text, "paragraphs", Array(payload["paragraphs"]).map(&:to_s))

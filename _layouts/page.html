@@ -10,7 +10,7 @@ layout: default
       {% if page.links %}
       <div class="links">
         {% for link in page.links %}
-          <a href="{% if link.url contains '://' %}{{ link.url }}{% else %}{{ link.url | relative_url }}{% endif %}">{{ link.label }}</a>
+          <a href="{% if link.url contains '://' or link.url contains '#' %}{{ link.url }}{% else %}{{ link.url | relative_url }}{% endif %}">{{ link.label }}</a>
         {% endfor %}
       </div>
       {% endif %}

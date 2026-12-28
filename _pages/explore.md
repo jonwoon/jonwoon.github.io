@@ -3,6 +3,6 @@ layout: page
 title: explore
 heading: Explore
 permalink: /explore/
-lede: Playable versions of the experiments will live here.
+lede: The political models now live on the Interactives page.
 ---
-<p class="placeholder-note">Nothing is ready to try yet.</p>
+<p><a href="{{ '/interactives/' | relative_url }}">Go to Interactives</a></p>

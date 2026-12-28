@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Partisan Bias in Second Order Beliefs
-short_title: Partisan Bias in Beliefs
+short_title: "Second Order Beliefs"
 description: How partisans judge what others know and the source of their bias
 category: Partisanship, Beliefs, and Voting
 importance: 5
@@ -12,5 +12,8 @@ abstract: "Political polarization over basic facts poses a serious challenge to 
 # draft: |
 #   ## Current Status
 #   Data collection in progress...
+  status: "working paper"
+  pdf: ''
+  pdf_public: false
 ---
 

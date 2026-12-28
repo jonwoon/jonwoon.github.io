@@ -72,11 +72,9 @@ papers:
   tags: [information, lab, measurement]
 - key: Woon_etal:2024
   program: justice
-  inferred: true
   tags: [collective, information, lab]
 - key: ProninWoon:2023
   program: justice
-  inferred: true
   tags: [collective, information, lab]
 - key: MinozziWoon:2023
   program: power
@@ -95,23 +93,18 @@ papers:
   tags: [information, lab, measurement]
 - key: MinozziWoon:2019
   program: truth
-  inferred: true
   tags: [information, lab, theory]
 - key: Dancey_etal:2019
   program: power
-  inferred: true
   tags: [parties, opinion, observational, measurement]
 - key: WoonKanthak:2019
   program: power
-  inferred: true
   tags: [elections, information, lab]
 - key: Woon:2018
   program: power
-  inferred: true
   tags: [elections, lab, theory]
 - key: ChaudoinWoon:2018
   program: power
-  inferred: true
   tags: [elections, lab, theory]
 - key: MinozziWoon:2016
   program: truth

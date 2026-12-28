@@ -13,6 +13,7 @@ layout: default
       </div>
       {% endif %}
     </div>
+    {% if page.lede or page.lede_html or page.links and page.links_after != true %}
     <div class="title-side">
       {% if page.lede %}<p class="lede">{{ page.lede }}</p>{% endif %}
       {% if page.lede_html %}<p class="lede">{{ page.lede_html }}</p>{% endif %}
@@ -24,6 +25,7 @@ layout: default
       </div>
       {% endif %}
     </div>
+    {% endif %}
   </div>
   <div class="block">
     {{ content }}

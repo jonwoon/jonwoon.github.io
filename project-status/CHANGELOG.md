@@ -480,3 +480,125 @@
 - Material changes:
   - On desktop, the Teaching undergraduate column is wider so the capstone titles fit on one line.
   - Business, Politics, and Public Policy is no longer listed on the Teaching page.
+
+## 2026-12-28T08:13:40-05:00 — Add the Crossover Voting draft and align public working-paper records with the drafts on the site.
+
+- Previous version: [2026-12-28T081340-0500-status.md](history/2026-12-28T081340-0500-status.md)
+- Previous SHA-256: `c938ee3561f05d48c4482977c126de586147384a5785210de4548224d9d65437`
+- Current SHA-256: `cb797b575de881bdf334ea83adbbffc1771db04a30e8c51568942e1826114205`
+- Material changes:
+  - Party Norms Prevail now has the July 17, 2026 public draft, the draft title, and the draft abstract.
+  - The former Beyond Equilibrium paper now uses the draft title Computation and the Dynamics of Political Systems and the draft abstract.
+  - Path-Independent Justice now uses the December 21, 2026 draft abstract and date.
+  - Awareness and Fairness, Who Sees Racism, Veracity Judgments, and the 29 published PDFs already matched the recorded titles and abstracts.
+
+## 2026-12-28T09:19:39-05:00 — Replace Work in progress summaries with short topic descriptions and update the paper-page questions.
+
+- Previous version: [2026-12-28T091939-0500-status.md](history/2026-12-28T091939-0500-status.md)
+- Previous SHA-256: `cb797b575de881bdf334ea83adbbffc1771db04a30e8c51568942e1826114205`
+- Current SHA-256: `793dbc69e41f1906898fbe8de5a38fd29b00c90a1bf40861a4fdfc478d8b0154`
+- Material changes:
+  - Work in progress list rows now use the short topic descriptions, keep those descriptions visible when Abstract opens, and place the full abstract below the row.
+  - Paper-page questions now follow the 2026-12-28 table, except the two questions marked keep.
+  - Voting as Fighting shows its question and short description, with no empty Abstract control or section.
+  - The six public drafts remain linked pending Jonathan’s confirmation that they are still appropriate.
+
+## 2026-12-28T10:37:26-05:00 — Record the confirmed public drafts and the shared paper-page layout.
+
+- Previous version: [2026-12-28T103726-0500-status.md](history/2026-12-28T103726-0500-status.md)
+- Previous SHA-256: `793dbc69e41f1906898fbe8de5a38fd29b00c90a1bf40861a4fdfc478d8b0154`
+- Current SHA-256: `0b909f30da15b9bc8b96f92e9d674e6f235b2b2ff2df531318489929a1352854`
+- Material changes:
+  - Jonathan confirmed that all six public working-paper drafts stay public.
+  - Paper pages now use one reading column, a visible author byline, a subdued program breadcrumb, and curated connected work.
+  - Reader questions are live on the six plain-language pages. The other published questions remain proposals.
+  - BurdeaWoon:2025 and MinozziWoon:2025 use their PDF abstracts, and Woon:2007 now says conflict.
+  - The local editor can edit paper questions, plain-language sections, figure references, and related papers.
+
+## 2026-12-28T10:52:00-05:00 — Show the suggested reader question on every published paper, at the section-heading size.
+
+- Previous version: [2026-12-28T105200-0500-status.md](history/2026-12-28T105200-0500-status.md)
+- Previous SHA-256: `0b909f30da15b9bc8b96f92e9d674e6f235b2b2ff2df531318489929a1352854`
+- Current SHA-256: `57f747a730f2e0529959406bdca5d58fa29b41c605a3ac045532bc6f26b008a7`
+- Material changes:
+  - All 29 published papers now display the 2026-12-28 reader questions.
+  - Paper questions are italic, 26px, and the same weight as the plain-language section headings.
+
+## 2026-12-28T10:59:29-05:00 — Lighten the paper question and separate the paper-page actions.
+
+- Previous version: [2026-12-28T105929-0500-status.md](history/2026-12-28T105929-0500-status.md)
+- Previous SHA-256: `57f747a730f2e0529959406bdca5d58fa29b41c605a3ac045532bc6f26b008a7`
+- Current SHA-256: `7ce1a78368bf96021e9a0707f034e645f48eeed012537f404472007b79e48f79`
+- Material changes:
+  - Reader questions stay 26px but return to regular weight and the blue color.
+  - PDF, publisher, and Cite sit at the right of the year and journal. Cite expands the citation and a copy icon copies it.
+  - More from the program is smaller, muted, and flush right.
+
+## 2026-12-28T11:17:22-05:00 — Widen the paper header and question, and indent quotes and connected work.
+
+- Previous version: [2026-12-28T111722-0500-status.md](history/2026-12-28T111722-0500-status.md)
+- Previous SHA-256: `7ce1a78368bf96021e9a0707f034e645f48eeed012537f404472007b79e48f79`
+- Current SHA-256: `6de31b7ebb1445ff68a949b224694e13c6d8471bbcf84c2fb8aa96322f235e4e`
+- Material changes:
+  - Desktop paper headers and questions are 88% of the navigation content width. The reading column stays 820px.
+  - Pull quotes and connected work are 80% of the reading column and shifted right. Phone uses the full content width.
+
+## 2026-12-28T11:19:55-05:00 — Widen the paper header and question to the navigation content width.
+
+- Previous version: [2026-12-28T111955-0500-status.md](history/2026-12-28T111955-0500-status.md)
+- Previous SHA-256: `6de31b7ebb1445ff68a949b224694e13c6d8471bbcf84c2fb8aa96322f235e4e`
+- Current SHA-256: `743a867fd175d5cc62cf1da8b14af11bc8897fecba41e7c9f6973c7dfffaefe8`
+- Material changes:
+  - Desktop paper headers and questions now match the navigation content width. The reading column stays 820px.
+
+## 2026-12-28T12:22:56-05:00 — Update the homepage headline and add a research submenu.
+
+- Previous version: [2026-12-28T122256-0500-status.md](history/2026-12-28T122256-0500-status.md)
+- Previous SHA-256: `743a867fd175d5cc62cf1da8b14af11bc8897fecba41e7c9f6973c7dfffaefe8`
+- Current SHA-256: `3513467556efb5e4aee5a3c192973ecfd1648cb1fe37e0d32d06402184e5ed62`
+- Material changes:
+  - The homepage headline is now People disagree. The politics of navigating differences is what I study.
+  - Research opens a submenu with Thematic overview and Work in progress.
+
+## 2026-12-28T12:34:11-05:00 — Revise the Publications header to match Work in progress.
+
+- Previous version: [2026-12-28T123411-0500-status.md](history/2026-12-28T123411-0500-status.md)
+- Previous SHA-256: `3513467556efb5e4aee5a3c192973ecfd1648cb1fe37e0d32d06402184e5ed62`
+- Current SHA-256: `bc9ae9b5edf30178f9299880f59daaf7a1157ec5e7130815471bf0a40c2f834c`
+- Material changes:
+  - Publications now has Explore my research themes and See my work in progress under the title.
+  - The Publications lede and header Google Scholar link are gone. Scholar remains in the footer.
+
+## 2026-12-28T12:34:17-05:00 — Record that Publications no longer uses the handoff lede.
+
+- Previous version: [2026-12-28T123417-0500-status.md](history/2026-12-28T123417-0500-status.md)
+- Previous SHA-256: `bc9ae9b5edf30178f9299880f59daaf7a1157ec5e7130815471bf0a40c2f834c`
+- Current SHA-256: `25016d0199aee97d111cc63573707adf4cc60bdc9902910fe7511bec785650ad`
+- Material changes:
+  - Publications no longer keeps the December 21 lede.
+
+## 2026-12-28T14:14:27-05:00 — Lowercase the research submenu and tighten the Publications controls.
+
+- Previous version: [2026-12-28T141427-0500-status.md](history/2026-12-28T141427-0500-status.md)
+- Previous SHA-256: `25016d0199aee97d111cc63573707adf4cc60bdc9902910fe7511bec785650ad`
+- Current SHA-256: `49a4c9ef55faaf3356d8995891cffc9e1d210a67059b1fa1fc541d86e1b9c2d1`
+- Material changes:
+  - The research submenu labels are now thematic overview and work in progress.
+  - The Publications sort and group controls sit closer under the title links.
+
+## 2026-12-28T14:17:19-05:00 — Narrow the Leadership invitation box.
+
+- Previous version: [2026-12-28T141719-0500-status.md](history/2026-12-28T141719-0500-status.md)
+- Previous SHA-256: `49a4c9ef55faaf3356d8995891cffc9e1d210a67059b1fa1fc541d86e1b9c2d1`
+- Current SHA-256: `95c6f93f058d633bacd66f6a471012f38d4220bd718648de811b28f8d1590be6`
+- Material changes:
+  - The Leadership invitation box is now 64% of the content width on desktop. Phone still uses the full content width.
+
+## 2026-12-28T14:38:04-05:00 — Record Belief Elicitation author order and hide empty connected work.
+
+- Previous version: [2026-12-28T143804-0500-status.md](history/2026-12-28T143804-0500-status.md)
+- Previous SHA-256: `95c6f93f058d633bacd66f6a471012f38d4220bd718648de811b28f8d1590be6`
+- Current SHA-256: `da284229809a28c3264987c1496c93433bb6c2f85a7ce321f5d0b048ba3fe83f`
+- Material changes:
+  - Belief Elicitation now lists Daniel Banko, Valeria Burdea, and Jonathan Woon, in last-name order.
+  - Paper pages hide Connected work when no papers are listed, and show More from the program only in that case.

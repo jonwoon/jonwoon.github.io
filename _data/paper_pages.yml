@@ -1,12 +1,14 @@
 # Plain-language paper pages.
 # Awareness and Fairness remains the existing exemplar, including its native figure.
 awareness-and-fairness:
+  question: Does knowing how inequality arose change what people think is fair?
   epigraph: You do not take a person who, for years, has been hobbled by chains and liberate him, bring him up to the starting line of a race and then say, “You are free to compete with all the others,” and still justly believe that you have been completely fair.
   epigraph_source: Lyndon B. Johnson, 1965
   about:
     - "Inequality usually has a history: earlier advantages shape who gets ahead later. Yet when people judge whether a system is fair, they often look only at who is working hardest now."
-    - "This study asks whether that changes once people see the history. In an online experiment, one player could take half of another player’s earnings, and that early taking quietly tilted a later contest. Participants then chose between two rules: a contest that rewards performance but keeps the tilt, or a lottery that removes the tilt but ignores performance."
-  results: "Explaining the rules accurately didn’t change what people chose. Spelling out the connection, that the earlier taking helps one player and hurts the other in the contest, raised support for the lottery from about a third to more than half."
+    - "In an online experiment, one player could take half of another player’s earnings, and that early taking quietly tilted a later contest. Participants then chose between two rules: a contest that rewards performance but keeps the tilt, or a lottery that removes the tilt but ignores performance."
+  results:
+    - "Explaining the rules accurately didn’t change what people chose. Spelling out the connection, that the earlier taking helps one player and hurts the other in the contest, raised support for the lottery from about a third to more than half."
   conducted:
     - title: Earn, and perhaps take
       text: Two players solve anagrams for points. Player A may then take half of Player B’s points, a choice shown to A only as a gain for themselves.
@@ -15,14 +17,16 @@ awareness-and-fairness:
     - title: Compete under it
       text: Both players complete new tasks, and wages are paid under the rule that was chosen.
   conducted_note: "Two preregistered studies on Prolific (N = 463 and N = 400). Participants were paid according to their choices and performance."
+  figure: awareness
   try_it: "Play the game in either role: earn points, decide whether to take, then choose the rule you think is fairest."
 
 woon-2008:
+  question: Are legislators introducing bills to change policy or to show voters where they stand?
   about_heading: What is this study about?
   results_heading: What were the results?
   conducted_heading: How was the study conducted?
   about:
-    - When legislators introduce bills, are they trying to change public policy or demonstrate to voters where they stand? These two goals can come into conflict. I examine how legislators’ influence over the legislative agenda affects the balance between them and, consequently, the kinds of bills they introduce.
+    - Legislators can introduce a bill to change public policy or to show voters where they stand. These two goals can come into conflict. I examine how legislators’ influence over the legislative agenda affects the balance between them and, consequently, the kinds of bills they introduce.
   results:
     - Legislators with greater influence over the agenda tend to introduce more moderate bills relative to their own ideological positions. Membership in the majority party and leadership positions on committees are particularly important, while ordinary committee membership makes relatively little difference.
     - The strength of these relationships varies across Congresses, but the overall findings suggest that institutional power shapes legislative behavior well before bills come to a vote.
@@ -36,11 +40,12 @@ woon-2008:
     - woonpope-2008
 
 kw-2014:
+  question: Does something about running for election discourage women from seeking office?
   about_heading: What is this study about?
   results_heading: What were the results?
   conducted_heading: How was the study conducted?
   about:
-    - Women are underrepresented in elected office in part because fewer women run. But why are they less likely to become candidates? We investigate whether something about the nature of electoral competition itself discourages women from seeking office, apart from other barriers they face.
+    - Women are underrepresented in elected office in part because fewer women run. We investigate whether something about the nature of electoral competition itself discourages women from seeking office, apart from other barriers they face.
   results:
     - Men and women were equally willing to represent their groups when representatives were chosen randomly from a pool of volunteers. When representatives were chosen through an election, however, women were substantially less likely to put themselves forward.
     - Differences in ability, confidence, and attitudes toward risk did not explain this pattern. The gender gap disappeared only when we removed the costs of running and ensured that voters received truthful information about candidates’ abilities.
@@ -54,13 +59,14 @@ kw-2014:
     - woon-2018
 
 woon-2018:
+  question: Do primary elections make candidates take more extreme positions?
   epigraph: The partisan primary system, which favors more ideologically pure candidates, has contributed to the election of more extreme officeholders and increased political polarization.
   epigraph_source: Senator Charles Schumer, “Adopt the Open Primary,” The New York Times, July 21, 2014
   about_heading: What is this study about?
   results_heading: What were the results?
   conducted_heading: How was the study conducted?
   about:
-    - Do primary elections contribute to political polarization? The usual argument is that candidates must appeal to more ideological voters in their party before competing in the general election. But candidates also have to think about whom they are likely to face in the general election.
+    - The usual argument is that candidates must appeal to more ideological voters in their party before competing in the general election. But candidates also have to think about whom they are likely to face in the general election.
     - I developed a mathematical model and conducted laboratory experiments to examine how the effects of primaries depend on what candidates and voters expect their opponents to do.
   results:
     - Candidates took positions well away from the political center, even in elections without primaries. Introducing primaries made relatively little difference to their average positions but made candidates within each party more ideologically similar.
@@ -77,12 +83,12 @@ woon-2018:
     - chaudoinwoon-2018
 
 veracity-judgments:
+  question: How does knowing who made a political claim affect our ability to judge whether it is true?
   about_heading: What is this study about?
   results_heading: What were the results?
   conducted_heading: How was the study conducted?
   about:
-    - Can people tell when politicians are telling the truth? And does knowing the political affiliation of the speaker get in the way?
-    - "This study distinguishes between two aspects of judging political claims: how readily people believe what they hear and how well they distinguish truthful statements from false ones. Partisanship may affect one without necessarily affecting the other."
+    - "Judging a political claim involves two different things: how readily people believe what they hear and how well they distinguish truthful statements from false ones. Partisanship may affect one without necessarily affecting the other."
   results:
     - Taken collectively, people’s judgments reflected the underlying truthfulness of political statements. They were better at recognizing clearly true or false statements than those that distorted or stretched the truth.
     - Knowing the identity of the speaker made people more inclined to believe politicians from their own party and less inclined to believe politicians from the opposing party. It also weakened, but did not eliminate, their ability to distinguish truth from falsehood.
@@ -97,13 +103,12 @@ veracity-judgments:
     - minozziwoon-2013
 
 path-independent-justice:
-  about_heading: What is this study about?
-  results_heading: What is the main argument?
+  question: What does justice require when past injustice still shapes present outcomes?
+  about_heading: What is the main argument?
   conducted_heading: How is the argument developed?
   about:
-    - When does the historical origin of inequality matter for what justice requires? Consider residential segregation. The discriminatory policies that helped produce it may no longer exist, but their consequences can continue to shape people’s opportunities across generations.
-    - This paper asks how we should understand and address historical injustice when its effects persist through present-day institutions.
-  results:
+    - Consider residential segregation. The discriminatory policies that helped produce it may no longer exist, but their consequences can continue to shape people’s opportunities across generations.
+    - This paper considers how to understand and address historical injustice when its effects persist through present-day institutions.
     - We can make progress toward repairing historical injustice without having to determine what society would look like had the injustice never occurred, or precisely how much each person gained or lost because of it.
     - I develop a criterion for historical repair that focuses instead on weakening the causal connections between past injustices and present outcomes.
     - This approach is compatible with different theories of justice and provides a way to evaluate institutional reforms without first having to agree on what a perfectly just society would look like.
@@ -115,3 +120,160 @@ path-independent-justice:
     - awareness-and-fairness
     - who-sees-racism
     - linking-past-to-present
+
+andersonwoon-2014:
+  question: Who benefits when Congress and the president take longer to agree on spending?
+  related:
+    - woonanderson-2012
+    - cookwoon-2020
+    - wooncook-2015
+burdeawoon-2022:
+  question: Do more elaborate incentives actually improve the quality of beliefs reported online?
+  related:
+    - belief-elicitation
+    - minozziwoon-2020
+    - minozziwoon-2025
+burdeawoon-2025:
+  question: How does communication shape a group’s ability to arrive at the truth through voting?
+  related:
+    - minozziwoon-2019
+    - minozziwoon-2016
+    - minozziwoon-2025
+chaudoinwoon-2018:
+  question: How much does someone else’s stake in a contest affect how hard we compete?
+  related:
+    - voting-as-fighting
+    - woon-2018
+    - party-norms-prevail
+cookwoon-2020:
+  question: How does the prospect of being blamed affect political standoffs?
+  related:
+    - andersonwoon-2014
+    - woonanderson-2012
+    - woon-2012
+dancey-etal-2019:
+  question: Whose performance shapes the public’s view of what political parties do well?
+  related:
+    - popewoon-2009
+    - woonpope-2008
+    - asymmetric-partisan-perceptions
+hww-2011:
+  question: Can electing a leader help groups overcome the temptation to free ride?
+  related:
+    - woon-2014
+    - proninwoon-2023
+    - woon-etal-2024
+minozziwoon-2013:
+  question: Does competition make people more willing to exaggerate when giving advice?
+  related:
+    - minozziwoon-2016
+    - minozziwoon-2019
+    - woonkanthak-2019
+minozziwoon-2016:
+  question: What happens to the information we receive when competing advisers exaggerate?
+  related:
+    - minozziwoon-2013
+    - minozziwoon-2019
+    - minozziwoon-2020
+minozziwoon-2019:
+  question: Does getting a second opinion help people make better decisions?
+  related:
+    - minozziwoon-2013
+    - minozziwoon-2016
+    - burdeawoon-2025
+minozziwoon-2020:
+  question: Does asking people to plan every possible response change how they communicate?
+  related:
+    - minozziwoon-2016
+    - minozziwoon-2025
+    - burdeawoon-2022
+minozziwoon-2023:
+  question: Does drawing voters’ attention to electability change how they choose candidates?
+  related:
+    - woon-2018
+    - party-norms-prevail
+    - woon-etal-2020
+minozziwoon-2025:
+  question: Does it matter whether people communicate information in numbers or words?
+  related:
+    - minozziwoon-2020
+    - minozziwoon-2016
+    - belief-elicitation
+popewoon-2009:
+  question: How stable are political parties’ reputations for handling different issues?
+  related:
+    - dancey-etal-2019
+    - woonpope-2008
+    - asymmetric-partisan-perceptions
+proninwoon-2023:
+  question: "Do private conversations make collective decisions less fair to a minority?"
+  related:
+    - woon-etal-2024
+    - hww-2011
+    - awareness-and-fairness
+woon-2007:
+  question: How do voters choose rules for their own representation?
+  related:
+    - woon-2014
+    - hww-2011
+    - woon-2008
+woon-2009lsq:
+  question: What determines which issues senators pay attention to when introducing legislation?
+  related:
+    - woon-2008
+    - wooncook-2015
+    - woonanderson-2012
+woon-2009ps:
+  question: What could the 2008 election tell us about the prospects for policy change?
+  related:
+    - wooncook-2015
+    - woon-2008
+    - woonanderson-2012
+woon-2012:
+  question: Do voters reward and punish politicians for past performance, or choose who will do best in the future?
+  related:
+    - woon-2014
+    - hww-2011
+    - cookwoon-2020
+woon-2014:
+  question: Is electoral accountability worth keeping even when it gives politicians incentives to pander?
+  related:
+    - woon-2012
+    - hww-2011
+    - woon-2007
+woon-etal-2020:
+  question: Could another Republican candidate have beaten Donald Trump head-to-head in the 2016 primaries?
+  related:
+    - woon-2018
+    - party-norms-prevail
+    - minozziwoon-2023
+woon-etal-2024:
+  question: When does public discussion make majority voting fairer?
+  related:
+    - proninwoon-2023
+    - awareness-and-fairness
+    - hww-2011
+woonanderson-2012:
+  question: Why do some congressional spending bills take so much longer to pass than others?
+  related:
+    - andersonwoon-2014
+    - cookwoon-2020
+    - woon-2009lsq
+wooncook-2015:
+  question: How does the history of earlier policy decisions affect Congress’s ability to pass new laws?
+  related:
+    - woon-2008
+    - woon-2009ps
+    - woonanderson-2012
+woonkanthak-2019:
+  question: Why might candidates exaggerate their qualifications even when they want the best person to win?
+  related:
+    - kw-2014
+    - minozziwoon-2013
+    - minozziwoon-2016
+woonpope-2008:
+  question: Do the actions of parties in Congress shape their electoral reputations?
+  related:
+    - popewoon-2009
+    - dancey-etal-2019
+    - woon-2008

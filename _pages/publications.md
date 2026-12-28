@@ -3,10 +3,11 @@ layout: page
 title: publications
 heading: Publications
 permalink: /publications/
-lede_html: Published articles. Ongoing work and papers under review can be found on my <a href="/work-in-progress/">work in progress page</a>.
-links:
-  - label: Google Scholar ↗
-    url: https://scholar.google.com/citations?user=Y9JZ9egAAAAJ
+title_links:
+  - label: Explore my research themes
+    url: /research/
+  - label: See my work in progress
+    url: /work-in-progress/
 ---
 <div data-pubs>
   <div class="tools">

@@ -2,5 +2,5 @@
 layout: home
 title: home
 permalink: /
-description: People disagree. I study the politics of navigating differences.
+description: People disagree. The politics of navigating differences is what I study.
 ---

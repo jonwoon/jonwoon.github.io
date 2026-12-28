@@ -119,7 +119,7 @@ projects:
 - id: be
   feature: contest
   program: power
-  title: Beyond Equilibrium
+  title: Computation and the Dynamics of Political Systems
   question: What do we learn by modeling political behavior as adaptation rather than equilibrium?
 - id: pij
   feature: history
@@ -158,7 +158,7 @@ projects:
   question: How do political memes make norm-breaking feel normal?
 - id: crossover
   program: power
-  title: Party Norms Prevail
+  title: "Party Norms Prevail: Instrumental Voting and Resistance to Crossover Voting"
   question: Why do so few partisans cross over to vote in the other party’s primary?
   summary: >-
     Two preregistered studies find that instrumental logic explains much of crossover

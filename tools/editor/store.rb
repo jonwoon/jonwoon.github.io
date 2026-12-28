@@ -35,18 +35,23 @@ module EditorStore
 
   def published_papers
     assignments = index(load_yaml("_data/publications.yml")["papers"], "key")
+    plains = load_yaml("_data/paper_pages.yml")
     parse_bib.each_with_index.map do |entry, order|
       assignment = assignments[entry["key"]] || {}
       abstract = entry["abstract"].to_s
+      slug = slugify(entry["key"])
+      plain = plains[slug]
       {
         "id" => entry["key"],
         "kind" => "published",
         "key" => entry["key"],
+        "slug" => slug,
         "title" => entry["title"].to_s,
         "short_title" => entry["shorttitle"].to_s,
         "authors" => entry["author"].to_s,
         "year" => entry["year"].to_s,
         "journal" => entry["journal"].to_s,
+        "question" => plain ? plain["question"].to_s : "",
         "abstract" => abstract,
         "publisher_url" => entry["html"].to_s,
         "pdf" => entry["pdf"].to_s,
@@ -54,9 +59,9 @@ module EditorStore
         "secondary" => assignment["secondary"].to_s,
         "tags" => Array(assignment["tags"]),
         "inferred" => assignment["inferred"] == true,
-        "plain" => nil,
+        "plain" => plain,
         "order" => order,
-        "flags" => published_flags(entry, assignment, abstract)
+        "flags" => published_flags(entry, assignment, abstract, plain)
       }
     end
   end
@@ -110,9 +115,7 @@ module EditorStore
       "research" => {
         "lede" => research["lede"].to_s
       },
-      "publications" => {
-        "lede_html" => page_front("_pages/publications.md")["lede_html"].to_s
-      },
+      "publications" => {},
       "working" => {
         "lede" => working["lede"].to_s,
         "why" => Array(working["why"]),
@@ -166,6 +169,7 @@ module EditorStore
           end
         end
       end
+      save_plain(slugify(key), payload["plain"]) if payload.key?("plain")
       published_papers.find { |item| item["key"] == key }
     end
   end
@@ -220,7 +224,7 @@ module EditorStore
         update_page_front("_pages/research.md", "lede" => payload["lede"].to_s)
         patch_scalars("_data/research.yml", "lede" => payload["lede"])
       when "publications"
-        update_page_front("_pages/publications.md", "lede_html" => payload["lede_html"].to_s)
+        nil
       when "working"
         update_page_front("_pages/current.md", "lede" => payload["lede"].to_s)
         patch_file("_data/working.yml") do |text|
@@ -404,13 +408,13 @@ module EditorStore
     }
   end
 
-  def published_flags(entry, assignment, abstract)
+  def published_flags(entry, assignment, abstract, plain)
     flags = []
     flags << "missing abstract" if abstract.strip.empty?
     flags << "templated abstract" if abstract.include?(TEMPLATED_ABSTRACT)
     flags << "missing program" if assignment["program"].to_s.empty?
     flags << "unconfirmed program" if assignment["inferred"] == true
-    flags << "missing plain language" # published papers do not yet use paper_pages.yml
+    flags << "missing plain language" if plain.nil? || Array(plain["about"]).empty?
     flags
   end
 
@@ -431,15 +435,18 @@ module EditorStore
   end
 
   def save_plain(slug, plain)
-    current = load_yaml("_data/paper_pages.yml")[slug]
-    incoming = plain.nil? || blank_plain?(plain) ? nil : normalize_plain(plain)
-    return if current == incoming || (current.nil? && incoming.nil?)
+    return if plain.nil?
+
+    current = load_yaml("_data/paper_pages.yml")[slug] || {}
+    merged = normalize_plain(current)
+    normalize_plain(plain).each { |key, value| merged[key] = value if plain.key?(key) }
+    return if normalize_plain(current) == merged
 
     patch_file("_data/paper_pages.yml") do |text|
-      if incoming.nil?
+      if blank_plain?(merged)
         remove_mapping(text, slug)
       else
-        upsert_mapping(text, slug, render_plain(slug, incoming))
+        upsert_mapping(text, slug, render_plain(slug, merged))
       end
     end
   end
@@ -449,15 +456,36 @@ module EditorStore
   end
 
   def normalize_plain(plain)
+    plain = {} if plain.nil?
+    conducted = Array(plain["conducted"]).map do |step|
+      if step.is_a?(Hash)
+        { "title" => step["title"].to_s, "text" => step["text"].to_s }
+      else
+        step.to_s
+      end
+    end
+    conducted.reject! { |step| step.is_a?(Hash) ? step["title"].empty? && step["text"].empty? : step.strip.empty? }
+    results = plain["results"]
+    results = results.is_a?(Array) ? results.map(&:to_s).reject(&:empty?) : results.to_s
     {
+      "question" => plain["question"].to_s,
       "epigraph" => plain["epigraph"].to_s,
       "epigraph_source" => plain["epigraph_source"].to_s,
+      "about_heading" => plain["about_heading"].to_s,
+      "results_heading" => plain["results_heading"].to_s,
+      "conducted_heading" => plain["conducted_heading"].to_s,
       "about" => Array(plain["about"]).map(&:to_s).reject(&:empty?),
-      "results" => plain["results"].to_s,
-      "conducted" => Array(plain["conducted"]).map { |step| { "title" => step["title"].to_s, "text" => step["text"].to_s } }.reject { |step| step["title"].empty? && step["text"].empty? },
+      "results" => results,
+      "conducted" => conducted,
       "conducted_note" => plain["conducted_note"].to_s,
+      "figure" => plain["figure"].to_s,
+      "related" => Array(plain["related"]).map(&:to_s).reject(&:empty?),
       "try_it" => plain["try_it"].to_s
     }
+  end
+
+  def slugify(value)
+    value.to_s.downcase.gsub(/[^a-z0-9]+/, "-").gsub(/\A-|-\z/, "")
   end
 
   def update_bib(key, payload)
@@ -722,15 +750,39 @@ module EditorStore
 
   def render_plain(slug, plain)
     out = +"#{slug}:\n"
-    %w[epigraph epigraph_source results conducted_note try_it].each do |key|
-      out << "  #{key}: #{YamlPatch.format_scalar(plain[key])}\n"
+    %w[question epigraph epigraph_source about_heading results_heading conducted_heading figure conducted_note try_it].each do |key|
+      value = plain[key].to_s
+      next if value.empty?
+
+      out << "  #{key}: #{YamlPatch.format_scalar(value)}\n"
     end
-    out << "  about:\n"
-    Array(plain["about"]).each { |item| out << "    - #{YamlPatch.format_scalar(item)}\n" }
-    out << "  conducted:\n"
-    Array(plain["conducted"]).each do |step|
-      out << "    - title: #{YamlPatch.format_scalar(step["title"])}\n"
-      out << "      text: #{YamlPatch.format_scalar(step["text"])}\n"
+    if Array(plain["about"]).any?
+      out << "  about:\n"
+      Array(plain["about"]).each { |item| out << "    - #{YamlPatch.format_scalar(item)}\n" }
+    end
+    results = plain["results"]
+    if results.is_a?(Array) && results.any?
+      out << "  results:\n"
+      results.each { |item| out << "    - #{YamlPatch.format_scalar(item)}\n" }
+    elsif results.to_s != ""
+      out << "  results: #{YamlPatch.format_scalar(results)}\n"
+    end
+    conducted = Array(plain["conducted"])
+    if conducted.any?
+      out << "  conducted:\n"
+      if conducted.first.is_a?(Hash)
+        conducted.each do |step|
+          out << "    - title: #{YamlPatch.format_scalar(step["title"])}\n"
+          out << "      text: #{YamlPatch.format_scalar(step["text"])}\n"
+        end
+      else
+        conducted.each { |item| out << "    - #{YamlPatch.format_scalar(item)}\n" }
+      end
+    end
+    related = Array(plain["related"]).reject(&:empty?)
+    if related.any?
+      out << "  related:\n"
+      related.each { |item| out << "    - #{item}\n" }
     end
     out
   end

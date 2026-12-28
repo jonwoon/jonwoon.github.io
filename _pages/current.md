@@ -31,7 +31,7 @@ links:
         <div class="pub-main">
           <a class="pub-title" href="{{ paper.url | relative_url }}">{{ paper.title }}</a>
           <div class="pub-line">
-            <span class="pub-authors clamp1" data-summary>{% if paper.with != empty %}<em class="with">With {{ paper.with }}.</em> {% endif %}{{ paper.summary | default: paper.question }}</span>
+            <span class="pub-authors" data-summary>{% if paper.with != empty %}<em class="with">With {{ paper.with }}.</em> {% endif %}{{ paper.summary | default: paper.question }}</span>
             <span class="pub-links">
               {% if paper.abstract != empty %}<button type="button" data-abstract-toggle data-open-label="Abstract +" data-close-label="Abstract −" aria-expanded="false">Abstract +</button>{% endif %}
               {% if paper.pdf != empty %}<a href="{{ paper.pdf | relative_url }}">PDF ↓</a>{% endif %}

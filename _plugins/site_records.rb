@@ -217,20 +217,24 @@ module Jekyll
     def authors(entry)
       return "" unless entry.author
 
-      names = entry.author.map { |name| person(name) }.reject(&:empty?)
+      join_names(entry.author.map { |name| person(name) }.reject(&:empty?))
+    end
+
+    def authors_from_wip(front, with)
+      names = Array(front["authors"]).map(&:to_s).reject(&:empty?)
+      if names.empty?
+        extra = with.to_s.split(/\s*(?:,| and )\s*/).reject(&:empty?)
+        names = ["Jonathan Woon"] + extra
+      end
+      join_names(names)
+    end
+
+    def join_names(names)
       return "" if names.empty?
       return names.first if names.length == 1
       return names.join(" and ") if names.length == 2
 
       "#{names[0..-2].join(", ")}, and #{names.last}"
-    end
-
-    def authors_from_wip(front, with)
-      names = Array(front["authors"]).map(&:to_s).reject(&:empty?)
-      return names.join(", ") unless names.empty?
-      return "Jonathan Woon" if with.to_s.empty?
-
-      "Jonathan Woon and #{with}"
     end
 
     def person(name)

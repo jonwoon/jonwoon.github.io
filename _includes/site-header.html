@@ -8,11 +8,22 @@
         {% unless item.url == '/cv/' %}
         {% assign current = false %}
         {% if item.url == '/research/' and here contains '/research/' %}{% assign current = true %}{% endif %}
+        {% if item.url == '/research/' and here contains '/work-in-progress/' %}{% assign current = true %}{% endif %}
         {% if item.url == '/publications/' %}
           {% if here contains '/publications/' or here contains '/papers/' %}{% assign current = true %}{% endif %}
         {% endif %}
         {% if here == item.url %}{% assign current = true %}{% endif %}
+        {% if item.url == '/research/' %}
+        <span class="more research-menu" data-more>
+          <a href="{{ item.url | relative_url }}" aria-haspopup="true"{% if current %} aria-current="page"{% endif %}>{{ item.label }}</a>
+          <span class="more-menu" role="menu">
+            <a href="{{ '/research/' | relative_url }}" role="menuitem"{% if here contains '/research/' %} aria-current="page"{% endif %}>thematic overview</a>
+            <a href="{{ '/work-in-progress/' | relative_url }}" role="menuitem"{% if here contains '/work-in-progress/' %} aria-current="page"{% endif %}>work in progress</a>
+          </span>
+        </span>
+        {% else %}
         <a href="{{ item.url | relative_url }}"{% if current %} aria-current="page"{% endif %}>{{ item.label }}</a>
+        {% endif %}
         {% endunless %}
       {% endfor %}
       {% if site.data.nav.more and site.data.nav.more.size > 0 %}

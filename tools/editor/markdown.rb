@@ -42,9 +42,7 @@ module MarkdownCopy
     out << section("Research", "pages.research", [
       ["Lede", pages["research"]["lede"]]
     ])
-    out << section("Publications", "pages.publications", [
-      ["Lede HTML", pages["publications"]["lede_html"]]
-    ])
+    out << section("Publications", "pages.publications", [])
     out << section("Work in progress", "pages.working", [
       ["Lede", pages["working"]["lede"]],
       ["Why this direction", Array(pages["working"]["why"]).join("\n\n")],
@@ -97,7 +95,7 @@ module MarkdownCopy
         ["Secondary program", paper["secondary"]],
         ["Tags", Array(paper["tags"]).join(", ")],
         ["Program still needs confirmation", paper["inferred"] ? "yes" : "no"]
-      ])
+      ] + plain_fields(paper["plain"] || {}))
     end
     out
   end
@@ -116,18 +114,13 @@ module MarkdownCopy
         ["Program", paper["program"]],
         ["Abstract", paper["abstract"]],
         ["PDF path", paper["pdf"]],
-        ["PDF may be public", paper["pdf_public"] ? "yes" : "no"],
-        ["Epigraph", plain["epigraph"]],
-        ["Epigraph source", plain["epigraph_source"]],
-        ["About", Array(plain["about"]).join("\n\n")],
-        ["Results", plain["results"]],
-        ["Conducted note", plain["conducted_note"]],
-        ["Try it", plain["try_it"]]
-      ]
+        ["PDF may be public", paper["pdf_public"] ? "yes" : "no"]
+      ] + plain_fields(plain)
       out << "### #{paper["title"]}\n"
       out << "id: working.#{paper["slug"]}\n\n"
       fields.each { |label, value| out << field(label, value) }
       Array(plain["conducted"]).each_with_index do |step, index|
+        next unless step.is_a?(Hash)
         out << "#### Conducted step #{index + 1}\n\n"
         out << "##### Title\n\n#{step["title"].to_s.strip}\n\n"
         out << "##### Text\n\n#{step["text"].to_s.strip}\n\n"
@@ -141,6 +134,28 @@ module MarkdownCopy
     out << "id: #{id}\n\n"
     fields.each { |label, value| out << field(label, value) }
     out
+  end
+
+  def plain_fields(plain)
+    results = plain["results"]
+    results = results.is_a?(Array) ? results.join("\n\n") : results
+    conducted = Array(plain["conducted"])
+    conducted_text = conducted.first.is_a?(Hash) ? "" : conducted.join("\n\n")
+    [
+      ["Question", plain["question"]],
+      ["About heading", plain["about_heading"]],
+      ["About", Array(plain["about"]).join("\n\n")],
+      ["Results heading", plain["results_heading"]],
+      ["Results", results],
+      ["Conducted heading", plain["conducted_heading"]],
+      ["Conducted", conducted_text],
+      ["Conducted note", plain["conducted_note"]],
+      ["Figure reference", plain["figure"]],
+      ["Related papers", Array(plain["related"]).join("\n")],
+      ["Epigraph", plain["epigraph"]],
+      ["Epigraph source", plain["epigraph_source"]],
+      ["Try it", plain["try_it"]]
+    ]
   end
 
   def field(label, value)
@@ -180,9 +195,7 @@ module MarkdownCopy
       "research" => {
         "lede" => heading(sections, "pages.research", "Lede")
       },
-      "publications" => {
-        "lede_html" => heading(sections, "pages.publications", "Lede HTML")
-      },
+      "publications" => {},
       "working" => {
         "lede" => heading(sections, "pages.working", "Lede"),
         "why" => paragraphs(heading(sections, "pages.working", "Why this direction")),
@@ -307,7 +320,8 @@ module MarkdownCopy
         "program" => heading(sections, id, "Program"),
         "secondary" => heading(sections, id, "Secondary program"),
         "tags" => heading(sections, id, "Tags").split(",").map(&:strip).reject(&:empty?),
-        "inferred" => yes?(heading(sections, id, "Program still needs confirmation"))
+        "inferred" => yes?(heading(sections, id, "Program still needs confirmation")),
+        "plain" => parse_plain(sections, id)
       }
     end
   end
@@ -326,17 +340,46 @@ module MarkdownCopy
         "abstract" => heading(sections, id, "Abstract"),
         "pdf" => heading(sections, id, "PDF path"),
         "pdf_public" => yes?(heading(sections, id, "PDF may be public")),
-        "plain" => {
-          "epigraph" => heading(sections, id, "Epigraph"),
-          "epigraph_source" => heading(sections, id, "Epigraph source"),
-          "about" => paragraphs(heading(sections, id, "About")),
-          "results" => heading(sections, id, "Results"),
-          "conducted" => parse_conducted(sections[id].to_s),
-          "conducted_note" => heading(sections, id, "Conducted note"),
-          "try_it" => heading(sections, id, "Try it")
-        }
+        "plain" => parse_plain(sections, id)
       }
     end
+  end
+
+  def parse_plain(sections, id)
+    block = sections[id].to_s
+    steps = parse_conducted(block)
+    conducted_text = optional_heading(sections, id, "Conducted")
+    conducted = if steps.any?
+      steps
+    elsif conducted_text.nil?
+      nil
+    else
+      paragraphs(conducted_text)
+    end
+    about = optional_heading(sections, id, "About")
+    results = optional_heading(sections, id, "Results")
+    related = optional_heading(sections, id, "Related papers")
+    plain = {}
+    assign_plain(plain, "question", optional_heading(sections, id, "Question"))
+    assign_plain(plain, "about_heading", optional_heading(sections, id, "About heading"))
+    assign_plain(plain, "about", about.nil? ? nil : paragraphs(about))
+    assign_plain(plain, "results_heading", optional_heading(sections, id, "Results heading"))
+    assign_plain(plain, "results", results.nil? ? nil : paragraphs(results).length > 1 ? paragraphs(results) : results)
+    assign_plain(plain, "conducted_heading", optional_heading(sections, id, "Conducted heading"))
+    assign_plain(plain, "conducted", conducted)
+    assign_plain(plain, "conducted_note", optional_heading(sections, id, "Conducted note"))
+    assign_plain(plain, "figure", optional_heading(sections, id, "Figure reference"))
+    assign_plain(plain, "related", related.nil? ? nil : related.split(/[\n,]/).map(&:strip).reject(&:empty?))
+    assign_plain(plain, "epigraph", optional_heading(sections, id, "Epigraph"))
+    assign_plain(plain, "epigraph_source", optional_heading(sections, id, "Epigraph source"))
+    assign_plain(plain, "try_it", optional_heading(sections, id, "Try it"))
+    plain
+  end
+
+  def assign_plain(plain, key, value)
+    return if value.nil?
+
+    plain[key] = value
   end
 
   def parse_conducted(block)
@@ -364,13 +407,19 @@ module MarkdownCopy
   end
 
   def heading(sections, id, label)
+    value = optional_heading(sections, id, label)
+    raise "Missing section: #{id}" unless sections[id]
+    raise "Missing #{label} in #{id}" if value.nil?
+
+    value
+  end
+
+  def optional_heading(sections, id, label)
     block = sections[id]
-    raise "Missing section: #{id}" unless block
+    return nil unless block
 
     match = block.match(/^#### #{Regexp.escape(label)}\s*\n+(.*?)(?=^#+ |\z)/m)
-    raise "Missing #{label} in #{id}" unless match
-
-    match[1].to_s.strip
+    match ? match[1].to_s.strip : nil
   end
 
   def paragraphs(text)

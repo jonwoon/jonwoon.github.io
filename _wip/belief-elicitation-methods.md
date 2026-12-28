@@ -5,6 +5,10 @@ short_title: Belief Elicitation
 description: Which belief-elicitation methods actually work with online participants
 category: Partisanship, Beliefs, and Voting
 importance: 6
+authors:
+  - "Daniel Banko"
+  - "Valeria Burdea"
+  - "Jonathan Woon"
 coauthors: Daniel Banko, Valeria Burdea
 status: under review
 # pdf: assets/papers/belief-elicitation-methods.pdf  # optional

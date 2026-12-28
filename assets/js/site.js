@@ -62,7 +62,6 @@
       btn.setAttribute("aria-expanded", open ? "true" : "false");
       btn.textContent = open ? (btn.dataset.closeLabel || "Abstract −") : (btn.dataset.openLabel || "Abstract +");
     }
-    if (summary) summary.hidden = open;
     if (abstract) abstract.hidden = !open;
   }
 
@@ -215,13 +214,38 @@
   });
 
   document.querySelectorAll("[data-cite]").forEach(function (btn) {
+    var panel = document.getElementById(btn.getAttribute("aria-controls"));
     btn.addEventListener("click", function () {
+      var open = btn.getAttribute("aria-expanded") === "true";
+      btn.setAttribute("aria-expanded", open ? "false" : "true");
+      if (panel) panel.hidden = open;
+    });
+    var copy = panel && panel.querySelector("[data-cite-copy]");
+    if (!copy) return;
+    copy.addEventListener("click", function () {
       var text = btn.getAttribute("data-cite");
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(function () { btn.textContent = "Copied"; });
-      } else {
-        window.prompt("Citation", text);
-      }
+      var mark = function () {
+        copy.classList.add("is-copied");
+        copy.setAttribute("aria-label", "Copied");
+        window.setTimeout(function () {
+          copy.classList.remove("is-copied");
+          copy.setAttribute("aria-label", "Copy citation");
+        }, 1600);
+      };
+      var fallback = function () {
+        var area = document.createElement("textarea");
+        area.value = text;
+        area.setAttribute("readonly", "");
+        area.style.position = "fixed";
+        area.style.left = "-999px";
+        document.body.appendChild(area);
+        area.select();
+        var ok = document.execCommand("copy");
+        document.body.removeChild(area);
+        return ok ? Promise.resolve() : Promise.reject();
+      };
+      var write = navigator.clipboard && navigator.clipboard.writeText ? navigator.clipboard.writeText(text) : Promise.reject();
+      write.catch(fallback).then(mark);
     });
   });
 })();

@@ -1,4 +1,5 @@
 # Work-in-progress roster. Titles follow the October 2026 CV, plus two extras.
+# Papers with a public draft use the title on that draft.
 # Captions and questions come from current.yml or the matching _wip file.
 # Asymmetric Partisan Perceptions is assigned to Power, Contested for now.
 headline: Work in progress
@@ -26,16 +27,16 @@ papers:
     program: justice
     list: history-justice
     question: Does knowing how inequality arose change what people think is fair?
-    summary: Experiments that vary only what participants know about the origins of unearned advantage; pilot results show a shift from merit toward opportunity and repair.
-    status: in progress
+    summary: Historical advantage and judgments of fairness
+    status: "working paper"
   - slug: who-sees-racism
     file: social-production-ignorance.md
     title: "Who Sees Racism? Identity, History, and the Politics of Ignorance"
     short_title: Who Sees Racism?
     program: justice
     list: history-justice
-    question: Who recognizes racism as structural, and why?
-    summary: Two preregistered studies find racial identity strength moderates perceptions of racism; historical knowledge is independently associated with recognizing it.
+    question: How do racial identity and knowledge of history shape perceptions of racism?
+    summary: Racial identity and historical knowledge
     status: revise and resubmit
   - slug: linking-past-to-present
     file: linking-past-present.md
@@ -43,8 +44,8 @@ papers:
     short_title: Linking Past to Present
     program: justice
     list: history-justice
-    question: Does connecting past injustice to present health gaps change how people explain them?
-    summary: A preregistered experiment testing whether a narrative link between past and present raises awareness of disparities and structural attributions.
+    question: Does connecting past injustice to present health disparities change how people explain them?
+    summary: The historical roots of racial health disparities
     with: Yul Min Park
     status: under review
   - slug: path-independent-justice
@@ -53,8 +54,8 @@ papers:
     short_title: Path-Independent Justice
     program: justice
     list: history-justice
-    question: Should justice be judged by the path an outcome took, or only the outcome?
-    summary: A theory paper proposing a structural criterion for historical repair.
+    question: What does justice require when past injustice still shapes present outcomes?
+    summary: A structural standard for historical repair
     status: working paper
   - slug: just-a-meme
     file: memes-matter.md
@@ -62,8 +63,8 @@ papers:
     short_title: Just a Meme?
     program: justice
     list: history-justice
-    question: Does official authorship make ridicule of people subject to state power more objectionable or more acceptable?
-    summary: A proposed survey experiment on immigration-enforcement memes posted by the U.S. Department of Homeland Security.
+    question: Does knowing the government is behind a meme change how people judge its treatment of others?
+    summary: Government humor, exclusion, and respect
     with: Yul Min Park
     status: in progress
   - slug: religious-compassion
@@ -72,8 +73,8 @@ papers:
     short_title: Religious Compassion
     program: justice
     list: history-justice
-    question: Can reflecting on compassion soften support for exclusionary policies?
-    summary: A preregistered experiment tests whether reflecting on teachings of mercy, rather than secular civic values, reduces support for hardline immigration and humanitarian policies.
+    question: Can reflecting on religious teachings change attitudes toward exclusionary policies?
+    summary: Religious reflection and exclusionary policies
     status: in progress
   - slug: belief-elicitation
     file: belief-elicitation-methods.md
@@ -81,18 +82,18 @@ papers:
     short_title: Belief Elicitation
     program: truth
     list: beliefs-behavior
-    question: Which belief-elicitation methods work best with online participants?
-    summary: A comparison of three widely used methods, incentivized and unincentivized, that makes their cognitive costs and accuracy directly observable.
+    question: Does paying people for accurate answers improve how we measure their beliefs online?
+    summary: The accuracy and effort of measuring beliefs
     with: Daniel Banko and Valeria Burdea
     status: revise and resubmit
   - slug: veracity-judgments
     file: political-lie-detection.md
     title: Veracity Judgments and the Limits of Partisan Bias
-    short_title: Veracity Judgments
+    short_title: "Limits of Partisan Bias"
     program: truth
     list: beliefs-behavior
-    question: Can citizens tell political truth from political lies?
-    summary: "Respondents judge real fact-checked statements under randomized source cues. Aggregate judgments track the truth; partisan attribution increases polarization but does not eliminate responsiveness to the facts."
+    question: How does knowing who made a political claim affect our ability to judge whether it is true?
+    summary: Partisanship and judgments of truth
     status: revise and resubmit
   - slug: partisan-bias-second-order
     file: partisan-bias-second-order.md
@@ -100,18 +101,18 @@ papers:
     short_title: Second Order Beliefs
     program: truth
     list: beliefs-behavior
-    question: How do partisans judge what others know?
-    summary: In-group partisans are seen as more knowledgeable than out-group partisans, a gap driven mainly by feelings toward each party rather than by party-specific knowledge.
+    question: Do people think those who share their politics know more than those who disagree?
+    summary: Partisan bias in judging others’ knowledge
     with: Valeria Burdea and William Minozzi
-    status: in progress
+    status: "working paper"
   - slug: party-norms-prevail
     file: party-norms-prevail.md
-    title: Party Norms Prevail
+    title: "Party Norms Prevail: Instrumental Voting and Resistance to Crossover Voting"
     short_title: Party Norms Prevail
     program: power
     list: beliefs-behavior
-    question: Why do so few partisans cross over to vote in the other party’s primary?
-    summary: Two preregistered studies find that instrumental logic explains much of crossover voting, but internalized norms that crossing party lines is inappropriate suppress it.
+    question: Why do voters resist voting in another party’s primary, even when it might help them?
+    summary: Party loyalty and strategic voting
     with: Yul Min Park
     status: under review
   - slug: voting-as-fighting
@@ -120,24 +121,25 @@ papers:
     program: power
     list: beliefs-behavior
     question: What if voting is less like choosing and more like fighting?
-    summary: An account in which people represent elections as ordinary contests, tying effort, visible participation, momentum, and strategic-voting failures to institutions and representation.
+    summary: Elections as contests rather than choices
     with: Jonathan Bendor
-    status: in progress
+    status: "working paper"
   - slug: beyond-equilibrium
     file: beyond-equilibrium.md
-    title: "Beyond Equilibrium: Computational Theory and the Characterization of Political Systems"
-    short_title: Beyond Equilibrium
+    title: Computation and the Dynamics of Political Systems
+    short_title: Computation and the Dynamics of Political Systems
     program: power
     list: modeling-politics
-    question: What do we learn by modeling political behavior as adaptation rather than equilibrium?
-    status: in progress
+    question: What can computation teach us about how political systems change over time?
+    summary: Computation and the dynamics of political systems
+    status: "working paper"
   - slug: asymmetric-partisan-perceptions
     file: asymmetric-partisan-perceptions.md
     title: "Asymmetric Partisan Perceptions: Information, Affect, and the Influence of Partisanship on Perceptions of Parties"
     short_title: Asymmetric Perceptions
     program: power
     list: beliefs-behavior
-    question: How do partisans see the same political world through very different lenses?
-    summary: ANES analysis of how information and partisan affect shape perceptions of the two parties’ positions.
+    question: Why does partisanship shape how voters see the other party more than their own?
+    summary: Partisan perceptions of party positions
     with: Matthew Tarpey
-    status: in progress
+    status: "working paper"

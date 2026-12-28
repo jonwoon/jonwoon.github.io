@@ -98,6 +98,83 @@ function renderInventory() {
   });
 }
 
+function plainBlock(paper) {
+  const plain = paper.plain || {};
+  const question = paper.kind === "published" ? `<h3>Reader question</h3>${field("Question", "question", plain.question || "")}` : "";
+  return `${question}
+    <h3>Plain language</h3>
+    ${field("About heading", "about_heading", plain.about_heading || "")}
+    ${area("About, one paragraph per block", "about", paragraphsText(plain.about))}
+    ${field("Results heading", "results_heading", plain.results_heading || "")}
+    ${area("Results", "results", paragraphsText(plain.results))}
+    ${field("Conducted heading", "conducted_heading", plain.conducted_heading || "")}
+    ${area(conductedLabel(plain.conducted), "conducted", conductedText(plain.conducted))}
+    ${area("Conducted note", "conducted_note", plain.conducted_note || "")}
+    ${field("Figure reference", "figure", plain.figure || "")}
+    ${area("Related papers, one slug per line", "related", (plain.related || []).join("\n"))}
+    ${area("Epigraph", "epigraph", plain.epigraph || "")}
+    ${field("Epigraph source", "epigraph_source", plain.epigraph_source || "")}
+    ${area("Try it", "try_it", plain.try_it || "")}`;
+}
+
+function paragraphsText(value) {
+  if (Array.isArray(value)) return value.join("\n\n");
+  return value || "";
+}
+
+function conductedLabel(conducted) {
+  return conducted && conducted[0] && typeof conducted[0] === "object"
+    ? "Conducted steps, one per line as Title | text"
+    : "Conducted, one paragraph per block";
+}
+
+function conductedText(conducted) {
+  if (!conducted || !conducted.length) return "";
+  if (typeof conducted[0] === "object") return conducted.map((step) => `${step.title || ""} | ${step.text || ""}`).join("\n");
+  return conducted.join("\n\n");
+}
+
+function plainPayload(data, paper) {
+  const current = paper.plain || {};
+  const payload = {
+    epigraph: data.epigraph,
+    epigraph_source: data.epigraph_source,
+    about_heading: data.about_heading,
+    results_heading: data.results_heading,
+    conducted_heading: data.conducted_heading,
+    about: splitBlocks(data.about),
+    results: parseResults(data.results, current.results),
+    conducted: parseConducted(data.conducted, current.conducted),
+    conducted_note: data.conducted_note,
+    figure: data.figure,
+    related: (data.related || "").split(/[\n,]/).map((item) => item.trim()).filter(Boolean),
+    try_it: data.try_it
+  };
+  if (paper.kind === "published") payload.question = data.question;
+  return payload;
+}
+
+function splitBlocks(value) {
+  return (value || "").split(/\n\s*\n/).map((item) => item.trim()).filter(Boolean);
+}
+
+function parseResults(value, current) {
+  const parts = splitBlocks(value);
+  if (Array.isArray(current) || parts.length > 1) return parts;
+  return parts[0] || "";
+}
+
+function parseConducted(value, current) {
+  if (current && current[0] && typeof current[0] === "object") {
+    return (value || "").split("\n").map((line) => line.trim()).filter(Boolean).map((line) => {
+      const pipe = line.indexOf("|");
+      if (pipe === -1) return { title: line, text: "" };
+      return { title: line.slice(0, pipe).trim(), text: line.slice(pipe + 1).trim() };
+    });
+  }
+  return splitBlocks(value);
+}
+
 function paperForm(paper) {
   const programs = Object.entries(state.data.programs).map(([id, title]) => `<option value="${id}" ${paper.program === id ? "selected" : ""}>${title}</option>`).join("");
   if (paper.kind === "published") {
@@ -115,17 +192,17 @@ function paperForm(paper) {
       </div>
       ${field("Tags, comma separated", "tags", (paper.tags || []).join(", "))}
       <label><span><input type="checkbox" name="inferred" ${paper.inferred ? "checked" : ""}> Program still needs confirmation</span></label>
+      ${plainBlock(paper)}
       <div class="actions"><button class="save" type="submit">Save paper</button></div>
     </form>`;
   }
-  const plain = paper.plain || {};
   return `<form class="panel" id="paper-form">
     <h2>${escapeHtml(paper.title)}</h2>
     <p class="note">${escapeHtml(paper.slug)}${paper.file ? " · " + escapeHtml(paper.file) : " · no manuscript file yet"}</p>
     ${field("Title", "title", paper.title)}
     ${field("Short title", "short_title", paper.short_title)}
     ${field("Question", "question", paper.question)}
-    ${area("Summary", "summary", paper.summary)}
+    ${area("Short summary", "summary", paper.summary)}
     ${field("With", "with", paper.with)}
     <div class="row">
       <label><span>Status</span><input name="status" value="${escapeAttr(paper.status)}"></label>
@@ -134,13 +211,7 @@ function paperForm(paper) {
     ${area("Abstract", "abstract", paper.abstract)}
     ${field("PDF path", "pdf", paper.pdf)}
     <label><span><input type="checkbox" name="pdf_public" ${paper.pdf_public ? "checked" : ""}> PDF may be public</span></label>
-    <h3>Plain language</h3>
-    ${area("Epigraph", "epigraph", plain.epigraph || "")}
-    ${field("Epigraph source", "epigraph_source", plain.epigraph_source || "")}
-    ${area("About, one paragraph per line", "about", (plain.about || []).join("\n\n"))}
-    ${area("Results", "results", plain.results || "")}
-    ${area("Conducted note", "conducted_note", plain.conducted_note || "")}
-    ${area("Try it", "try_it", plain.try_it || "")}
+    ${plainBlock(paper)}
     <div class="actions"><button class="save" type="submit">Save paper</button></div>
   </form>`;
 }
@@ -165,7 +236,8 @@ function bindPaperForm() {
         program: data.program,
         secondary: data.secondary,
         tags: data.tags.split(",").map((item) => item.trim()).filter(Boolean),
-        inferred: form.inferred.checked
+        inferred: form.inferred.checked,
+        plain: plainPayload(data, paper)
       };
       url = `/api/published/${encodeURIComponent(paper.key)}`;
     } else {
@@ -180,15 +252,7 @@ function bindPaperForm() {
         abstract: data.abstract,
         pdf: data.pdf,
         pdf_public: form.pdf_public.checked,
-        plain: {
-          epigraph: data.epigraph,
-          epigraph_source: data.epigraph_source,
-          about: data.about.split(/\n\s*\n/).map((item) => item.trim()).filter(Boolean),
-          results: data.results,
-          conducted: (paper.plain && paper.plain.conducted) || [],
-          conducted_note: data.conducted_note,
-          try_it: data.try_it
-        }
+        plain: plainPayload(data, paper)
       };
       url = `/api/working/${encodeURIComponent(paper.slug)}`;
     }
@@ -229,7 +293,7 @@ function pageForm(name, page) {
     return `<form class="panel" id="page-form">${area("Lede", "lede", page.lede)}<div class="actions"><button class="save" type="submit">Save page</button></div></form>`;
   }
   if (name === "publications") {
-    return `<form class="panel" id="page-form">${area("Lede HTML", "lede_html", page.lede_html)}<div class="actions"><button class="save" type="submit">Save page</button></div></form>`;
+    return `<div class="panel"><p class="note">The publications page has no lede. The title links are Explore my research themes and See my work in progress.</p></div>`;
   }
   if (name === "working") {
     return `<form class="panel" id="page-form">${area("Lede", "lede", page.lede)}${area("Why this direction, one paragraph per line", "why", page.why.join("\n\n"))}${area("Where it's going, one paragraph per line", "going", page.going.join("\n\n"))}<div class="actions"><button class="save" type="submit">Save page</button></div></form>`;

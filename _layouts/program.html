@@ -47,7 +47,7 @@ layout: default
   <div class="all-papers">
     <details class="qa">
       <summary>
-        <h2>All papers in this program</h2>
+        <h2>All papers in this theme</h2>
         <span class="mk" aria-hidden="true">+</span>
       </summary>
       <ul style="margin:0;padding:12px 0 10px;list-style:none">
@@ -60,7 +60,7 @@ layout: default
       </ul>
     </details>
   </div>
-  <nav class="program-nav" aria-label="Research programs">
+  <nav class="program-nav" aria-label="Research themes">
     {% for other in site.data.program_pages %}
     <a href="{{ other.url | relative_url }}"{% if other.id == program.id %} aria-current="page"{% endif %}>{{ other.title }}</a>
     {% endfor %}

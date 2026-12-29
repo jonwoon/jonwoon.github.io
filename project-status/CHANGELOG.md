@@ -722,3 +722,37 @@
 - Material changes:
   - Jonathan confirmed the Publications description “Published papers by Jonathan Woon.”
   - Jonathan confirmed the bio portrait as the Open Graph and Twitter preview image.
+
+## 2026-12-28T18:16:20-05:00 — Record the live December site publish and keep december for Interactives testing.
+
+- Previous version: [2026-12-28T181620-0500-status.md](history/2026-12-28T181620-0500-status.md)
+- Previous SHA-256: `727840e84b607b8de7546bba586448410406371aea051e39a436e818433dd155`
+- Current SHA-256: `3bd6fa505066096335ff5414098e43ad4723530b25bba93a5a7f7f15898cff3b`
+- Material changes:
+  - The December site is live at https://jonwoon.github.io/ from master 492861b.
+  - december remains at f25dd4a for Interactives testing.
+  - The Pages deploy now uses Ruby 3.2.11 after the first live deploy failed on Ruby 3.2.2.
+  - Interactives stay unpublished, and remaining owner work is otherwise unchanged.
+
+## 2026-12-28T18:51:18-05:00 — Record the local mobile-only layout fixes and keep desktop unchanged.
+
+- Previous version: [2026-12-28T185118-0500-status.md](history/2026-12-28T185118-0500-status.md)
+- Previous SHA-256: `3bd6fa505066096335ff5414098e43ad4723530b25bba93a5a7f7f15898cff3b`
+- Current SHA-256: `dda9617347adaf0675b8b939e1b4fd40fa8f391abf9f885b7595f15d40aeefab`
+- Material changes:
+  - Phone homepage keeps three narrow doors side by side, with visible captions and no oversized portrait.
+  - Phone Research groups each umbrella heading with its two program cards; desktop keeps the two-column grid.
+  - Wide paper figures scroll inside the figure on phone so the right-side results stay reachable.
+  - Phone Bio, Leadership, heading gaps, and menu targets were tightened; desktop at 1280px was checked and left as it was.
+  - The mobile fixes are local and uncommitted; live remains master 492861b.
+
+## 2026-12-28T19:06:34-05:00 — Record the theme labels, research-submenu publications, teaching in the top nav, and expanded phone submenus.
+
+- Previous version: [2026-12-28T190634-0500-status.md](history/2026-12-28T190634-0500-status.md)
+- Previous SHA-256: `dda9617347adaf0675b8b939e1b4fd40fa8f391abf9f885b7595f15d40aeefab`
+- Current SHA-256: `1e1700059b58695833427fc23e41457aeb65753712daed7d06201b7fdc47884e`
+- Material changes:
+  - Publications now says Group by theme, and theme pages say All papers in this theme.
+  - Top nav is bio, research, teaching, writing, ..., cv. Publications moved into the research submenu. Leadership remains under the more menu.
+  - On phone, opening Menu shows the research submenu and the more submenu already expanded.
+  - These changes are local and uncommitted; live remains master 492861b.

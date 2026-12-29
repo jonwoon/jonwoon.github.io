@@ -77,6 +77,13 @@ h1.home-title{font-size:44px;text-wrap:balance}
 .facts dd{margin:0 0 6px;color:var(--body);line-height:1.45}
 
 .areas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px;row-gap:20px}
+.area{display:contents}
+.area:nth-child(1) .area-label{grid-column:1;grid-row:1}
+.area:nth-child(2) .area-label{grid-column:2;grid-row:1}
+.area:nth-child(1) .pcard:nth-child(2){grid-column:1;grid-row:2}
+.area:nth-child(2) .pcard:nth-child(2){grid-column:2;grid-row:2}
+.area:nth-child(1) .pcard:nth-child(3){grid-column:1;grid-row:3}
+.area:nth-child(2) .pcard:nth-child(3){grid-column:2;grid-row:3}
 .area-label{font-size:14.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);padding-bottom:2px}
 .pcard{display:flex;flex-direction:column;gap:8px;padding:14px 18px 16px;background:var(--white);border:1px solid var(--rule);color:inherit}
 .pcard:hover,.pcard:focus-visible{border-color:var(--deep);box-shadow:inset 0 0 0 1px var(--deep);background:var(--tint);text-decoration:none}
@@ -351,31 +358,47 @@ a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{
 
 @media (max-width:860px){
   .top-inner,.wrap,.foot-inner,.band-inner,.program-main,.paper-main{padding-left:24px;padding-right:24px}
-  .menu-btn{display:block}
-  .nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--deep);padding:16px 24px 20px;flex-direction:column;align-items:flex-start;gap:14px}
+  .menu-btn{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:8px 4px}
+  .nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--deep);padding:8px 16px 16px;flex-direction:column;align-items:stretch;gap:0}
   .nav.is-open{display:flex}
-  .more-menu{position:static;padding:8px 0 0 12px;display:none}
-  .more.is-open .more-menu{display:flex}
+  .nav a,.more-btn{display:flex;align-items:center;width:100%;min-height:44px;padding:10px 8px}
+  .more{width:100%}
+  .more-btn{justify-content:flex-start}
+  .more-menu{position:static;padding:0 0 4px 12px;display:flex;min-width:0}
   .research-menu .more-menu{display:flex}
-  .home-grid,.title-row,.bio-grid,.areas,.cards,.shelf,.xgrid,.two-col,.teaching-cols,.fig-panels,.fig-repair-inputs{grid-template-columns:1fr}
+  .more-menu a{min-height:44px;padding:10px 8px}
+  .home-grid,.title-row,.bio-grid,.cards,.shelf,.xgrid,.two-col,.teaching-cols,.fig-panels,.fig-repair-inputs{grid-template-columns:1fr}
+  .title-row{gap:12px}
+  .home-grid{gap:14px}
+  .home-copy{gap:16px}
+  .areas{display:flex;flex-direction:column;gap:28px}
+  .area{display:flex;flex-direction:column;gap:12px}
+  .area .area-label,.area .pcard{grid-column:auto;grid-row:auto}
+  .bio-grid{gap:24px}
+  .bio-side{display:contents}
+  .bio-grid img{order:1;width:200px;max-width:min(200px,100%);margin:0 auto}
+  .bio-copy{order:2}
+  .facts{order:3}
   .fig-repair-join{width:2px;height:28px;border:0;background:#91a5ba}
   .fig-repair-join::after{display:none}
   .fig-repair-arrow{margin-top:0}
-  .fig{overflow-x:auto}
-  .fig > .fig-svg{width:640px;max-width:none}
-  .fig-panels .fig-svg{width:100%;max-width:100%}
+  .fig{overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;max-width:100%}
+  .fig > .fig-svg{width:max(100%,640px);max-width:none}
+  .fig-panels .fig-svg{width:100%;max-width:100%;min-width:0}
   .fig-pair{grid-template-columns:64px minmax(0,1fr) 52px}
-  .doors{grid-template-columns:1fr;height:auto}
-  .door img{min-height:420px;height:420px}
+  .doors{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;height:auto}
+  .door{height:auto;overflow:visible}
+  .door img{min-height:0;height:auto;aspect-ratio:2/3.15;object-fit:cover}
   .door-bio img{object-position:50% 16%}
   .door-research img{object-position:50% 36%}
   .door-writing img{object-position:50% 46%}
   .door .ov{display:none}
-  .door-caption{display:block}
+  .door-caption{display:block;margin-top:6px;font-size:14px;line-height:1.25;text-align:center}
   .bird-card,.interactive-shell,.interactive-gallery{grid-template-columns:1fr}
   .bird-art,.bird-copy{height:auto}
-  .bird-art{min-height:280px;border-right:0;border-bottom:1px solid #d8d3c6;padding:16px 16px 16px}
-  .bird-figure{min-height:180px}
+  .bird-art{min-height:0;border-right:0;border-bottom:1px solid #d8d3c6;padding:16px 16px 12px}
+  .bird-figure{min-height:0;max-height:220px}
+  .bird-art img{max-height:220px;width:auto}
   .bird-copy{padding:18px 16px 16px}
   .bird-kicker{min-height:2.6em}
   .bird-copy h2{font-size:26px}
@@ -387,7 +410,7 @@ a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{
   .leadership-after .lede{text-wrap:wrap}
   .bird-nav-browse{flex-wrap:wrap}
   .bird-nav select{font-size:17px}
-  .wrap{padding-top:28px}
+  .wrap{padding-top:20px}
   h1.home-title{font-size:36px}
   h1.page-title,.program-name{font-size:34px}
   .program-question{font-size:21px}

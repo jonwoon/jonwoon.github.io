@@ -13,7 +13,7 @@ title_links:
 <div data-pubs>
   <div class="tools">
     <button type="button" class="text-btn" data-sort>Sort oldest first</button>
-    <button type="button" class="text-btn" data-group>Group by program</button>
+    <button type="button" class="text-btn" data-group>Group by theme</button>
   </div>
   <div class="filters" data-filters hidden>
     <button type="button" data-program="" aria-pressed="true">All</button>

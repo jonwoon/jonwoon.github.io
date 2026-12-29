@@ -1,34 +1,42 @@
 # Jonathan Woon site redesign
 
-Last updated: 2026-12-28. Evidence cutoff: local branch `december` in `/Users/WOON/Projects/jonwoon.github.io`, commit `3f89b5d`, plus the uncommitted favicon, footer, page metadata, OSF icon, and unpublished Interactives pages. Preview is at http://127.0.0.1:4000. The local editor is at http://127.0.0.1:4001. `december` has no upstream, and nothing from `redesign` or `december` has been pushed. The live site is unchanged.
+Last updated: 2026-12-28. Evidence cutoff: live site https://jonwoon.github.io/, `master` `492861b`, `december` `f25dd4a`, and `gh-pages` `5873ba9` deployed from `master` `492861b`. Local preview is at http://127.0.0.1:4000. The local editor is at http://127.0.0.1:4001. Working tree is on `december`, with uncommitted mobile layout fixes plus the later nav, theme-label, and mobile-submenu changes. Unused Wren images remain untracked.
 
 ## Summary
 
-The December 2026 design is the local site. October records remain the content source. The paper-page dates, APSR citations, renamed PDFs, and working-paper connected-work lists are committed as `3f89b5d`. Uncommitted work adds the supplied favicon files, puts Scholar, ORCID, OSF, and LinkedIn in the footer as icons while leaving the email address as text, implements page titles, descriptions, canonical URLs, and Open Graph tags from existing copy, and takes Interactives off the nav and the public site until those pages are ready. Jonathan confirmed on 2026-12-28 that all six public drafts stay public. Paper pages show a serif author byline, one reading column, a subdued Research / program breadcrumb, and curated connected work. Every published paper shows its 2026-12-28 reader question. The question is italic and 26px, in the lighter blue used before. The live GitHub Pages site still deploys from `master` only.
+The December 2026 design is the live public site. October records remain the content source. On 2026-12-28 Jonathan asked to publish. `december` was pushed, merged into `master`, and deployed. The merge kept the December CV page. The first deploy failed because GitHub’s current runner no longer offers Ruby 3.2.2; the workflow now uses Ruby 3.2.11. Interactives stay off the nav and the public site. `december` remains in place for Interactives testing and for the current mobile work.
+
+Later on 2026-12-28 Jonathan asked for mobile-only fixes and for the desktop layout to stay as it is. Those fixes are in the local preview. They are not committed and not live. On phone, the homepage keeps three narrow doors side by side, Research groups each umbrella with its two theme cards, and the bill-sponsorship and presidential-primaries figures scroll inside the figure so the right-side results stay reachable. Desktop at 1280px still shows the two-column homepage, hover door labels, the original Research grid, the Bio two-column layout, side-by-side Leadership panels, and full-width paper figures.
+
+Still later on 2026-12-28 Jonathan asked to call the four research areas themes, to put publications in the research submenu, to put teaching in the top nav, and to expand phone submenus by default. The local preview now reads bio, research, teaching, writing, ···, cv. Publications is in the research submenu with thematic overview and work in progress. Leadership remains under ···. Publications uses “Group by theme.” Theme pages say “All papers in this theme.” On phone, opening Menu shows the research submenu and the ··· submenu already expanded.
 
 ## Objective
 
-Rebuild the public site in the December design, fill it with the settled October, CV, and revised copy, and leave a clear list of remaining owner work. Publish only when Jonathan asks.
+Keep the public December site current, finish the remaining owner work, and use `december` for Interactives testing until those pages are ready. Review the local mobile, nav, and theme-label changes before any commit or live publish.
 
 ## Current phase
 
-A local December preview is in place on `december`. The filled site through `3f89b5d` is committed. The favicon, footer, page metadata, OSF icon, and unpublished Interactives pages are in the working tree and visible at http://127.0.0.1:4000. The editor runs at http://127.0.0.1:4001.
+The December site is live at https://jonwoon.github.io/. `master` is `492861b`. `december` is `f25dd4a` and is the working branch. Local preview remains at http://127.0.0.1:4000. The editor runs at http://127.0.0.1:4001. The mobile, nav, and theme-label changes exist only in the uncommitted working tree.
 
 ## Confirmed
 
 Repository:
 
 - `redesign` is frozen at `3719190`.
-- `december` is the working branch. The December rebuild is `63a7a24`. The type scale is `4a55181`. The page tweaks are `82ca431`. The local editor is `8b0c755`. The filled December site is `0a4e672`. Leadership, Interactives, the later Bio updates, and the December 2026 working-paper PDFs are `837524c`. The later Leadership, Research, Work in progress, and Teaching reviews are `8417a15`. The working-paper records, paper pages, and later page reviews are `4affaa8`. The paper-page dates, citations, renamed PDFs, and connected-work lists are `3f89b5d`.
-- Do not push, merge, or edit the live site until Jonathan asks.
+- `master` is the live branch at `492861b`. It contains the December site merge `bf59a48` and the Ruby 3.2.11 deploy fix.
+- `december` is the working branch at `f25dd4a`. It tracks `origin/december` and is kept for Interactives testing. The favicon, footer icons, page metadata, and unpublished Interactives pages are `9d722ba`. The paper-page dates, citations, renamed PDFs, and connected-work lists are `3f89b5d`.
+- `gh-pages` is `5873ba9`, deployed from `master` `492861b` on 2026-12-28.
+- Live deploys still come from `master` only. Do not delete `december`. Do not force-push.
+- The Pages deploy workflow uses Ruby 3.2.11. Ruby 3.2.2 is no longer available on the current GitHub runner.
 - October data stays canonical. December pages are generated from it. There is no separate `_papers` collection.
 - Publication metadata, scholarly abstracts, and DOIs stay as recorded. Program assignments in `_data/publications.yml` include the three later reassignments. Published PDF paths come from the Writing Corpus.
+- Jonathan asked on 2026-12-28 that mobile fixes leave the desktop layout unchanged. Publications layout and sorting, Work in Progress organization, Writing and Teaching content layouts, body typography and line spacing, and paper-page content hierarchy were left alone.
 
 Design:
 
-- Sticky navy top bar. Nav: bio, research, publications, writing, ···, cv. CV stays at the right.
-- Research opens a submenu like the ··· menu. The items are thematic overview, which goes to `/research/`, then work in progress, which goes to `/work-in-progress/`. The labels are lowercase, like the rest of the nav. The research label itself still goes to `/research/`. On desktop the submenu opens on hover or keyboard focus. On phone it stays open under research when the menu is open.
-- The ··· menu holds teaching and leadership. If `nav.more` is empty, the ··· control is omitted.
+- Sticky navy top bar. Nav: bio, research, teaching, writing, ···, cv. CV stays at the right.
+- Research opens a submenu like the ··· menu. The items are thematic overview, which goes to `/research/`, then work in progress, which goes to `/work-in-progress/`, then publications, which goes to `/publications/`. The labels are lowercase, like the rest of the nav. The research label itself still goes to `/research/`. Research is the current nav item on research, work-in-progress, publications, and paper pages. On desktop the submenu opens on hover or keyboard focus. On phone it stays open under research when the menu is open.
+- Teaching is a top-level nav item. The ··· menu holds leadership. If `nav.more` is empty, the ··· control is omitted. On phone the ··· submenu is expanded when the menu opens.
 - Interactives are off the nav and unpublished. `/interactives/`, `/interactives/candidate-competition/`, `/interactives/spatial-voting/`, and `/explore/` return the 404 page. The source files remain in the repo for later work.
 - The footer keeps `woon@pitt.edu` as text. Scholar, ORCID, OSF, and LinkedIn use the old al-folio icons. OSF is `https://osf.io/hbyxj/`, from `osf_id` in `_config.yml`. LinkedIn is `https://www.linkedin.com/in/jonathan-woon-pitt`.
 - The supplied favicon files are in use: 48×48 PNG, 150×150 PNG, 180×180 apple-touch icon, and a 48×48 `favicon.ico` made from the 48×48 PNG.
@@ -36,8 +44,9 @@ Design:
 - Jonathan confirmed on 2026-12-28 that the Publications description is “Published papers by Jonathan Woon,” and that Open Graph and Twitter tags use the bio portrait as the preview image.
 - CV opens the October 2026 PDF in a new tab.
 - Source Serif 4 and IBM Plex Mono are self-hosted.
-- Phone layout is one column, captioned door photos, and a single menu button.
+- Phone layout is one column, captioned door photos, and a single menu button. The local mobile fixes keep that structure. Menu items are 44px tall. The breakpoint remains 860px, so 320px, 390px, and 768px all use the phone layout.
 - Desktop homepage doors keep the hover labels. Jonathan does not want persistent captions on those banners.
+- On phone, the homepage keeps the portrait, research illustration, and wren as three narrow vertical images side by side. Captions sit under the images and stay visible without hovering. The portrait no longer uses the desktop minimum height. The gap between the introductory copy and the images is tighter.
 - Jonathan accepted the larger type scale on 2026-12-20. Nav 16.5px, name 24px, home headline 44px, page titles 42px, body and ledes 20.5px, card titles 22px, card text 17px, footer and mono labels 15px. Layout width stays 1120px.
 - Publications and work in progress use list rows on the page background. Each list is bounded by a rule above the first row and a rule below every row. Row color changes only on hover or keyboard focus. Publications show the year, journal, title, and authors on every row. The journal column shows only the journal. Work in progress shows a medium-weight title, weight 500, and a short topic description, with no draft date. Category headings are semibold, weight 600. Coauthors come first in that description so they stay visible. Descriptions are 16px and muted. They stay on one line at ordinary desktop widths when space permits, and wrap on narrow screens rather than using an ellipsis. Each row keeps extra space between the description and the Abstract or PDF links. Phone stacks each row.
 - Work-in-progress links are Abstract, then PDF when a public draft exists. Abstract leaves the short description and coauthors visible and places the full abstract below the row. Papers without an abstract have no Abstract control. Voting as Fighting now has an abstract and an Abstract control. More is gone.
@@ -45,12 +54,13 @@ Design:
 - On Publications, Explore my research themes and See my work in progress sit under the page title, in the same place as the Work in progress title links. The Publications page has no lede and no Google Scholar link in the header. Scholar remains in the footer.
 - Work in progress groups the projects into three expandable sections: History, inequality, and justice; Beliefs and behavior; and Modeling politics. History, inequality, and justice starts open. Beliefs and behavior and Modeling politics start closed. Each section heading uses plus when closed and minus when open.
 - Why this direction and Where it’s going have no rule above them. There is extra space between the work-in-progress list and those sections. Consecutive paragraphs in those sections have extra space between them.
-- Publications sort and group controls sit closer under the title links. They still have space below them and between wrapped lines. Group by program keeps the same list rows, including a filtered program view. Phone stays one column.
+- Publications sort and group controls sit closer under the title links. They still have space below them and between wrapped lines. Group by theme keeps the same list rows, including a filtered theme view. Phone stays one column.
 - On pages shorter than the window, leftover space is split 1 part above the content and 2 parts below. Long pages keep the usual top padding.
 - Paper figures are native HTML/SVG. Reference PNGs were used as visual specifications, not published as images.
+- On phone, wide paper figures keep a readable width and scroll inside the figure. The bill-sponsorship and presidential-primaries figures use that treatment. Awareness and Fairness, Women Don’t Run, Veracity Judgments, and Path-Independent Justice scale to the column. At 768px the primaries figure fits without scrolling.
 - Program pages show the organizing question across the full width above the essay and papers, then the take, then a rule, then the essay and papers.
 - Program pages label the sidebar “Papers discussed,” link numbered citation superscripts to the matching papers, and end with navigation among the four programs.
-- On program pages, the sidebar and All papers in this program put the year first, then the journal. The sidebar venue starts on its own line under the title. Working papers show `year · working paper`. All 13 working papers now have a manuscript date. All papers in this program lists undated working papers first, then dated working papers, then published papers. Within each group, dated papers stay newest first, and undated papers are alphabetical by title. Status labels such as Revise and resubmit stay off those program lists. Paper pages still use the fuller status line.
+- On theme pages, the sidebar and All papers in this theme put the year first, then the journal. The sidebar venue starts on its own line under the title. Working papers show `year · working paper`. All 13 working papers now have a manuscript date. All papers in this theme lists undated working papers first, then dated working papers, then published papers. Within each group, dated papers stay newest first, and undated papers are alphabetical by title. Status labels such as Revise and resubmit stay off those theme lists. Paper pages still use the fuller status line.
 - Program essay citation superscripts join multiple numbers with commas and no extra space, as in `1,2,3`.
 - On desktop, the paper header and question match the navigation content width. The abstract and body stay in the 820px reading column, including when the paper sections are closed. Pull quotes and connected work are 80% of that column, shifted right, with quote text and connected titles left-aligned. Phone drops those extra indents. The theme link above the title is a subdued breadcrumb, “Research / {program}.” The author byline is a serif line under the title, in the recorded order, including Jonathan on solo papers. Published papers use the BibTeX author order. Working papers use the `authors` list in the manuscript front matter when it is present; otherwise the byline is Jonathan Woon followed by the `with` names. Belief Elicitation records Daniel Banko, Valeria Burdea, and Jonathan Woon, in last-name order. Authors are not mixed into the mono PDF, publisher, and Cite links. Cite uses APSR author-date form: the first author is inverted, then the year, the title in quotation marks, and the journal or “Unpublished manuscript” with the manuscript date.
 - A paper page shows one reader question under the byline. It is italic, 26px, regular weight, and blue, the same size as “What is this study about?” PDF, publisher, and Cite sit at the right of the year and journal. Cite expands the citation below and offers a copy icon. “More from {program}” is smaller, muted, and flush right, and it appears only when the page has no connected papers. Working papers use the question in `_data/working.yml`. All 29 published papers use the 2026-12-28 question in `_data/paper_pages.yml`. The first sentence of a scholarly abstract is not used as a question.
@@ -63,11 +73,15 @@ Design:
 - The December site loads Google Analytics `G-4VSWFSSTB4` on pages that use the shared layout, including the 404 page.
 - The teaching page has one rule above the undergraduate and graduate course lists, with the usual block spacing under that rule. On desktop the undergraduate column is wider so each capstone title fits on one line. Phone still stacks the two lists.
 - The Writing page names The Reflective Wren and labels the essay shelf “Selected essays.”
-- Leadership is an illustrated-book spread for Leadership, Bird by Bird: observation on the left, reflection on the right, stacked on phone. The page keeps the standard site background. The book spread is `#FAF7ED`, with a subtle `#D8D3C6` outer border, no shadows, and no rounded corners. A `#D8D3C6` divider separates the two sides. Bird illustrations are `#485647`. Reflection text is `#302F29`. Secondary text is `#66705E`. The page title is italic. The first introduction paragraph sits under the title at full width. The last two introduction paragraphs sit in a pale sage invitation box, `#E8EBE3`, at 64% of the content width on desktop, with 28px padding. Phone uses the full content width, 24px padding, and natural wrapping. Invitation text is 17.5px serif, slightly smaller than the 19.5px reflections, centered, with balanced wrapping on desktop. The first invitation line reads “I sometimes expand on these ideas at The Reflective Wren,” with The Reflective Wren italicized and linked to `/writing/`. The invitation to correspond links to mailto:woon@pitt.edu. Each spread kicker uses the Mixam form, such as “No. 001 — Red-tailed Hawk,” and sits at the upper right of the reflection side. The scientific name and natural-history note sit under the illustration. The scientific name is italic. Illustrations keep the Mixam pocket sizes. The reflection title is left-aligned with the note, with no decorative rule, and sits in the same place on every card. The note sits directly under the title, without a reserved blank line. Notes are 19.5px. Desktop panels are 348px tall. Sequential reading uses unboxed chevrons flanking a `1 / 52` counter, with no cream backgrounds or borders. The browse row sits close under that counter. Browsing uses an understated “Browse” text control with the caret on the left; the closed label stays “Browse” after a card is chosen. Random uses a shuffle symbol. Dropdown titles include the bird’s common name in parentheses, as in “1. What’s your why? (Red-tailed Hawk).” Left and right arrow keys still change reflections. Changing the URL fragment, including from `#1` to `#51`, updates the card without a reload. Dropdown titles restore the missing spaces from imported line breaks, as in “Email is my love language.” The Leadership page does not show an attribution or a flipbook link. The original flipbook remains at `/wren-and-reflection/`.
+- Leadership is an illustrated-book spread for Leadership, Bird by Bird: observation on the left, reflection on the right, stacked on phone. The page keeps the standard site background. The book spread is `#FAF7ED`, with a subtle `#D8D3C6` outer border, no shadows, and no rounded corners. A `#D8D3C6` divider separates the two sides. Bird illustrations are `#485647`. Reflection text is `#302F29`. Secondary text is `#66705E`. The page title is italic. The first introduction paragraph sits under the title at full width. The last two introduction paragraphs sit in a pale sage invitation box, `#E8EBE3`, at 64% of the content width on desktop, with 28px padding. Phone uses the full content width, 24px padding, and natural wrapping. Invitation text is 17.5px serif, slightly smaller than the 19.5px reflections, centered, with balanced wrapping on desktop. The first invitation line reads “I sometimes expand on these ideas at The Reflective Wren,” with The Reflective Wren italicized and linked to `/writing/`. The invitation to correspond links to mailto:woon@pitt.edu. Each spread kicker uses the Mixam form, such as “No. 001 — Red-tailed Hawk,” and sits at the upper right of the reflection side. The scientific name and natural-history note sit under the illustration. The scientific name is italic. Illustrations keep the Mixam pocket sizes. The reflection title is left-aligned with the note, with no decorative rule, and sits in the same place on every card. The note sits directly under the title, without a reserved blank line. Notes are 19.5px. Desktop panels are 348px tall. On phone the stacked illustration is capped at 220px tall so the reflection appears sooner. Sequential reading uses unboxed chevrons flanking a `1 / 52` counter, with no cream backgrounds or borders. The browse row sits close under that counter. Browsing uses an understated “Browse” text control with the caret on the left; the closed label stays “Browse” after a card is chosen. Random uses a shuffle symbol. Dropdown titles include the bird’s common name in parentheses, as in “1. What’s your why? (Red-tailed Hawk).” Left and right arrow keys still change reflections. Changing the URL fragment, including from `#1` to `#51`, updates the card without a reload. Dropdown titles restore the missing spaces from imported line breaks, as in “Email is my love language.” The Leadership page does not show an attribution or a flipbook link. The original flipbook remains at `/wren-and-reflection/`.
 - Research uses the four theme cards as the primary way of exploring the work. Each card title has a subtle right-facing arrow. “See what I’m working on now” and “See all publications” sit below the grid in a centered row, with arrows and a 22px gap, and with no middle dot between them. Phone stacks those two links.
+- Desktop Research keeps the two-column layout: Making Decisions Together and Making Sense of Politics on the first row, then Democracy’s Rules beside Truth, Mediated, then Power, Contested beside The Scope of Justice. On phone, each umbrella heading is immediately followed by its two theme cards.
+- User-facing copy on the December pages uses “theme” for the four research areas. Internal YAML keys and filenames still use `program`.
+- On phone, the Bio portrait is 200px wide. The narrative bio comes before Appointments, Education, and Editorial. Desktop keeps the larger portrait with credentials under it.
+- On phone, the gap between a page title and the introductory text is 12px on Research, Bio, Writing, Teaching, and Work in Progress.
 - Interactives is a short gallery plus the existing 1D candidate-competition model and 2D spatial-voting model, restyled to the site. Crossover Voting and NOMINATE are not on the first Interactives page.
 - User-facing apostrophes and quotation marks are curly. YAML, HTML, JavaScript, and Ruby syntax quotes stay straight. Bib titles and abstracts are curled when pages are generated.
-- Homepage doors now use tall images fitted to the door proportions. Phone doors are taller so those images remain readable.
+- Homepage doors now use tall images fitted to the door proportions. Desktop doors keep the 300px minimum height. Phone doors use a 2:3.15 aspect ratio so the three images stay readable side by side.
 
 Content:
 
@@ -119,6 +133,7 @@ Editor:
 - Veracity Judgments still links the October 11, 2026 PDF. Later revision files dated October 26, 2026 exist in Dropbox.
 - Publications links still sit on the author line so each row stays short. Jonathan has not confirmed that publications link placement.
 - Who Sees Racism is “revise and resubmit” in `_data/working.yml` and “under review” in `_wip/social-production-ignorance.md`. The paper page uses the working.yml status. The public draft does not state a review status.
+- The mobile, nav, and theme-label changes are local only. Jonathan has not yet asked to commit or publish them.
 
 ## Remaining owner work
 
@@ -128,16 +143,16 @@ Editor:
 4. Confirm the program for Asymmetric Partisan Perceptions.
 5. Confirm the Work in progress grouping of the 13 projects.
 6. Decide whether program breadcrumbs should keep the area name or drop to Research.
-7. Design the phone layout more fully if the current one-column treatment is not enough.
+7. Review the local mobile, nav, and theme-label changes at http://127.0.0.1:4000, then say whether to commit them on `december` and whether to publish them live.
 8. Confirm the publications link placement.
 9. Review the reader questions now on the paper pages. The Work in progress descriptions were revised on 2026-12-28.
-10. Finish the Interactives pages before making them public again. Decide later whether Crossover Voting or NOMINATE should join that page.
-11. Review the uncommitted favicon, footer, metadata, OSF, and Interactives updates, then say when to commit.
+10. Finish the Interactives pages on `december` before making them public again. Decide later whether Crossover Voting or NOMINATE should join that page.
 
 ## Leave behind
 
 - The October left-rail shell.
-- Publishing from `redesign` or `december`.
+- Publishing from `redesign` or `december`. Live deploys come from `master`.
+- Leaving the public site on the October al-folio design.
 - Replacing `papers.bib` with a new `_papers` collection.
 - Treating the Claude Design artboard as the size of the live browser page.
 - Editing site copy by hand in YAML as the long-term workflow.
@@ -218,7 +233,14 @@ Editor:
 - Keeping the 404 message that promised a redirect to the home page.
 - Keeping the old corpus and working-paper PDF filenames on the local site.
 - Leaving Interactives on the public nav before those pages are ready.
+- Pinning the Pages deploy to Ruby 3.2.2.
 - Omitting OSF from the December footer.
+- Stacking the phone homepage doors as one full-width column.
+- Letting the phone Research page list both umbrella headings before the four theme cards.
+- Keeping publications in the top nav, teaching under ···, or “Group by program” on the Publications page.
+- Leaving phone submenus closed until a tap, including the ··· menu.
+- Clipping the bill-sponsorship and presidential-primaries figures on the right on phone.
+- Changing the desktop layout as part of the mobile fixes.
 
 ## Sources
 

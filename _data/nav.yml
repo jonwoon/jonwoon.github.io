@@ -3,14 +3,12 @@ main:
     url: /bio/
   - label: research
     url: /research/
-  - label: publications
-    url: /publications/
+  - label: teaching
+    url: /teaching/
   - label: writing
     url: /writing/
   - label: cv
     url: /cv/
 more:
-  - label: teaching
-    url: /teaching/
   - label: leadership
     url: /leadership/

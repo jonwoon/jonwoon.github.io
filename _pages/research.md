@@ -14,27 +14,19 @@ links_after: true
 ---
 <div class="areas">
   {% for umbrella in site.data.research.umbrellas %}
+  <section class="area">
     <div class="area-label">{{ umbrella.title }}</div>
-  {% endfor %}
-  {% assign left = site.data.research.umbrellas[0].programs %}
-  {% assign right = site.data.research.umbrellas[1].programs %}
-  {% for i in (0..1) %}
-    {% assign a = left[i] %}
-    {% assign b = right[i] %}
-    {% assign a_slug = '' %}
-    {% assign b_slug = '' %}
-    {% for program in site.data.program_pages %}
-      {% if program.id == a.id %}{% assign a_slug = program.url %}{% endif %}
-      {% if program.id == b.id %}{% assign b_slug = program.url %}{% endif %}
+    {% for program in umbrella.programs %}
+    {% assign slug = '' %}
+    {% for page_program in site.data.program_pages %}
+      {% if page_program.id == program.id %}{% assign slug = page_program.url %}{% endif %}
     {% endfor %}
-    <a class="pcard" href="{{ a_slug | relative_url }}">
-      <h2>{{ a.title }} <span class="pcard-arrow" aria-hidden="true">→</span></h2>
-      <span class="card-q">{{ a.question }}</span>
+    <a class="pcard" href="{{ slug | relative_url }}">
+      <h2>{{ program.title }} <span class="pcard-arrow" aria-hidden="true">→</span></h2>
+      <span class="card-q">{{ program.question }}</span>
     </a>
-    <a class="pcard" href="{{ b_slug | relative_url }}">
-      <h2>{{ b.title }} <span class="pcard-arrow" aria-hidden="true">→</span></h2>
-      <span class="card-q">{{ b.question }}</span>
-    </a>
+    {% endfor %}
+  </section>
   {% endfor %}
 </div>
 {% if page.links %}

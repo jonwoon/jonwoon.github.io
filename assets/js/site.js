@@ -8,11 +8,28 @@
     });
   }
 
+  var phoneNav = window.matchMedia("(max-width:860px)");
+  function syncMoreMenus() {
+    document.querySelectorAll("[data-more]").forEach(function (more) {
+      var btn = more.querySelector(".more-btn");
+      if (!btn) return;
+      if (phoneNav.matches) {
+        more.classList.add("is-open");
+        btn.setAttribute("aria-expanded", "true");
+      } else if (!more.matches(":hover") && !more.contains(document.activeElement)) {
+        more.classList.remove("is-open");
+        btn.setAttribute("aria-expanded", "false");
+      }
+    });
+  }
+  syncMoreMenus();
+  if (phoneNav.addEventListener) phoneNav.addEventListener("change", syncMoreMenus);
   document.querySelectorAll("[data-more]").forEach(function (more) {
     var btn = more.querySelector(".more-btn");
     if (!btn) return;
     btn.addEventListener("click", function (event) {
       event.preventDefault();
+      if (phoneNav.matches) return;
       var open = more.classList.toggle("is-open");
       btn.setAttribute("aria-expanded", open ? "true" : "false");
     });
@@ -156,7 +173,7 @@
     if (groupBtn) groupBtn.addEventListener("click", function () {
       grouped = !grouped;
       only = "";
-      groupBtn.textContent = grouped ? "Show as one list" : "Group by program";
+      groupBtn.textContent = grouped ? "Show as one list" : "Group by theme";
       if (filters) {
         filters.querySelectorAll("button").forEach(function (btn) {
           btn.setAttribute("aria-pressed", btn.dataset.program === "" ? "true" : "false");
